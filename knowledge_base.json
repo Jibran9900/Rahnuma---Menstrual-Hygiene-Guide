@@ -1,0 +1,3412 @@
+{
+ "_about": "Rehnuma knowledge base. Edit answers here, then run tools/export_review_sheet.py for doctor review.",
+ "entries": [
+  {
+   "id": "p_normal",
+   "topic": "periods",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Normal period",
+    "ur": "نارمل ماہواری",
+    "sd": "عام حيض",
+    "en": "Normal period"
+   },
+   "questions": {
+    "ro": [
+     "normal period kitne din ka hota hai",
+     "period kitne din chalta hai",
+     "cycle kitne din ka hota hai",
+     "mahwari kitne din aati hai",
+     "har mahine period kab aata hai"
+    ],
+    "ur": [
+     "ماہواری کتنے دن کی ہوتی ہے",
+     "نارمل ماہواری کیا ہے",
+     "سائیکل کتنے دن کا ہوتا ہے"
+    ],
+    "sd": [
+     "حيض ڪيترا ڏينهن هلندو آهي",
+     "عام حيض ڇا آهي"
+    ],
+    "en": [
+     "how long is a normal period",
+     "what is a normal cycle",
+     "how many days does a period last"
+    ]
+   },
+   "keywords": [
+    "kitne din",
+    "cycle",
+    "سائیکل",
+    "normal period"
+   ],
+   "answers": {
+    "ro": "Har aurat ka cycle thora alag hota hai 🌸\n• Ek period se agle period tak 21 se 35 din normal hain.\n• Khoon 2 se 7 din tak aana normal hai.\n• Pehle 1 se 2 saal period aksar be qaida hote hain; yeh bhi normal hai.\nAgar khoon 7 din se zyada aaye, to lady doctor ko dikhayein.",
+    "ur": "ہر عورت کا سائیکل تھوڑا الگ ہوتا ہے 🌸\n• ایک ماہواری سے اگلی تک 21 سے 35 دن نارمل ہیں۔\n• خون 2 سے 7 دن تک آنا نارمل ہے۔\n• پہلے 1 سے 2 سال ماہواری اکثر بے قاعدہ ہوتی ہے؛ یہ بھی نارمل ہے۔\nاگر خون 7 دن سے زیادہ آئے تو لیڈی ڈاکٹر کو دکھائیں۔",
+    "sd": "هر عورت جو سائيڪل ٿورو مختلف هوندو آهي 🌸\n• هڪ حيض کان ايندڙ تائين 21 کان 35 ڏينهن عام آهن.\n• رت 2 کان 7 ڏينهن تائين اچڻ عام آهي.\n• پهرين 1 کان 2 سالن ۾ حيض اڪثر بي قاعدي هوندو آهي؛ اهو به عام آهي.\nجيڪڏهن رت 7 ڏينهن کان وڌيڪ اچي ته ليڊي ڊاڪٽر کي ڏيکاريو.",
+    "en": "Every woman's cycle is a little different 🌸\n• 21 to 35 days from one period to the next is normal.\n• Bleeding for 2 to 7 days is normal.\n• In the first 1 to 2 years periods are often irregular; that is normal too.\nIf bleeding lasts more than 7 days, see a lady doctor."
+   },
+   "review": {
+    "status": "Approved",
+    "comment": "Vetted by Swift Hygiene's gynaecologist (confirmed by Swift Hygiene) on 2026-12-06 (recorded with record_vetting.py)",
+    "reviewed_hash": "e0d6550fe50b91a9"
+   }
+  },
+  {
+   "id": "p_pain",
+   "topic": "periods",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Period ka dard",
+    "ur": "ماہواری کا درد",
+    "sd": "حيض جو سور",
+    "en": "Period pain"
+   },
+   "questions": {
+    "ro": [
+     "period mein dard",
+     "period mein dard ho raha hai",
+     "mahwari mein pait dard",
+     "period ka dard normal hai",
+     "period cramps",
+     "pait mein maror period mein",
+     "period mein dard kaise kam karein"
+    ],
+    "ur": [
+     "ماہواری میں درد",
+     "ماہواری میں پیٹ درد",
+     "ماہواری کا درد کیسے کم کریں"
+    ],
+    "sd": [
+     "حيض ۾ سور",
+     "حيض ۾ پيٽ ۾ سور"
+    ],
+    "en": [
+     "period pain",
+     "is period pain normal",
+     "cramps during period",
+     "how to reduce period pain"
+    ]
+   },
+   "keywords": [
+    "period dard",
+    "mahwari dard",
+    "cramps",
+    "maror",
+    "ماہواری درد",
+    "حیض سور",
+    "period pain"
+   ],
+   "answers": {
+    "ro": "Halka dard aur maror period mein aam hai 🌸\n• Pait ke nichle hisse par garam bottle ya garam kapra rakhein.\n• Halki walk karein aur aram karein.\n• Garam cheezein aur paani piyein.\nAgar dard itna ho ke school ya ghar ka kaam ruk jaye, to lady doctor ko dikhayein. Dawai ke liye doctor ya pharmacist se poochein.",
+    "ur": "ہلکا درد اور مروڑ ماہواری میں عام ہے 🌸\n• پیٹ کے نچلے حصے پر گرم بوتل یا گرم کپڑا رکھیں۔\n• ہلکی چہل قدمی کریں اور آرام کریں۔\n• گرم چیزیں اور پانی پئیں۔\nاگر درد اتنا ہو کہ اسکول یا گھر کا کام رک جائے تو لیڈی ڈاکٹر کو دکھائیں۔ دوا کے لیے ڈاکٹر یا فارماسسٹ سے پوچھیں۔",
+    "sd": "هلڪو سور ۽ مروڙ حيض ۾ عام آهي 🌸\n• پيٽ جي هيٺين حصي تي گرم بوتل يا گرم ڪپڙو رکو.\n• هلڪو گهمو ۽ آرام ڪريو.\n• گرم شيون ۽ پاڻي پيئو.\nجيڪڏهن سور ايترو هجي جو اسڪول يا گهر جو ڪم رڪجي وڃي ته ليڊي ڊاڪٽر کي ڏيکاريو. دوا لاءِ ڊاڪٽر يا فارماسسٽ کان پڇو.",
+    "en": "Mild pain and cramps are common during periods 🌸\n• Put a hot water bottle or warm cloth on your lower tummy.\n• Walk gently and rest.\n• Have warm drinks and water.\nIf the pain stops school or daily work, see a lady doctor. Ask a doctor or pharmacist about medicine."
+   },
+   "review": {
+    "status": "Approved",
+    "comment": "Vetted by Swift Hygiene's gynaecologist (confirmed by Swift Hygiene) on 2026-12-06 (recorded with record_vetting.py)",
+    "reviewed_hash": "efd4323b5709e728"
+   }
+  },
+  {
+   "id": "p_bathing",
+   "topic": "periods",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Period mein nahana",
+    "ur": "ماہواری میں نہانا",
+    "sd": "حيض ۾ وهنجڻ",
+    "en": "Bathing on your period"
+   },
+   "questions": {
+    "ro": [
+     "period mein nahana chahiye",
+     "kya period mein naha sakti hoon",
+     "mahwari mein nahana mana hai",
+     "periods mein nahana theek hai",
+     "period mein baal dhona",
+     "mahwari mein nahana chahiye"
+    ],
+    "ur": [
+     "ماہواری میں نہانا چاہیے",
+     "کیا ماہواری میں نہا سکتی ہوں",
+     "ماہواری میں نہانا منع ہے",
+     "پیریڈ میں نہانا"
+    ],
+    "sd": [
+     "حيض ۾ وهنجڻ گهرجي",
+     "ڇا حيض ۾ وهنجي سگهان ٿي"
+    ],
+    "en": [
+     "can i bathe during my period",
+     "is bathing safe on period",
+     "should i shower on my period"
+    ]
+   },
+   "keywords": [
+    "nahana",
+    "نہانا",
+    "نہا",
+    "وہنج",
+    "bathe",
+    "bath",
+    "shower",
+    "baal dhona"
+   ],
+   "answers": {
+    "ro": "Haan, bilkul 🌸 Period mein nahana mehfooz hai aur safai ke liye zaroori hai.\n• Garam paani se nahane se dard bhi kam hota hai.\n• Baal dhona bhi theek hai.\nNahane ke baad saaf pad lagayein.",
+    "ur": "جی ہاں، بالکل 🌸 ماہواری میں نہانا محفوظ ہے اور صفائی کے لیے ضروری ہے۔\n• گرم پانی سے نہانے سے درد بھی کم ہوتا ہے۔\n• بال دھونا بھی ٹھیک ہے۔\nنہانے کے بعد صاف پیڈ لگائیں۔",
+    "sd": "ها، بلڪل 🌸 حيض ۾ وهنجڻ محفوظ آهي ۽ صفائي لاءِ ضروري آهي.\n• گرم پاڻي سان وهنجڻ سان سور به گهٽ ٿئي ٿو.\n• وار ڌوئڻ به ٺيڪ آهي.\nوهنجڻ کان پوءِ صاف پيڊ لڳايو.",
+    "en": "Yes, absolutely 🌸 Bathing during your period is safe and important for hygiene.\n• A warm bath also eases pain.\n• Washing your hair is fine too.\nPut on a clean pad after bathing."
+   },
+   "review": {
+    "status": "Approved",
+    "comment": "Vetted by Swift Hygiene's gynaecologist (confirmed by Swift Hygiene) on 2026-12-06 (recorded with record_vetting.py)",
+    "reviewed_hash": "6f02968a29186a17"
+   }
+  },
+  {
+   "id": "p_pad_change",
+   "topic": "periods",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Pad kab badlein",
+    "ur": "پیڈ کب بدلیں",
+    "sd": "پيڊ ڪڏهن بدلايو",
+    "en": "When to change a pad"
+   },
+   "questions": {
+    "ro": [
+     "pad kitni dair baad badloon",
+     "pad kab badalna chahiye",
+     "kitne ghante mein pad badlein",
+     "din mein kitne pad",
+     "pad kaise lagayein"
+    ],
+    "ur": [
+     "پیڈ کتنی دیر بعد بدلوں",
+     "پیڈ کب بدلنا چاہیے"
+    ],
+    "sd": [
+     "پيڊ ڪيتري دير کان پوءِ بدلايان",
+     "پيڊ ڪڏهن بدلائڻ گهرجي"
+    ],
+    "en": [
+     "how often should i change my pad",
+     "when to change a pad",
+     "how many pads a day"
+    ]
+   },
+   "keywords": [
+    "pad badlon",
+    "pad change",
+    "پیڈ بدل",
+    "change pad",
+    "pad ghante"
+   ],
+   "answers": {
+    "ro": "Har 4 se 6 ghante baad pad badlein, aur khoon zyada ho to jaldi 🌸\n• Pad badalne se pehle aur baad haath sabun se dhoyein.\n• Raat ko sone se pehle naya pad lagayein.\nAgar har 1 se 2 ghante mein pad bhar jaye, to lady doctor ko dikhayein.",
+    "ur": "ہر 4 سے 6 گھنٹے بعد پیڈ بدلیں، اور خون زیادہ ہو تو جلدی 🌸\n• پیڈ بدلنے سے پہلے اور بعد ہاتھ صابن سے دھوئیں۔\n• رات کو سونے سے پہلے نیا پیڈ لگائیں۔\nاگر ہر 1 سے 2 گھنٹے میں پیڈ بھر جائے تو لیڈی ڈاکٹر کو دکھائیں۔",
+    "sd": "هر 4 کان 6 ڪلاڪن کان پوءِ پيڊ بدلايو، ۽ رت گهڻو هجي ته جلدي 🌸\n• پيڊ بدلائڻ کان اڳ ۽ پوءِ هٿ صابڻ سان ڌوئو.\n• رات جو سمهڻ کان اڳ نئون پيڊ لڳايو.\nجيڪڏهن هر 1 کان 2 ڪلاڪن ۾ پيڊ ڀرجي وڃي ته ليڊي ڊاڪٽر کي ڏيکاريو.",
+    "en": "Change your pad every 4 to 6 hours, sooner if bleeding is heavy 🌸\n• Wash your hands with soap before and after.\n• Put on a fresh pad before sleeping.\nIf a pad fills every 1 to 2 hours, see a lady doctor."
+   },
+   "review": {
+    "status": "Approved",
+    "comment": "Vetted by Swift Hygiene's gynaecologist (confirmed by Swift Hygiene) on 2026-12-06 (recorded with record_vetting.py)",
+    "reviewed_hash": "f31da31d10b6aefb"
+   }
+  },
+  {
+   "id": "p_disposal",
+   "topic": "periods",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Pad kaise phenkein",
+    "ur": "پیڈ کیسے پھینکیں",
+    "sd": "پيڊ ڪيئن اڇلايو",
+    "en": "Throwing pads away"
+   },
+   "questions": {
+    "ro": [
+     "pad kaise phenkein",
+     "istemal shuda pad kahan dalein",
+     "pad ko flush kar sakte hain",
+     "pad jalana chahiye",
+     "purana pad kya karein"
+    ],
+    "ur": [
+     "پیڈ کیسے پھینکیں",
+     "استعمال شدہ پیڈ کہاں ڈالیں"
+    ],
+    "sd": [
+     "پيڊ ڪيئن اڇلايو",
+     "استعمال ٿيل پيڊ ڪٿي وجهو"
+    ],
+    "en": [
+     "how to dispose of a pad",
+     "can i flush a pad",
+     "where to throw used pads"
+    ]
+   },
+   "keywords": [
+    "phenk",
+    "flush",
+    "dispose",
+    "پھینک",
+    "jalana",
+    "اڇلا",
+    "kooray"
+   ],
+   "answers": {
+    "ro": "Istemal shuda pad ko lapet kar kooray daan mein dalein 🌸\n• Purane akhbar ya kaghaz mein lapetein.\n• Dhakkan wale kooray daan mein dalein.\n• Kabhi flush na karein aur na jalayein.\nPhir haath sabun se dhoyein.",
+    "ur": "استعمال شدہ پیڈ کو لپیٹ کر کوڑے دان میں ڈالیں 🌸\n• پرانے اخبار یا کاغذ میں لپیٹیں۔\n• ڈھکن والے کوڑے دان میں ڈالیں۔\n• کبھی فلش نہ کریں اور نہ جلائیں۔\nپھر ہاتھ صابن سے دھوئیں۔",
+    "sd": "استعمال ٿيل پيڊ کي ويڙهي ڪچري دان ۾ وجهو 🌸\n• پراڻي اخبار يا ڪاغذ ۾ ويڙهيو.\n• ڍڪڻ واري ڪچري دان ۾ وجهو.\n• ڪڏهن به فلش نه ڪريو ۽ نه ساڙيو.\nپوءِ هٿ صابڻ سان ڌوئو.",
+    "en": "Wrap a used pad and put it in the bin 🌸\n• Wrap it in old newspaper or paper.\n• Put it in a bin with a lid.\n• Never flush it or burn it.\nThen wash your hands with soap."
+   },
+   "review": {
+    "status": "Approved",
+    "comment": "Vetted by Swift Hygiene's gynaecologist (confirmed by Swift Hygiene) on 2026-12-06 (recorded with record_vetting.py)",
+    "reviewed_hash": "5d521f8518c8c353"
+   }
+  },
+  {
+   "id": "p_hygiene",
+   "topic": "periods",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Period mein safai",
+    "ur": "ماہواری میں صفائی",
+    "sd": "حيض ۾ صفائي",
+    "en": "Keeping clean"
+   },
+   "questions": {
+    "ro": [
+     "period mein safai kaise karein",
+     "period mein safai",
+     "private jagah kaise saaf karein",
+     "intimate hygiene"
+    ],
+    "ur": [
+     "ماہواری میں صفائی کیسے کریں",
+     "صفائی کیسے رکھیں"
+    ],
+    "sd": [
+     "حيض ۾ صفائي ڪيئن ڪجي"
+    ],
+    "en": [
+     "how to stay clean on my period",
+     "period hygiene"
+    ]
+   },
+   "keywords": [
+    "safai period",
+    "hygiene",
+    "صفائی ماہواری",
+    "صفائي",
+    "saaf"
+   ],
+   "answers": {
+    "ro": "Period mein safai aasaan hai 🌸\n• Private jagah ko sirf saaf paani se dhoyein.\n• Saaf, sookha cotton ka zer jama pehnein.\n• Pad waqt par badlein aur haath dhoyein.\nKhushbu wala sabun ya koi cheez andar istemal na karein.",
+    "ur": "ماہواری میں صفائی آسان ہے 🌸\n• نجی حصے کو صرف صاف پانی سے دھوئیں۔\n• صاف، خشک سوتی زیر جامہ پہنیں۔\n• پیڈ وقت پر بدلیں اور ہاتھ دھوئیں۔\nخوشبو والا صابن یا کوئی چیز اندر استعمال نہ کریں۔",
+    "sd": "حيض ۾ صفائي آسان آهي 🌸\n• ذاتي حصي کي رڳو صاف پاڻي سان ڌوئو.\n• صاف، سڪل سوٽي اندريون ڪپڙو پايو.\n• پيڊ وقت تي بدلايو ۽ هٿ ڌوئو.\nخوشبوءِ وارو صابڻ يا ڪا شيءِ اندر استعمال نه ڪريو.",
+    "en": "Staying clean on your period is simple 🌸\n• Wash the private area with clean water only.\n• Wear clean, dry cotton underwear.\n• Change pads on time and wash your hands.\nDon't use perfumed soap or anything inside."
+   },
+   "review": {
+    "status": "Approved",
+    "comment": "Vetted by Swift Hygiene's gynaecologist (confirmed by Swift Hygiene) on 2026-12-06 (recorded with record_vetting.py)",
+    "reviewed_hash": "904f6fad2053750b"
+   }
+  },
+  {
+   "id": "p_food",
+   "topic": "periods",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Period mein khana",
+    "ur": "ماہواری میں خوراک",
+    "sd": "حيض ۾ کاڌو",
+    "en": "Food on your period"
+   },
+   "questions": {
+    "ro": [
+     "period mein kya khana chahiye",
+     "period mein khatti cheez kha sakti hoon",
+     "period mein thanda pani",
+     "period mein achar",
+     "mahwari mein kya na khayein"
+    ],
+    "ur": [
+     "ماہواری میں کیا کھائیں",
+     "ماہواری میں کھٹی چیز",
+     "ماہواری میں ٹھنڈا پانی"
+    ],
+    "sd": [
+     "حيض ۾ ڇا کائجي",
+     "حيض ۾ کٽي شيءِ"
+    ],
+    "en": [
+     "what should i eat on my period",
+     "can i eat sour food on my period",
+     "cold water during period"
+    ]
+   },
+   "keywords": [
+    "khatti",
+    "achar",
+    "thanda",
+    "کھٹی",
+    "ٹھنڈا",
+    "sour",
+    "cold",
+    "کٽي"
+   ],
+   "answers": {
+    "ro": "Khatti ya thandi cheezein period ko nuqsan nahi detin 🌸 Aap sab kuch kha sakti hain.\n• Iron wali khuraak lein: daal, chane, hari sabziyan, anday, gosht.\n• Phal khayein aur paani zyada piyein.\nYeh thakan aur khoon ki kami se bachati hain.",
+    "ur": "کھٹی یا ٹھنڈی چیزیں ماہواری کو نقصان نہیں دیتیں 🌸 آپ سب کچھ کھا سکتی ہیں۔\n• آئرن والی خوراک لیں: دال، چنے، ہری سبزیاں، انڈے، گوشت۔\n• پھل کھائیں اور پانی زیادہ پئیں۔\nیہ تھکن اور خون کی کمی سے بچاتی ہیں۔",
+    "sd": "کٽيون يا ٿڌيون شيون حيض کي نقصان نٿيون ڏين 🌸 توهان سڀ ڪجهه کائي سگهو ٿا.\n• لوهه واري غذا وٺو: دال، چڻا، سائي ڀاڄي، آنا، گوشت.\n• ميوو کائو ۽ پاڻي گهڻو پيئو.\nاهي ٿڪاوٽ ۽ رت جي کوٽ کان بچائين ٿيون.",
+    "en": "Sour or cold foods do not harm your period 🌸 You can eat everything.\n• Eat iron rich food: lentils, chickpeas, green vegetables, eggs, meat.\n• Eat fruit and drink plenty of water.\nThis helps prevent tiredness and low blood."
+   },
+   "review": {
+    "status": "Approved",
+    "comment": "Vetted by Swift Hygiene's gynaecologist (confirmed by Swift Hygiene) on 2026-12-06 (recorded with record_vetting.py)",
+    "reviewed_hash": "19a10dc67037a21b"
+   }
+  },
+  {
+   "id": "p_first",
+   "topic": "periods",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Pehla period",
+    "ur": "پہلی ماہواری",
+    "sd": "پهريون حيض",
+    "en": "First period"
+   },
+   "questions": {
+    "ro": [
+     "pehla period",
+     "pehli baar period aaya",
+     "meri beti ko period shuru hua",
+     "period kis umar mein shuru hota hai",
+     "pehli mahwari"
+    ],
+    "ur": [
+     "پہلی ماہواری",
+     "پہلی بار ماہواری آئی",
+     "بیٹی کو ماہواری شروع ہوئی"
+    ],
+    "sd": [
+     "پهريون حيض",
+     "پهريون ڀيرو حيض آيو"
+    ],
+    "en": [
+     "first period",
+     "my daughter got her first period",
+     "what age do periods start"
+    ]
+   },
+   "keywords": [
+    "pehla period",
+    "pehli baar",
+    "first period",
+    "پہلی ماہواری",
+    "beti period",
+    "پهريون حيض"
+   ],
+   "answers": {
+    "ro": "Pehla period barhne ka normal hissa hai, ghabrayein nahi 🌸\n• Pad lagayein aur har 4 se 6 ghante baad badlein.\n• Pehle 1 se 2 saal period be qaida ho sakte hain.\n• Ammi, behen ya teacher se baat karein.\nAgar 15 saal ki umar tak period shuru na ho, to lady doctor ko dikhayein.",
+    "ur": "پہلی ماہواری بڑے ہونے کا نارمل حصہ ہے، گھبرائیں نہیں 🌸\n• پیڈ لگائیں اور ہر 4 سے 6 گھنٹے بعد بدلیں۔\n• پہلے 1 سے 2 سال ماہواری بے قاعدہ ہو سکتی ہے۔\n• امی، بہن یا ٹیچر سے بات کریں۔\nاگر 15 سال کی عمر تک ماہواری شروع نہ ہو تو لیڈی ڈاکٹر کو دکھائیں۔",
+    "sd": "پهريون حيض وڏي ٿيڻ جو عام حصو آهي، نه گهٻرايو 🌸\n• پيڊ لڳايو ۽ هر 4 کان 6 ڪلاڪن کان پوءِ بدلايو.\n• پهرين 1 کان 2 سالن ۾ حيض بي قاعدي ٿي سگهي ٿو.\n• امي، ڀيڻ يا استاد سان ڳالهايو.\nجيڪڏهن 15 سالن جي عمر تائين حيض شروع نه ٿئي ته ليڊي ڊاڪٽر کي ڏيکاريو.",
+    "en": "A first period is a normal part of growing up. Don't worry 🌸\n• Use a pad and change it every 4 to 6 hours.\n• Periods can be irregular for the first 1 to 2 years.\n• Talk to your mother, sister or a teacher.\nIf periods haven't started by age 15, see a lady doctor."
+   },
+   "review": {
+    "status": "Approved",
+    "comment": "Vetted by Swift Hygiene's gynaecologist (confirmed by Swift Hygiene) on 2026-12-06 (recorded with record_vetting.py)",
+    "reviewed_hash": "12494c78326925f7"
+   }
+  },
+  {
+   "id": "p_see_doctor",
+   "topic": "periods",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Doctor kab dikhayein",
+    "ur": "ڈاکٹر کب دکھائیں",
+    "sd": "ڊاڪٽر ڪڏهن ڏيکاريو",
+    "en": "When to see a doctor"
+   },
+   "questions": {
+    "ro": [
+     "period be qaida hai",
+     "period nahi aaya",
+     "teen mahine se period nahi aaya",
+     "period jaldi jaldi aata hai",
+     "period mein zyada khoon aata hai",
+     "do period ke beech khoon"
+    ],
+    "ur": [
+     "ماہواری بے قاعدہ ہے",
+     "ماہواری نہیں آئی",
+     "تین مہینے سے ماہواری نہیں آئی",
+     "ماہواری میں بہت خون آتا ہے"
+    ],
+    "sd": [
+     "حيض بي قاعدي آهي",
+     "حيض نه آيو"
+    ],
+    "en": [
+     "irregular periods",
+     "missed period",
+     "heavy periods",
+     "bleeding between periods",
+     "when should i see a doctor about my period"
+    ]
+   },
+   "keywords": [
+    "be qaida",
+    "irregular",
+    "nahi aaya",
+    "missed",
+    "بے قاعدہ",
+    "نہیں آئی",
+    "beech khoon",
+    "بي قاعدي"
+   ],
+   "answers": {
+    "ro": "In halaat mein lady doctor ko dikhayein 🌸\n• Period 3 mahine se na aaye (aur hamal na ho).\n• Khoon 7 din se zyada aaye.\n• Har 1 se 2 ghante mein pad bhar jaye.\n• Do period ke beech khoon aaye.\n• Pehle 2 saal ke baad bhi cycle 21 din se kam ya 35 din se zyada ho.\n• Dard se school ya kaam ruk jaye.",
+    "ur": "ان حالات میں لیڈی ڈاکٹر کو دکھائیں 🌸\n• ماہواری 3 مہینے سے نہ آئے (اور حمل نہ ہو)۔\n• خون 7 دن سے زیادہ آئے۔\n• ہر 1 سے 2 گھنٹے میں پیڈ بھر جائے۔\n• دو ماہواریوں کے بیچ خون آئے۔\n• پہلے 2 سال کے بعد بھی سائیکل 21 دن سے کم یا 35 دن سے زیادہ ہو۔\n• درد سے اسکول یا کام رک جائے۔",
+    "sd": "انهن حالتن ۾ ليڊي ڊاڪٽر کي ڏيکاريو 🌸\n• حيض 3 مهينن کان نه اچي (۽ حمل نه هجي).\n• رت 7 ڏينهن کان وڌيڪ اچي.\n• هر 1 کان 2 ڪلاڪن ۾ پيڊ ڀرجي وڃي.\n• ٻن حيضن جي وچ ۾ رت اچي.\n• پهرين 2 سالن کان پوءِ به سائيڪل 21 ڏينهن کان گهٽ يا 35 ڏينهن کان وڌيڪ هجي.\n• سور سبب اسڪول يا ڪم رڪجي وڃي.",
+    "en": "See a lady doctor if 🌸\n• Your period stops for 3 months (and you are not pregnant).\n• Bleeding lasts more than 7 days.\n• A pad fills every 1 to 2 hours.\n• You bleed between periods.\n• After the first 2 years, cycles are often under 21 or over 35 days.\n• Pain stops school or work."
+   },
+   "review": {
+    "status": "Approved",
+    "comment": "Vetted by Swift Hygiene's gynaecologist (confirmed by Swift Hygiene) on 2026-12-06 (recorded with record_vetting.py)",
+    "reviewed_hash": "3e07b45c903b1b1c"
+   }
+  },
+  {
+   "id": "p_where_pads",
+   "topic": "periods",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Pad kahan milein",
+    "ur": "پیڈ کہاں ملیں",
+    "sd": "پيڊ ڪٿان ملن",
+    "en": "Where to get pads"
+   },
+   "questions": {
+    "ro": [
+     "pad kahan se lein",
+     "pad kahan milega",
+     "kamfit kahan milta hai",
+     "neatex kahan milta hai",
+     "pad mangwana hai"
+    ],
+    "ur": [
+     "پیڈ کہاں سے لیں",
+     "پیڈ کہاں ملے گا"
+    ],
+    "sd": [
+     "پيڊ ڪٿان وٺو",
+     "پيڊ ڪٿي ملندو"
+    ],
+    "en": [
+     "where can i get pads",
+     "where to buy pads",
+     "order pads"
+    ]
+   },
+   "keywords": [
+    "kahan milega",
+    "buy pad",
+    "kamfit",
+    "neatex",
+    "کہاں ملے",
+    "mangwana",
+    "order pad"
+   ],
+   "answers": {
+    "ro": "Kamfit (period ke liye) aur Neatex (delivery ke baad ke liye) aap isi chat mein order kar ke apni community agent se le sakti hain 🌸 MENU likh kar *Kamfit aur Neatex* chunein. Yeh pharmacies par bhi milte hain.",
+    "ur": "کیمفٹ (ماہواری کے لیے) اور نیٹیکس (زچگی کے بعد کے لیے) آپ اسی چیٹ میں آرڈر کر کے اپنی کمیونٹی ایجنٹ سے لے سکتی ہیں 🌸 MENU لکھ کر *کیمفٹ اور نیٹیکس* چنیں۔ یہ فارمیسیوں پر بھی ملتے ہیں۔",
+    "sd": "ڪيمفٽ (حيض لاءِ) ۽ نيٽيڪس (ٻار ڄمڻ کان پوءِ لاءِ) توهان هن ئي چيٽ ۾ آرڊر ڪري پنهنجي ڪميونٽي ايجنٽ کان وٺي سگهو ٿا 🌸 MENU لکي *ڪيمفٽ ۽ نيٽيڪس* چونڊيو. اهي فارميسين تي به ملن ٿا.",
+    "en": "You can order Kamfit (for periods) and Neatex (for after delivery) in this chat and collect them from your community agent 🌸 Type MENU and choose *Kamfit and Neatex*. They are also sold at pharmacies."
+   },
+   "review": {
+    "status": "Approved",
+    "comment": "Vetted by Swift Hygiene's gynaecologist (confirmed by Swift Hygiene) on 2026-12-06 (recorded with record_vetting.py)",
+    "reviewed_hash": "37b15213e9804405"
+   }
+  },
+  {
+   "id": "g_checkups",
+   "topic": "pregnancy",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Hamal mein check up",
+    "ur": "حمل میں چیک اپ",
+    "sd": "حمل ۾ چيڪ اپ",
+    "en": "Pregnancy check ups"
+   },
+   "questions": {
+    "ro": [
+     "hamal mein check up kab karwayein",
+     "kitni baar doctor ko dikhana chahiye",
+     "pregnancy mein checkup",
+     "pehla checkup kab",
+     "hamal ka pata chala ab kya karoon"
+    ],
+    "ur": [
+     "حمل میں چیک اپ کب کروائیں",
+     "کتنی بار ڈاکٹر کو دکھانا چاہیے"
+    ],
+    "sd": [
+     "حمل ۾ چيڪ اپ ڪڏهن ڪرايو"
+    ],
+    "en": [
+     "when should i go for pregnancy check ups",
+     "how many antenatal visits",
+     "i am pregnant what should i do first"
+    ]
+   },
+   "keywords": [
+    "checkup hamal",
+    "checkup pregnant",
+    "چیک اپ حمل",
+    "چيڪ اپ",
+    "antenatal"
+   ],
+   "answers": {
+    "ro": "Hamal ka pata chalte hi check up shuru karein 🌸\n• Doctor, midwife ya Lady Health Worker se check up karwayein.\n• WHO ke mutabiq poore hamal mein kam az kam 8 check up hone chahiye.\n• Health worker jo iron aur folic acid ki goliyan de, woh roz lein.\nApna check up card sambhal kar rakhein.",
+    "ur": "حمل کا پتا چلتے ہی چیک اپ شروع کریں 🌸\n• ڈاکٹر، مڈوائف یا لیڈی ہیلتھ ورکر سے چیک اپ کروائیں۔\n• WHO کے مطابق پورے حمل میں کم از کم 8 چیک اپ ہونے چاہییں۔\n• ہیلتھ ورکر جو آئرن اور فولک ایسڈ کی گولیاں دے، وہ روز لیں۔\nاپنا چیک اپ کارڈ سنبھال کر رکھیں۔",
+    "sd": "حمل جي خبر پوندي ئي چيڪ اپ شروع ڪريو 🌸\n• ڊاڪٽر، مڊوائف يا ليڊي هيلٿ ورڪر کان چيڪ اپ ڪرايو.\n• WHO مطابق سڄي حمل ۾ گهٽ ۾ گهٽ 8 چيڪ اپ ٿيڻ گهرجن.\n• هيلٿ ورڪر جيڪي لوهه ۽ فولڪ ايسڊ جون گوريون ڏئي، اهي روز وٺو.\nپنهنجو چيڪ اپ ڪارڊ سنڀالي رکو.",
+    "en": "Start check ups as soon as you know you are pregnant 🌸\n• See a doctor, midwife or Lady Health Worker.\n• WHO advises at least 8 check ups during pregnancy.\n• Take the iron and folic acid tablets your health worker gives, every day.\nKeep your check up card safe."
+   },
+   "review": {
+    "status": "Approved",
+    "comment": "Vetted by Swift Hygiene's gynaecologist (confirmed by Swift Hygiene) on 2026-12-06 (recorded with record_vetting.py)",
+    "reviewed_hash": "b62c59d67df22380"
+   }
+  },
+  {
+   "id": "g_food",
+   "topic": "pregnancy",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Hamal mein khana",
+    "ur": "حمل میں خوراک",
+    "sd": "حمل ۾ کاڌو",
+    "en": "Food in pregnancy"
+   },
+   "questions": {
+    "ro": [
+     "hamal mein kya khaoon",
+     "pregnancy mein kya khana chahiye",
+     "hamal mein khuraak",
+     "hamal mein kya nahi khana chahiye"
+    ],
+    "ur": [
+     "حمل میں کیا کھاؤں",
+     "حمل میں کیا کھانا چاہیے"
+    ],
+    "sd": [
+     "حمل ۾ ڇا کائجي"
+    ],
+    "en": [
+     "what should i eat when pregnant",
+     "food during pregnancy"
+    ]
+   },
+   "keywords": [
+    "khaoon hamal",
+    "khana hamal",
+    "khuraak hamal",
+    "کھاؤں حمل",
+    "خوراک حمل",
+    "eat pregnant",
+    "food pregnancy",
+    "کائجي حمل"
+   ],
+   "answers": {
+    "ro": "Hamal mein roz thora zyada khayein 🌸\n• Daal, anday, gosht, doodh, hari sabziyan aur phal.\n• Paani khoob piyein.\n• Health worker ki di hui iron aur folic acid ki goliyan roz lein.\nYeh aap aur bachay dono ko taqat deti hain.",
+    "ur": "حمل میں روز تھوڑا زیادہ کھائیں 🌸\n• دال، انڈے، گوشت، دودھ، ہری سبزیاں اور پھل۔\n• پانی خوب پئیں۔\n• ہیلتھ ورکر کی دی ہوئی آئرن اور فولک ایسڈ کی گولیاں روز لیں۔\nیہ آپ اور بچے دونوں کو طاقت دیتی ہیں۔",
+    "sd": "حمل ۾ روز ٿورو وڌيڪ کائو 🌸\n• دال، آنا، گوشت، کير، سائي ڀاڄي ۽ ميوو.\n• پاڻي خوب پيئو.\n• هيلٿ ورڪر جون ڏنل لوهه ۽ فولڪ ايسڊ جون گوريون روز وٺو.\nاهي توهان ۽ ٻار ٻنهي کي طاقت ڏين ٿيون.",
+    "en": "Eat a little more than usual every day 🌸\n• Lentils, eggs, meat, milk, green vegetables and fruit.\n• Drink plenty of water.\n• Take the iron and folic acid tablets from your health worker every day.\nThey give strength to you and your baby."
+   },
+   "review": {
+    "status": "Approved",
+    "comment": "Vetted by Swift Hygiene's gynaecologist (confirmed by Swift Hygiene) on 2026-12-06 (recorded with record_vetting.py)",
+    "reviewed_hash": "e0c8712b1f2ff0a8"
+   }
+  },
+  {
+   "id": "g_nausea",
+   "topic": "pregnancy",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Ji matlana",
+    "ur": "متلی اور الٹی",
+    "sd": "الٽي ۽ دل خراب",
+    "en": "Nausea"
+   },
+   "questions": {
+    "ro": [
+     "hamal mein ji matlata hai",
+     "ulti aati hai pregnancy mein",
+     "subah ulti",
+     "hamal mein ulti",
+     "ji kharab hota hai"
+    ],
+    "ur": [
+     "حمل میں جی متلاتا ہے",
+     "حمل میں الٹی"
+    ],
+    "sd": [
+     "حمل ۾ الٽي ٿي اچي"
+    ],
+    "en": [
+     "morning sickness",
+     "nausea in pregnancy",
+     "vomiting when pregnant"
+    ]
+   },
+   "keywords": [
+    "ulti",
+    "matla",
+    "nausea",
+    "vomit",
+    "الٹی",
+    "متلی",
+    "الٽي",
+    "sickness"
+   ],
+   "answers": {
+    "ro": "Pehle mahinon mein ji matlana aam hai 🌸\n• Thora thora, baar baar khayein.\n• Subah uthte hi kuch sookha khayein, jaise biscuit ya roti.\n• Paani ghoont ghoont piyein.\nAgar kuch bhi andar na tike ya paani bhi na piya jaye, to doctor ko dikhayein.",
+    "ur": "پہلے مہینوں میں جی متلانا عام ہے 🌸\n• تھوڑا تھوڑا، بار بار کھائیں۔\n• صبح اٹھتے ہی کچھ سوکھا کھائیں، جیسے بسکٹ یا روٹی۔\n• پانی گھونٹ گھونٹ پئیں۔\nاگر کچھ بھی اندر نہ ٹکے یا پانی بھی نہ پیا جائے تو ڈاکٹر کو دکھائیں۔",
+    "sd": "پهرين مهينن ۾ دل خراب ٿيڻ عام آهي 🌸\n• ٿورو ٿورو، بار بار کائو.\n• صبح جو اٿندي ئي ڪجهه سڪو کائو، جيئن بسڪٽ يا ماني.\n• پاڻي ڍڪ ڍڪ ڪري پيئو.\nجيڪڏهن ڪجهه به اندر نه ٽڪي يا پاڻي به نه پي سگهو ته ڊاڪٽر کي ڏيکاريو.",
+    "en": "Feeling sick in the first months is common 🌸\n• Eat small amounts, often.\n• Eat something dry like a biscuit or roti when you wake up.\n• Sip water slowly.\nIf you can't keep anything down, even water, see a doctor."
+   },
+   "review": {
+    "status": "Approved",
+    "comment": "Vetted by Swift Hygiene's gynaecologist (confirmed by Swift Hygiene) on 2026-12-06 (recorded with record_vetting.py)",
+    "reviewed_hash": "e25b8cd433bc7caf"
+   }
+  },
+  {
+   "id": "g_comfort",
+   "topic": "pregnancy",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Kamar dard, pair sujan",
+    "ur": "کمر درد، پاؤں سوجن",
+    "sd": "ڪمر سور، پيرن سوڄ",
+    "en": "Back pain, swollen feet"
+   },
+   "questions": {
+    "ro": [
+     "hamal mein kamar dard",
+     "pairon mein sujan",
+     "pair sooj gaye hain",
+     "hamal mein kaise soun",
+     "pregnancy mein neend",
+     "kis karwat sona chahiye"
+    ],
+    "ur": [
+     "حمل میں کمر درد",
+     "پاؤں میں سوجن",
+     "حمل میں کیسے سوؤں"
+    ],
+    "sd": [
+     "حمل ۾ ڪمر ۾ سور",
+     "پيرن ۾ سوڄ"
+    ],
+    "en": [
+     "back pain in pregnancy",
+     "swollen feet in pregnancy",
+     "how should i sleep when pregnant"
+    ]
+   },
+   "keywords": [
+    "kamar",
+    "pairon",
+    "pair sujan",
+    "neend",
+    "کمر",
+    "پاؤں",
+    "feet",
+    "sleep",
+    "ڪمر",
+    "karwat"
+   ],
+   "answers": {
+    "ro": "Hamal ke aakhri mahinon mein halka kamar dard aur pairon mein halki sujan aam hai 🌸\n• Pair oonche rakh kar aram karein.\n• Baad ke mahinon mein karwat le kar soyein.\nLekin agar chehre ya haathon par achanak sujan ho, to foran hospital jaayein.",
+    "ur": "حمل کے آخری مہینوں میں ہلکا کمر درد اور پاؤں میں ہلکی سوجن عام ہے 🌸\n• پاؤں اونچے رکھ کر آرام کریں۔\n• بعد کے مہینوں میں کروٹ لے کر سوئیں۔\nلیکن اگر چہرے یا ہاتھوں پر اچانک سوجن ہو تو فوراً ہسپتال جائیں۔",
+    "sd": "حمل جي آخري مهينن ۾ هلڪو ڪمر جو سور ۽ پيرن ۾ هلڪي سوڄ عام آهي 🌸\n• پير مٿي رکي آرام ڪريو.\n• پوين مهينن ۾ پاسو ورائي سمهو.\nپر جيڪڏهن منهن يا هٿن تي اوچتو سوڄ هجي ته فوري اسپتال وڃو.",
+    "en": "Mild back pain and mildly swollen feet are common late in pregnancy 🌸\n• Rest with your feet up.\n• In later months, sleep on your side.\nBut if your face or hands swell suddenly, go to hospital now."
+   },
+   "review": {
+    "status": "Approved",
+    "comment": "Vetted by Swift Hygiene's gynaecologist (confirmed by Swift Hygiene) on 2026-12-06 (recorded with record_vetting.py)",
+    "reviewed_hash": "a60cc7333c557297"
+   }
+  },
+  {
+   "id": "g_plan",
+   "topic": "pregnancy",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Delivery ki tayyari",
+    "ur": "زچگی کی تیاری",
+    "sd": "ٻار ڄمڻ جي تياري",
+    "en": "Planning the birth"
+   },
+   "questions": {
+    "ro": [
+     "delivery ki tayyari kaise karein",
+     "delivery kahan karwayein",
+     "delivery ke liye kya plan karoon",
+     "delivery ke paisay",
+     "delivery ka kharcha"
+    ],
+    "ur": [
+     "زچگی کی تیاری کیسے کریں",
+     "زچگی کہاں کروائیں"
+    ],
+    "sd": [
+     "ٻار ڄمڻ جي تياري ڪيئن ڪجي"
+    ],
+    "en": [
+     "how to plan for the birth",
+     "where should i give birth",
+     "birth plan"
+    ]
+   },
+   "keywords": [
+    "tayyari",
+    "plan delivery",
+    "kharcha",
+    "تیاری",
+    "خرچ",
+    "birth plan",
+    "تياري"
+   ],
+   "answers": {
+    "ro": "Pehle se tayyari karein 🌸\n• Delivery kahan hogi: hospital ya tarbiyat yafta daai ke paas.\n• Wahan tak sawari ka intezam.\n• Saath kaun jayega.\n• Kharchay ke liye paisay; *Bachat* menu har hafte bachat mein madad karta hai.\n• 36 hafte tak hospital bag tayyar.",
+    "ur": "پہلے سے تیاری کریں 🌸\n• زچگی کہاں ہوگی: ہسپتال یا تربیت یافتہ دائی کے پاس۔\n• وہاں تک سواری کا انتظام۔\n• ساتھ کون جائے گا۔\n• خرچے کے لیے پیسے؛ *بچت* مینیو ہر ہفتے بچت میں مدد کرتا ہے۔\n• 36 ہفتے تک ہسپتال بیگ تیار۔",
+    "sd": "اڳ ۾ تياري ڪريو 🌸\n• ٻار ڪٿي ڄمندو: اسپتال يا تربيت يافته دائي وٽ.\n• اتي تائين سواري جو بندوبست.\n• ساڻ ڪير ويندو.\n• خرچ لاءِ پئسا؛ *بچت* مينيو هر هفتي بچت ۾ مدد ڪري ٿو.\n• 36 هفتن تائين اسپتال بيگ تيار.",
+    "en": "Plan ahead 🌸\n• Where you will give birth: a hospital or a trained birth attendant.\n• Transport to get there.\n• Who will go with you.\n• Money for the costs; the *Bachat* menu helps you save each week.\n• Your hospital bag ready by week 36."
+   },
+   "review": {
+    "status": "Approved",
+    "comment": "Vetted by Swift Hygiene's gynaecologist (confirmed by Swift Hygiene) on 2026-12-06 (recorded with record_vetting.py)",
+    "reviewed_hash": "afb829093d995b13"
+   }
+  },
+  {
+   "id": "g_bag",
+   "topic": "pregnancy",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Hospital bag",
+    "ur": "ہسپتال بیگ",
+    "sd": "اسپتال بيگ",
+    "en": "Hospital bag"
+   },
+   "questions": {
+    "ro": [
+     "hospital bag mein kya rakhein",
+     "delivery ke liye kya saath le jayein",
+     "hospital bag",
+     "delivery bag"
+    ],
+    "ur": [
+     "ہسپتال بیگ میں کیا رکھیں"
+    ],
+    "sd": [
+     "اسپتال بيگ ۾ ڇا رکجي"
+    ],
+    "en": [
+     "what to pack in hospital bag",
+     "hospital bag for delivery"
+    ]
+   },
+   "keywords": [
+    "bag",
+    "بیگ",
+    "بيگ",
+    "pack bag"
+   ],
+   "answers": {
+    "ro": "36 hafte tak yeh cheezein ek bag mein rakhein 🌸\n• ID card ki copy aur check up card\n• Maternity pads\n• Saaf kapre aur towel\n• Bachay ke kapre aur kambal\n• Garam shawl\n• Phone aur charger\nBachat menu mein bag ki checklist bhi hai.",
+    "ur": "36 ہفتے تک یہ چیزیں ایک بیگ میں رکھیں 🌸\n• شناختی کارڈ کی کاپی اور چیک اپ کارڈ\n• میٹرنٹی پیڈز\n• صاف کپڑے اور تولیہ\n• بچے کے کپڑے اور کمبل\n• گرم شال\n• فون اور چارجر\nبچت مینیو میں بیگ کی چیک لسٹ بھی ہے۔",
+    "sd": "36 هفتن تائين هي شيون هڪ بيگ ۾ رکو 🌸\n• شناختي ڪارڊ جي ڪاپي ۽ چيڪ اپ ڪارڊ\n• ميٽرنٽي پيڊ\n• صاف ڪپڙا ۽ ٽوال\n• ٻار جا ڪپڙا ۽ ڪمبل\n• گرم شال\n• فون ۽ چارجر\nبچت مينيو ۾ بيگ جي چيڪ لسٽ به آهي.",
+    "en": "By week 36, pack these in one bag 🌸\n• Copy of your ID card and your check up card\n• Maternity pads\n• Clean cloths and a towel\n• Baby clothes and a blanket\n• A warm shawl\n• Phone and charger\nThe Bachat menu has a bag checklist too."
+   },
+   "review": {
+    "status": "Approved",
+    "comment": "Vetted by Swift Hygiene's gynaecologist (confirmed by Swift Hygiene) on 2026-12-06 (recorded with record_vetting.py)",
+    "reviewed_hash": "75649ae2be0a4788"
+   }
+  },
+  {
+   "id": "g_danger",
+   "topic": "pregnancy",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Hamal mein khatray",
+    "ur": "حمل میں خطرے",
+    "sd": "حمل ۾ خطرا",
+    "en": "Danger signs in pregnancy"
+   },
+   "questions": {
+    "ro": [
+     "hamal mein khatray ki nishaniyan",
+     "pregnancy mein kab hospital jaana chahiye",
+     "kab emergency hai hamal mein"
+    ],
+    "ur": [
+     "حمل میں خطرے کی نشانیاں",
+     "حمل میں کب ہسپتال جائیں"
+    ],
+    "sd": [
+     "حمل ۾ خطري جون نشانيون"
+    ],
+    "en": [
+     "danger signs in pregnancy",
+     "when to go to hospital in pregnancy"
+    ]
+   },
+   "keywords": [
+    "khatray",
+    "nishaniyan",
+    "danger signs",
+    "emergency",
+    "خطرے",
+    "نشانیاں",
+    "خطري"
+   ],
+   "answers": {
+    "ro": "Inn mein se koi bhi ho to *foran hospital* jaayein 🚨\n• Khoon aana\n• Dora parna\n• Shadeed sar dard ya nazar dhundli\n• Chehre ya haathon par achanak sujan\n• Tez bukhar\n• Pait mein shadeed dard\n• Saans mein mushkil\n• Bachay ki harkat kam ya band\n• Waqt se pehle pani girna, ya 37 hafte se pehle dard\nAmbulance: 1122 ya Edhi 115.",
+    "ur": "ان میں سے کوئی بھی ہو تو *فوراً ہسپتال* جائیں 🚨\n• خون آنا\n• دورہ پڑنا\n• شدید سر درد یا نظر دھندلی\n• چہرے یا ہاتھوں پر اچانک سوجن\n• تیز بخار\n• پیٹ میں شدید درد\n• سانس میں مشکل\n• بچے کی حرکت کم یا بند\n• وقت سے پہلے پانی گرنا، یا 37 ہفتے سے پہلے درد\nایمبولینس: 1122 یا ایدھی 115۔",
+    "sd": "انهن مان ڪا به نشاني هجي ته *فوري اسپتال* وڃو 🚨\n• رت اچڻ\n• دورو پوڻ\n• سخت مٿي جو سور يا نظر ڌنڌلي\n• منهن يا هٿن تي اوچتو سوڄ\n• تيز بخار\n• پيٽ ۾ سخت سور\n• ساهه کڻڻ ۾ تڪليف\n• ٻار جي حرڪت گهٽ يا بند\n• وقت کان اڳ پاڻي وهڻ، يا 37 هفتن کان اڳ سور\nايمبولينس: 1122 يا ايڌي 115.",
+    "en": "Go to hospital *now* if you have any of these 🚨\n• Bleeding\n• Fits\n• Severe headache or blurred vision\n• Sudden swelling of the face or hands\n• High fever\n• Severe tummy pain\n• Difficulty breathing\n• Baby moving less or not at all\n• Waters breaking early, or labour pains before 37 weeks\nAmbulance: 1122 or Edhi 115."
+   },
+   "review": {
+    "status": "Approved",
+    "comment": "Vetted by Swift Hygiene's gynaecologist (confirmed by Swift Hygiene) on 2026-12-06 (recorded with record_vetting.py)",
+    "reviewed_hash": "17ae967eebe1d057"
+   }
+  },
+  {
+   "id": "a_lochia",
+   "topic": "after",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Delivery ke baad khoon",
+    "ur": "زچگی کے بعد خون",
+    "sd": "ٻار ڄمڻ کان پوءِ رت",
+    "en": "Bleeding after birth"
+   },
+   "questions": {
+    "ro": [
+     "delivery ke baad khoon kab tak aata hai",
+     "delivery ke baad kitne din khoon",
+     "delivery ke baad bleeding normal hai",
+     "bachay ke baad khoon"
+    ],
+    "ur": [
+     "زچگی کے بعد خون کب تک آتا ہے",
+     "زچگی کے بعد کتنے دن خون"
+    ],
+    "sd": [
+     "ٻار ڄمڻ کان پوءِ رت ڪيستائين اچي ٿو"
+    ],
+    "en": [
+     "how long does bleeding last after birth",
+     "bleeding after delivery normal"
+    ]
+   },
+   "keywords": [
+    "delivery khoon",
+    "lochia",
+    "زچگی خون",
+    "birth bleeding",
+    "ڄمڻ رت"
+   ],
+   "answers": {
+    "ro": "Delivery ke baad khoon taqreeban 6 hafte tak aa sakta hai 🌸\n• Pehle laal, phir gulabi, bhoora ya peela aur kam hota jata hai.\n• Pad aksar badlein aur safai rakhein.\nAgar ek ghante mein pad bhar jaye, bare lothray aayein, ya badbu ho, to foran hospital jaayein.",
+    "ur": "زچگی کے بعد خون تقریباً 6 ہفتے تک آ سکتا ہے 🌸\n• پہلے لال، پھر گلابی، بھورا یا پیلا اور کم ہوتا جاتا ہے۔\n• پیڈ اکثر بدلیں اور صفائی رکھیں۔\nاگر ایک گھنٹے میں پیڈ بھر جائے، بڑے لوتھڑے آئیں، یا بدبو ہو تو فوراً ہسپتال جائیں۔",
+    "sd": "ٻار ڄمڻ کان پوءِ رت لڳ ڀڳ 6 هفتن تائين اچي سگهي ٿو 🌸\n• پهرين ڳاڙهو، پوءِ گلابي، ناسي يا پيلو ۽ گهٽ ٿيندو وڃي ٿو.\n• پيڊ اڪثر بدلايو ۽ صفائي رکو.\nجيڪڏهن هڪ ڪلاڪ ۾ پيڊ ڀرجي وڃي، وڏا ڳوڙها اچن، يا بدبوءِ هجي ته فوري اسپتال وڃو.",
+    "en": "Bleeding can last about 6 weeks after birth 🌸\n• It is red at first, then pink, brown or yellowish, and gets lighter.\n• Change pads often and keep clean.\nIf a pad soaks in an hour, you pass large clots, or there is a bad smell, go to hospital now."
+   },
+   "review": {
+    "status": "Approved",
+    "comment": "Vetted by Swift Hygiene's gynaecologist (confirmed by Swift Hygiene) on 2026-12-06 (recorded with record_vetting.py)",
+    "reviewed_hash": "58a2632f18443177"
+   }
+  },
+  {
+   "id": "a_rest_food",
+   "topic": "after",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Aram aur khana",
+    "ur": "آرام اور خوراک",
+    "sd": "آرام ۽ کاڌو",
+    "en": "Rest and food"
+   },
+   "questions": {
+    "ro": [
+     "delivery ke baad kya khaoon",
+     "delivery ke baad aram",
+     "delivery ke baad kamzori",
+     "delivery ke baad khuraak"
+    ],
+    "ur": [
+     "زچگی کے بعد کیا کھاؤں",
+     "زچگی کے بعد کمزوری"
+    ],
+    "sd": [
+     "ٻار ڄمڻ کان پوءِ ڇا کائجي"
+    ],
+    "en": [
+     "what to eat after delivery",
+     "rest after birth",
+     "weakness after delivery"
+    ]
+   },
+   "keywords": [
+    "aram",
+    "kamzori",
+    "آرام",
+    "کمزوری",
+    "rest",
+    "weak",
+    "khaoon delivery"
+   ],
+   "answers": {
+    "ro": "Delivery ke baad jism ko waqt chahiye 🌸\n• Jitna ho sake aram karein.\n• Achha khayein: daal, anday, gosht, hari sabziyan, phal.\n• Paani khoob piyein, khaas kar doodh pilate hue.\nIron wali khuraak khoon ki kami poori karti hai.",
+    "ur": "زچگی کے بعد جسم کو وقت چاہیے 🌸\n• جتنا ہو سکے آرام کریں۔\n• اچھا کھائیں: دال، انڈے، گوشت، ہری سبزیاں، پھل۔\n• پانی خوب پئیں، خاص کر دودھ پلاتے ہوئے۔\nآئرن والی خوراک خون کی کمی پوری کرتی ہے۔",
+    "sd": "ٻار ڄمڻ کان پوءِ جسم کي وقت گهرجي 🌸\n• جيترو ٿي سگهي آرام ڪريو.\n• سٺو کائو: دال، آنا، گوشت، سائي ڀاڄي، ميوو.\n• پاڻي خوب پيئو، خاص ڪري کير پياريندي.\nلوهه واري غذا رت جي کوٽ پوري ڪري ٿي.",
+    "en": "Your body needs time after birth 🌸\n• Rest as much as you can.\n• Eat well: lentils, eggs, meat, green vegetables, fruit.\n• Drink plenty of water, especially while breastfeeding.\nIron rich food helps rebuild your blood."
+   },
+   "review": {
+    "status": "Approved",
+    "comment": "Vetted by Swift Hygiene's gynaecologist (confirmed by Swift Hygiene) on 2026-12-06 (recorded with record_vetting.py)",
+    "reviewed_hash": "bd617342747579f6"
+   }
+  },
+  {
+   "id": "a_breastfeed",
+   "topic": "after",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Doodh pilana",
+    "ur": "دودھ پلانا",
+    "sd": "کير پيارڻ",
+    "en": "Breastfeeding"
+   },
+   "questions": {
+    "ro": [
+     "bachay ko doodh kab pilayein",
+     "kitni baar doodh pilana chahiye",
+     "pehla peela doodh",
+     "doodh kam aata hai",
+     "feeding kaise karein"
+    ],
+    "ur": [
+     "بچے کو دودھ کب پلائیں",
+     "کتنی بار دودھ پلانا چاہیے",
+     "پہلا پیلا دودھ"
+    ],
+    "sd": [
+     "ٻار کي کير ڪڏهن پياريو"
+    ],
+    "en": [
+     "when should i start breastfeeding",
+     "how often to breastfeed",
+     "is the first yellow milk good"
+    ]
+   },
+   "keywords": [
+    "doodh",
+    "دودھ",
+    "کير",
+    "breastfeed",
+    "colostrum"
+   ],
+   "answers": {
+    "ro": "Paidaish ke pehle ghante mein doodh pilana shuru karein 🌸\n• Pehla peela doodh (colostrum) bachay ke liye bohat faidemand hai; zaroor pilayein.\n• Jab bacha chahe pilayein, din mein taqreeban 8 se 12 baar.\n• Khud paani aur khana achhi tarah lein.\nMushkil ho to Lady Health Worker se madad lein.",
+    "ur": "پیدائش کے پہلے گھنٹے میں دودھ پلانا شروع کریں 🌸\n• پہلا پیلا دودھ (کولوسٹرم) بچے کے لیے بہت فائدہ مند ہے؛ ضرور پلائیں۔\n• جب بچہ چاہے پلائیں، دن میں تقریباً 8 سے 12 بار۔\n• خود پانی اور کھانا اچھی طرح لیں۔\nمشکل ہو تو لیڈی ہیلتھ ورکر سے مدد لیں۔",
+    "sd": "ڄمڻ جي پهرين ڪلاڪ ۾ کير پيارڻ شروع ڪريو 🌸\n• پهريون پيلو کير (ڳهه) ٻار لاءِ تمام فائديمند آهي؛ ضرور پياريو.\n• جڏهن ٻار چاهي پياريو، ڏينهن ۾ لڳ ڀڳ 8 کان 12 ڀيرا.\n• پاڻ پاڻي ۽ کاڌو سٺي طرح وٺو.\nمشڪل هجي ته ليڊي هيلٿ ورڪر کان مدد وٺو.",
+    "en": "Start breastfeeding within the first hour after birth 🌸\n• The first yellow milk (colostrum) is very good for your baby; be sure to give it.\n• Feed whenever the baby wants, about 8 to 12 times a day.\n• Eat and drink well yourself.\nIf it is hard, ask a Lady Health Worker for help."
+   },
+   "review": {
+    "status": "Approved",
+    "comment": "Vetted by Swift Hygiene's gynaecologist (confirmed by Swift Hygiene) on 2026-12-06 (recorded with record_vetting.py)",
+    "reviewed_hash": "8ad113d44beeb0a8"
+   }
+  },
+  {
+   "id": "a_hygiene",
+   "topic": "after",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Delivery ke baad safai",
+    "ur": "زچگی کے بعد صفائی",
+    "sd": "ٻار ڄمڻ کان پوءِ صفائي",
+    "en": "Hygiene after birth"
+   },
+   "questions": {
+    "ro": [
+     "delivery ke baad safai kaise karein",
+     "delivery ke baad nahana",
+     "delivery ke baad pad",
+     "delivery ke baad saaf kaise rahein"
+    ],
+    "ur": [
+     "زچگی کے بعد صفائی کیسے کریں",
+     "زچگی کے بعد نہانا"
+    ],
+    "sd": [
+     "ٻار ڄمڻ کان پوءِ صفائي"
+    ],
+    "en": [
+     "hygiene after delivery",
+     "can i bathe after giving birth"
+    ]
+   },
+   "keywords": [
+    "safai delivery",
+    "nahana delivery",
+    "صفائی زچگی",
+    "hygiene birth"
+   ],
+   "answers": {
+    "ro": "Delivery ke baad safai infection se bachati hai 🌸\n• Private jagah ko saaf paani se dhoyein.\n• Pad aksar badlein.\n• Pad badalne se pehle aur baad haath dhoyein.\nBadbu wala paani ya bukhar ho to foran hospital jaayein.",
+    "ur": "زچگی کے بعد صفائی انفیکشن سے بچاتی ہے 🌸\n• نجی حصے کو صاف پانی سے دھوئیں۔\n• پیڈ اکثر بدلیں۔\n• پیڈ بدلنے سے پہلے اور بعد ہاتھ دھوئیں۔\nبدبو والا پانی یا بخار ہو تو فوراً ہسپتال جائیں۔",
+    "sd": "ٻار ڄمڻ کان پوءِ صفائي انفيڪشن کان بچائي ٿي 🌸\n• ذاتي حصي کي صاف پاڻي سان ڌوئو.\n• پيڊ اڪثر بدلايو.\n• پيڊ بدلائڻ کان اڳ ۽ پوءِ هٿ ڌوئو.\nبدبوءِ وارو پاڻي يا بخار هجي ته فوري اسپتال وڃو.",
+    "en": "Keeping clean after birth prevents infection 🌸\n• Wash the private area with clean water.\n• Change pads often.\n• Wash your hands before and after changing.\nIf there is bad smelling discharge or fever, go to hospital now."
+   },
+   "review": {
+    "status": "Approved",
+    "comment": "Vetted by Swift Hygiene's gynaecologist (confirmed by Swift Hygiene) on 2026-12-06 (recorded with record_vetting.py)",
+    "reviewed_hash": "29c102c10a289a5d"
+   }
+  },
+  {
+   "id": "a_mood",
+   "topic": "after",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Udaasi aur rona",
+    "ur": "اداسی اور رونا",
+    "sd": "اداسي ۽ روئڻ",
+    "en": "Feeling low"
+   },
+   "questions": {
+    "ro": [
+     "delivery ke baad udaas rehti hoon",
+     "rona aata hai delivery ke baad",
+     "delivery ke baad dil udaas",
+     "delivery ke baad pareshani",
+     "baby blues",
+     "delivery ke baad dil ghabrata hai",
+     "delivery ke baad bohat rona aata hai",
+     "dil bhaari rehta hai delivery ke baad",
+     "bachay ke baad udaasi"
+    ],
+    "ur": [
+     "زچگی کے بعد اداس رہتی ہوں",
+     "رونا آتا ہے"
+    ],
+    "sd": [
+     "ٻار ڄمڻ کان پوءِ اداس آهيان"
+    ],
+    "en": [
+     "i feel sad after giving birth",
+     "crying after delivery",
+     "baby blues"
+    ]
+   },
+   "keywords": [
+    "udaas",
+    "rona",
+    "pareshan",
+    "اداس",
+    "رونا",
+    "sad",
+    "cry",
+    "depressed",
+    "اداسي"
+   ],
+   "answers": {
+    "ro": "Delivery ke baad pehle 2 hafte udaasi ya rona aana aam hai; aap akeli nahi 🌸\n• Aram karein aur ghar walon se madad maangein.\n• Kisi apne se dil ki baat karein.\nAgar yeh 2 hafte se zyada rahe ya bohat zyada ho, to doctor ko dikhayein. Agar khud ko ya bachay ko nuqsan ke khayal aayein, to abhi kisi bharosemand shakhs ko batayein aur hospital jaayein.",
+    "ur": "زچگی کے بعد پہلے 2 ہفتے اداسی یا رونا آنا عام ہے؛ آپ اکیلی نہیں 🌸\n• آرام کریں اور گھر والوں سے مدد مانگیں۔\n• کسی اپنے سے دل کی بات کریں۔\nاگر یہ 2 ہفتے سے زیادہ رہے یا بہت زیادہ ہو تو ڈاکٹر کو دکھائیں۔ اگر خود کو یا بچے کو نقصان کے خیال آئیں تو ابھی کسی بھروسہ مند شخص کو بتائیں اور ہسپتال جائیں۔",
+    "sd": "ٻار ڄمڻ کان پوءِ پهرين 2 هفتن ۾ اداسي يا روئڻ عام آهي؛ توهان اڪيلا ناهيو 🌸\n• آرام ڪريو ۽ گهر وارن کان مدد گهرو.\n• ڪنهن پنهنجي سان دل جي ڳالهه ڪريو.\nجيڪڏهن اهو 2 هفتن کان وڌيڪ رهي يا تمام گهڻو هجي ته ڊاڪٽر کي ڏيکاريو. جيڪڏهن پاڻ کي يا ٻار کي نقصان جا خيال اچن ته هاڻي ئي ڪنهن ڀروسي واري ماڻهوءَ کي ٻڌايو ۽ اسپتال وڃو.",
+    "en": "Feeling low or tearful in the first 2 weeks after birth is common; you are not alone 🌸\n• Rest and ask your family for help.\n• Talk to someone close to you.\nIf it lasts more than 2 weeks or feels very strong, see a doctor. If you have thoughts of harming yourself or your baby, tell someone you trust right now and go to hospital."
+   },
+   "review": {
+    "status": "Approved",
+    "comment": "Vetted by Swift Hygiene's gynaecologist (confirmed by Swift Hygiene) on 2026-12-06 (recorded with record_vetting.py)",
+    "reviewed_hash": "312069bf76d7a5e8"
+   }
+  },
+  {
+   "id": "a_checkup",
+   "topic": "after",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Delivery ke baad check up",
+    "ur": "زچگی کے بعد چیک اپ",
+    "sd": "ٻار ڄمڻ کان پوءِ چيڪ اپ",
+    "en": "Check ups after birth"
+   },
+   "questions": {
+    "ro": [
+     "delivery ke baad check up kab",
+     "delivery ke baad doctor ko kab dikhayein",
+     "postnatal checkup"
+    ],
+    "ur": [
+     "زچگی کے بعد چیک اپ کب"
+    ],
+    "sd": [
+     "ٻار ڄمڻ کان پوءِ چيڪ اپ ڪڏهن"
+    ],
+    "en": [
+     "when is the check up after birth",
+     "postnatal check up"
+    ]
+   },
+   "keywords": [
+    "checkup delivery",
+    "check up delivery",
+    "چیک اپ زچگی",
+    "postnatal"
+   ],
+   "answers": {
+    "ro": "Delivery ke baad do check up zaroori hain 🌸\n• Pehle hafte mein.\n• 6 hafte par.\nDoctor ya Lady Health Worker aap aur bachay dono ko dekhegi. Apna check up card saath rakhein.",
+    "ur": "زچگی کے بعد دو چیک اپ ضروری ہیں 🌸\n• پہلے ہفتے میں۔\n• 6 ہفتے پر۔\nڈاکٹر یا لیڈی ہیلتھ ورکر آپ اور بچے دونوں کو دیکھے گی۔ اپنا چیک اپ کارڈ ساتھ رکھیں۔",
+    "sd": "ٻار ڄمڻ کان پوءِ ٻه چيڪ اپ ضروري آهن 🌸\n• پهرين هفتي ۾.\n• 6 هفتن تي.\nڊاڪٽر يا ليڊي هيلٿ ورڪر توهان ۽ ٻار ٻنهي کي ڏسندي. پنهنجو چيڪ اپ ڪارڊ ساڻ رکو.",
+    "en": "Two check ups matter after birth 🌸\n• In the first week.\n• At 6 weeks.\nA doctor or Lady Health Worker will see you and your baby. Bring your check up card."
+   },
+   "review": {
+    "status": "Approved",
+    "comment": "Vetted by Swift Hygiene's gynaecologist (confirmed by Swift Hygiene) on 2026-12-06 (recorded with record_vetting.py)",
+    "reviewed_hash": "24a28993708543c3"
+   }
+  },
+  {
+   "id": "a_forty_days",
+   "topic": "after",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Chaalees din",
+    "ur": "چالیس دن",
+    "sd": "چاليهه ڏينهن",
+    "en": "The forty days"
+   },
+   "questions": {
+    "ro": [
+     "chaalees din mein kya karoon",
+     "delivery ke baad chaalees din",
+     "chilla mein kya karein",
+     "delivery ke baad apna khayal kaise rakhoon"
+    ],
+    "ur": [
+     "چالیس دن میں کیا کروں",
+     "چلہ میں کیا کریں",
+     "زچگی کے بعد اپنا خیال کیسے رکھوں"
+    ],
+    "sd": [
+     "چاليهن ڏينهن ۾ ڇا ڪجي",
+     "چلو"
+    ],
+    "en": [
+     "the forty days after birth",
+     "how to look after myself after delivery"
+    ]
+   },
+   "keywords": [
+    "chaalees",
+    "chilla",
+    "چالیس",
+    "چلہ",
+    "forty",
+    "چاليه",
+    "khayal"
+   ],
+   "answers": {
+    "ro": "Chaalees din aap ki sehat ka khaas waqt hai 🌸\n• Aram karein aur achha khayein.\n• Bachay ko doodh pilayein.\n• Safai rakhein, pad aksar badlein.\n• Pehle hafte aur 6 hafte par check up.\nBohat khoon, bukhar, badbu, shadeed sar dard ya saans mein mushkil ho to foran hospital jaayein.",
+    "ur": "چالیس دن آپ کی صحت کا خاص وقت ہے 🌸\n• آرام کریں اور اچھا کھائیں۔\n• بچے کو دودھ پلائیں۔\n• صفائی رکھیں، پیڈ اکثر بدلیں۔\n• پہلے ہفتے اور 6 ہفتے پر چیک اپ۔\nبہت خون، بخار، بدبو، شدید سر درد یا سانس میں مشکل ہو تو فوراً ہسپتال جائیں۔",
+    "sd": "چاليهه ڏينهن توهان جي صحت جو خاص وقت آهي 🌸\n• آرام ڪريو ۽ سٺو کائو.\n• ٻار کي کير پياريو.\n• صفائي رکو، پيڊ اڪثر بدلايو.\n• پهرين هفتي ۽ 6 هفتن تي چيڪ اپ.\nگهڻو رت، بخار، بدبوءِ، سخت مٿي جو سور يا ساهه ۾ تڪليف هجي ته فوري اسپتال وڃو.",
+    "en": "The forty days are a special time for your health 🌸\n• Rest and eat well.\n• Breastfeed your baby.\n• Keep clean and change pads often.\n• Check ups in the first week and at 6 weeks.\nGo to hospital now for heavy bleeding, fever, a bad smell, a severe headache or trouble breathing."
+   },
+   "review": {
+    "status": "Approved",
+    "comment": "Vetted by Swift Hygiene's gynaecologist (confirmed by Swift Hygiene) on 2026-12-06 (recorded with record_vetting.py)",
+    "reviewed_hash": "230278d4a3f63eed"
+   }
+  },
+  {
+   "id": "a_danger",
+   "topic": "after",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Delivery ke baad khatray",
+    "ur": "زچگی کے بعد خطرے",
+    "sd": "ٻار ڄمڻ کان پوءِ خطرا",
+    "en": "Danger signs after birth"
+   },
+   "questions": {
+    "ro": [
+     "delivery ke baad khatray ki nishaniyan",
+     "delivery ke baad kab hospital jayein"
+    ],
+    "ur": [
+     "زچگی کے بعد خطرے کی نشانیاں"
+    ],
+    "sd": [
+     "ٻار ڄمڻ کان پوءِ خطري جون نشانيون"
+    ],
+    "en": [
+     "danger signs after birth",
+     "when to go to hospital after delivery"
+    ]
+   },
+   "keywords": [
+    "khatray delivery",
+    "danger birth",
+    "خطرے زچگی",
+    "nishaniyan delivery"
+   ],
+   "answers": {
+    "ro": "Delivery ke baad inn mein se koi bhi ho to *foran hospital* jaayein 🚨\n• Bohat khoon (ek ghante mein pad bhar jaye) ya bare lothray\n• Bukhar ya kapkapi\n• Badbu wala paani\n• Shadeed sar dard ya nazar dhundli\n• Dora parna\n• Seene mein dard ya saans mein mushkil\n• Tang mein dard aur sujan\n• Pait mein shadeed dard\nAmbulance: 1122 ya Edhi 115.",
+    "ur": "زچگی کے بعد ان میں سے کوئی بھی ہو تو *فوراً ہسپتال* جائیں 🚨\n• بہت خون (ایک گھنٹے میں پیڈ بھر جائے) یا بڑے لوتھڑے\n• بخار یا کپکپی\n• بدبو والا پانی\n• شدید سر درد یا نظر دھندلی\n• دورہ پڑنا\n• سینے میں درد یا سانس میں مشکل\n• ٹانگ میں درد اور سوجن\n• پیٹ میں شدید درد\nایمبولینس: 1122 یا ایدھی 115۔",
+    "sd": "ٻار ڄمڻ کان پوءِ انهن مان ڪا به نشاني هجي ته *فوري اسپتال* وڃو 🚨\n• گهڻو رت (هڪ ڪلاڪ ۾ پيڊ ڀرجي وڃي) يا وڏا ڳوڙها\n• بخار يا ڏڪڻي\n• بدبوءِ وارو پاڻي\n• سخت مٿي جو سور يا نظر ڌنڌلي\n• دورو پوڻ\n• سيني ۾ سور يا ساهه ۾ تڪليف\n• ٽنگ ۾ سور ۽ سوڄ\n• پيٽ ۾ سخت سور\nايمبولينس: 1122 يا ايڌي 115.",
+    "en": "After birth, go to hospital *now* if you have any of these 🚨\n• Heavy bleeding (a pad soaked in an hour) or large clots\n• Fever or shivering\n• Bad smelling discharge\n• Severe headache or blurred vision\n• Fits\n• Chest pain or difficulty breathing\n• A painful, swollen leg\n• Severe tummy pain\nAmbulance: 1122 or Edhi 115."
+   },
+   "review": {
+    "status": "Approved",
+    "comment": "Vetted by Swift Hygiene's gynaecologist (confirmed by Swift Hygiene) on 2026-12-06 (recorded with record_vetting.py)",
+    "reviewed_hash": "67e0cff3a4e25a1a"
+   }
+  },
+  {
+   "id": "danger_common",
+   "topic": "danger",
+   "urgent": true,
+   "card": null,
+   "title": {
+    "ro": "common",
+    "ur": "common",
+    "sd": "common",
+    "en": "common"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "🚨 Yeh khatray ki nishani hai. *Abhi qareebi hospital jaayein*, intezar na karein.\n• Ghar walon ko batayein aur kisi ko saath le jaayein.\n• Ambulance: 1122 ya Edhi 115.",
+    "ur": "🚨 یہ خطرے کی نشانی ہے۔ *ابھی قریبی ہسپتال جائیں*، انتظار نہ کریں۔\n• گھر والوں کو بتائیں اور کسی کو ساتھ لے جائیں۔\n• ایمبولینس: 1122 یا ایدھی 115۔",
+    "sd": "🚨 هي خطري جي نشاني آهي. *هاڻي ئي ويجهي اسپتال وڃو*، انتظار نه ڪريو.\n• گهر وارن کي ٻڌايو ۽ ڪنهن کي ساڻ وٺي وڃو.\n• ايمبولينس: 1122 يا ايڌي 115.",
+    "en": "🚨 This is a danger sign. *Go to the nearest hospital now.* Do not wait.\n• Tell your family and take someone with you.\n• Ambulance: 1122 or Edhi 115."
+   },
+   "review": {
+    "status": "Approved",
+    "comment": "Vetted by Swift Hygiene's gynaecologist (confirmed by Swift Hygiene) on 2026-12-06 (recorded with record_vetting.py)",
+    "reviewed_hash": "42f4c0272cd1e561"
+   }
+  },
+  {
+   "id": "danger_preg_bleed",
+   "topic": "danger",
+   "urgent": true,
+   "card": "bleed",
+   "title": {
+    "ro": "preg_bleed",
+    "ur": "preg_bleed",
+    "sd": "preg_bleed",
+    "en": "preg_bleed"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "Hamal mein khoon aana normal nahi.",
+    "ur": "حمل میں خون آنا نارمل نہیں۔",
+    "sd": "حمل ۾ رت اچڻ عام ناهي.",
+    "en": "Bleeding in pregnancy is not normal."
+   },
+   "review": {
+    "status": "Approved",
+    "comment": "Vetted by Swift Hygiene's gynaecologist (confirmed by Swift Hygiene) on 2026-12-06 (recorded with record_vetting.py)",
+    "reviewed_hash": "45c35650481ac91f"
+   }
+  },
+  {
+   "id": "danger_heavy_bleed",
+   "topic": "danger",
+   "urgent": true,
+   "card": "bleed",
+   "title": {
+    "ro": "heavy_bleed",
+    "ur": "heavy_bleed",
+    "sd": "heavy_bleed",
+    "en": "heavy_bleed"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "Itna zyada khoon aana normal nahi.",
+    "ur": "اتنا زیادہ خون آنا نارمل نہیں۔",
+    "sd": "ايترو گهڻو رت اچڻ عام ناهي.",
+    "en": "Bleeding this heavily is not normal."
+   },
+   "review": {
+    "status": "Approved",
+    "comment": "Vetted by Swift Hygiene's gynaecologist (confirmed by Swift Hygiene) on 2026-12-06 (recorded with record_vetting.py)",
+    "reviewed_hash": "4efb01a78cdb124f"
+   }
+  },
+  {
+   "id": "danger_fits",
+   "topic": "danger",
+   "urgent": true,
+   "card": null,
+   "title": {
+    "ro": "fits",
+    "ur": "fits",
+    "sd": "fits",
+    "en": "fits"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "Dora parna (jhatke lagna) emergency hai. Use ek karwat par litayein aur munh mein kuch na dalein.",
+    "ur": "دورہ پڑنا (جھٹکے لگنا) ایمرجنسی ہے۔ اسے ایک کروٹ پر لٹائیں اور منہ میں کچھ نہ ڈالیں۔",
+    "sd": "دورو پوڻ (جهٽڪا لڳڻ) ايمرجنسي آهي. ان کي هڪ پاسي ليٽايو ۽ وات ۾ ڪجهه نه وجهو.",
+    "en": "Fits (shaking) are an emergency. Lie her on her side and put nothing in her mouth."
+   },
+   "review": {
+    "status": "Approved",
+    "comment": "Vetted by Swift Hygiene's gynaecologist (confirmed by Swift Hygiene) on 2026-12-06 (recorded with record_vetting.py)",
+    "reviewed_hash": "3068d5d9bbb46803"
+   }
+  },
+  {
+   "id": "danger_head",
+   "topic": "danger",
+   "urgent": true,
+   "card": "head",
+   "title": {
+    "ro": "head",
+    "ur": "head",
+    "sd": "head",
+    "en": "head"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "Shadeed sar dard ya nazar dhundli hona normal nahi, khaas kar hamal mein ya delivery ke baad.",
+    "ur": "شدید سر درد یا نظر دھندلی ہونا نارمل نہیں، خاص کر حمل میں یا زچگی کے بعد۔",
+    "sd": "سخت مٿي جو سور يا نظر ڌنڌلي ٿيڻ عام ناهي، خاص ڪري حمل ۾ يا ٻار ڄمڻ کان پوءِ.",
+    "en": "A severe headache or blurred vision is not normal, especially in pregnancy or after birth."
+   },
+   "review": {
+    "status": "Approved",
+    "comment": "Vetted by Swift Hygiene's gynaecologist (confirmed by Swift Hygiene) on 2026-12-06 (recorded with record_vetting.py)",
+    "reviewed_hash": "29e05e1b9678790b"
+   }
+  },
+  {
+   "id": "danger_swell",
+   "topic": "danger",
+   "urgent": true,
+   "card": "swell",
+   "title": {
+    "ro": "swell",
+    "ur": "swell",
+    "sd": "swell",
+    "en": "swell"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "Chehre ya haathon par achanak sujan normal nahi.",
+    "ur": "چہرے یا ہاتھوں پر اچانک سوجن نارمل نہیں۔",
+    "sd": "منهن يا هٿن تي اوچتو سوڄ عام ناهي.",
+    "en": "Sudden swelling of the face or hands is not normal."
+   },
+   "review": {
+    "status": "Approved",
+    "comment": "Vetted by Swift Hygiene's gynaecologist (confirmed by Swift Hygiene) on 2026-12-06 (recorded with record_vetting.py)",
+    "reviewed_hash": "a31231d2ffdf999c"
+   }
+  },
+  {
+   "id": "danger_breathing",
+   "topic": "danger",
+   "urgent": true,
+   "card": null,
+   "title": {
+    "ro": "breathing",
+    "ur": "breathing",
+    "sd": "breathing",
+    "en": "breathing"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "Saans mein mushkil ya seene mein dard normal nahi.",
+    "ur": "سانس میں مشکل یا سینے میں درد نارمل نہیں۔",
+    "sd": "ساهه ۾ تڪليف يا سيني ۾ سور عام ناهي.",
+    "en": "Difficulty breathing or chest pain is not normal."
+   },
+   "review": {
+    "status": "Approved",
+    "comment": "Vetted by Swift Hygiene's gynaecologist (confirmed by Swift Hygiene) on 2026-12-06 (recorded with record_vetting.py)",
+    "reviewed_hash": "62759007464a0d65"
+   }
+  },
+  {
+   "id": "danger_fever",
+   "topic": "danger",
+   "urgent": true,
+   "card": "fever",
+   "title": {
+    "ro": "fever",
+    "ur": "fever",
+    "sd": "fever",
+    "en": "fever"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "Tez bukhar normal nahi, khaas kar hamal mein ya delivery ke baad.",
+    "ur": "تیز بخار نارمل نہیں، خاص کر حمل میں یا زچگی کے بعد۔",
+    "sd": "تيز بخار عام ناهي، خاص ڪري حمل ۾ يا ٻار ڄمڻ کان پوءِ.",
+    "en": "A high fever is not normal, especially in pregnancy or after birth."
+   },
+   "review": {
+    "status": "Approved",
+    "comment": "Vetted by Swift Hygiene's gynaecologist (confirmed by Swift Hygiene) on 2026-12-06 (recorded with record_vetting.py)",
+    "reviewed_hash": "90c927e9866679a0"
+   }
+  },
+  {
+   "id": "danger_baby",
+   "topic": "danger",
+   "urgent": true,
+   "card": "baby",
+   "title": {
+    "ro": "baby",
+    "ur": "baby",
+    "sd": "baby",
+    "en": "baby"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "Bachay ki harkat kam ya band hona normal nahi.",
+    "ur": "بچے کی حرکت کم یا بند ہونا نارمل نہیں۔",
+    "sd": "ٻار جي حرڪت گهٽ يا بند ٿيڻ عام ناهي.",
+    "en": "Your baby moving less or not at all is not normal."
+   },
+   "review": {
+    "status": "Approved",
+    "comment": "Vetted by Swift Hygiene's gynaecologist (confirmed by Swift Hygiene) on 2026-12-06 (recorded with record_vetting.py)",
+    "reviewed_hash": "d20a144fcbacaf94"
+   }
+  },
+  {
+   "id": "danger_water",
+   "topic": "danger",
+   "urgent": true,
+   "card": "water",
+   "title": {
+    "ro": "water",
+    "ur": "water",
+    "sd": "water",
+    "en": "water"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "Waqt se pehle pani girna normal nahi.",
+    "ur": "وقت سے پہلے پانی گرنا نارمل نہیں۔",
+    "sd": "وقت کان اڳ پاڻي وهڻ عام ناهي.",
+    "en": "Waters breaking early is not normal."
+   },
+   "review": {
+    "status": "Approved",
+    "comment": "Vetted by Swift Hygiene's gynaecologist (confirmed by Swift Hygiene) on 2026-12-06 (recorded with record_vetting.py)",
+    "reviewed_hash": "7f8f6d8fb1de12b8"
+   }
+  },
+  {
+   "id": "danger_labour",
+   "topic": "danger",
+   "urgent": true,
+   "card": null,
+   "title": {
+    "ro": "labour",
+    "ur": "labour",
+    "sd": "labour",
+    "en": "labour"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "37 hafte se pehle delivery jaisa dard normal nahi.",
+    "ur": "37 ہفتے سے پہلے زچگی جیسا درد نارمل نہیں۔",
+    "sd": "37 هفتن کان اڳ ٻار ڄمڻ جهڙو سور عام ناهي.",
+    "en": "Labour pains before 37 weeks are not normal."
+   },
+   "review": {
+    "status": "Approved",
+    "comment": "Vetted by Swift Hygiene's gynaecologist (confirmed by Swift Hygiene) on 2026-12-06 (recorded with record_vetting.py)",
+    "reviewed_hash": "5c16a05c53f633f2"
+   }
+  },
+  {
+   "id": "danger_faint",
+   "topic": "danger",
+   "urgent": true,
+   "card": null,
+   "title": {
+    "ro": "faint",
+    "ur": "faint",
+    "sd": "faint",
+    "en": "faint"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "Behosh hona ya bohat chakkar aana normal nahi.",
+    "ur": "بے ہوش ہونا یا بہت چکر آنا نارمل نہیں۔",
+    "sd": "بيهوش ٿيڻ يا تمام گهڻا چڪر اچڻ عام ناهي.",
+    "en": "Fainting or severe dizziness is not normal."
+   },
+   "review": {
+    "status": "Approved",
+    "comment": "Vetted by Swift Hygiene's gynaecologist (confirmed by Swift Hygiene) on 2026-12-06 (recorded with record_vetting.py)",
+    "reviewed_hash": "e6dbe437fd519eaf"
+   }
+  },
+  {
+   "id": "danger_discharge",
+   "topic": "danger",
+   "urgent": true,
+   "card": null,
+   "title": {
+    "ro": "discharge",
+    "ur": "discharge",
+    "sd": "discharge",
+    "en": "discharge"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "Delivery ke baad badbu wala paani infection ki nishani ho sakta hai.",
+    "ur": "زچگی کے بعد بدبو والا پانی انفیکشن کی نشانی ہو سکتا ہے۔",
+    "sd": "ٻار ڄمڻ کان پوءِ بدبوءِ وارو پاڻي انفيڪشن جي نشاني ٿي سگهي ٿو.",
+    "en": "Bad smelling discharge after birth can be a sign of infection."
+   },
+   "review": {
+    "status": "Approved",
+    "comment": "Vetted by Swift Hygiene's gynaecologist (confirmed by Swift Hygiene) on 2026-12-06 (recorded with record_vetting.py)",
+    "reviewed_hash": "cc3a800339938c70"
+   }
+  },
+  {
+   "id": "danger_leg",
+   "topic": "danger",
+   "urgent": true,
+   "card": null,
+   "title": {
+    "ro": "leg",
+    "ur": "leg",
+    "sd": "leg",
+    "en": "leg"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "Tang mein dard aur sujan khatarnak ho sakti hai.",
+    "ur": "ٹانگ میں درد اور سوجن خطرناک ہو سکتی ہے۔",
+    "sd": "ٽنگ ۾ سور ۽ سوڄ خطرناڪ ٿي سگهي ٿي.",
+    "en": "A painful, swollen leg can be dangerous."
+   },
+   "review": {
+    "status": "Approved",
+    "comment": "Vetted by Swift Hygiene's gynaecologist (confirmed by Swift Hygiene) on 2026-12-06 (recorded with record_vetting.py)",
+    "reviewed_hash": "a75326b9af32c335"
+   }
+  },
+  {
+   "id": "danger_pain",
+   "topic": "danger",
+   "urgent": true,
+   "card": null,
+   "title": {
+    "ro": "pain",
+    "ur": "pain",
+    "sd": "pain",
+    "en": "pain"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "Pait mein shadeed dard normal nahi.",
+    "ur": "پیٹ میں شدید درد نارمل نہیں۔",
+    "sd": "پيٽ ۾ سخت سور عام ناهي.",
+    "en": "Severe tummy pain is not normal."
+   },
+   "review": {
+    "status": "Approved",
+    "comment": "Vetted by Swift Hygiene's gynaecologist (confirmed by Swift Hygiene) on 2026-12-06 (recorded with record_vetting.py)",
+    "reviewed_hash": "b20a0e33ac915125"
+   }
+  },
+  {
+   "id": "danger_selfharm",
+   "topic": "danger",
+   "urgent": true,
+   "card": null,
+   "title": {
+    "ro": "selfharm",
+    "ur": "selfharm",
+    "sd": "selfharm",
+    "en": "selfharm"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "Aap akeli nahi hain 💗 Jo aap mehsoos kar rahi hain, us ka ilaaj hai.\n• Abhi kisi bharosemand shakhs ko batayein aur unhein apne paas bulayein.\n• Agar khud ko ya bachay ko nuqsan ka khatra ho, to abhi hospital jaayein ya 1122 / Edhi 115 par call karein.\nAap ki zindagi qeemti hai.",
+    "ur": "آپ اکیلی نہیں ہیں 💗 جو آپ محسوس کر رہی ہیں، اس کا علاج ہے۔\n• ابھی کسی بھروسہ مند شخص کو بتائیں اور انہیں اپنے پاس بلائیں۔\n• اگر خود کو یا بچے کو نقصان کا خطرہ ہو تو ابھی ہسپتال جائیں یا 1122 / ایدھی 115 پر کال کریں۔\nآپ کی زندگی قیمتی ہے۔",
+    "sd": "توهان اڪيلا ناهيو 💗 جيڪو توهان محسوس ڪري رهيا آهيو، ان جو علاج آهي.\n• هاڻي ئي ڪنهن ڀروسي واري ماڻهوءَ کي ٻڌايو ۽ انهن کي پاڻ وٽ سڏايو.\n• جيڪڏهن پاڻ کي يا ٻار کي نقصان جو خطرو هجي ته هاڻي ئي اسپتال وڃو يا 1122 / ايڌي 115 تي ڪال ڪريو.\nتوهان جي زندگي قيمتي آهي.",
+    "en": "You are not alone 💗 What you are feeling can be treated.\n• Tell someone you trust right now and ask them to be with you.\n• If you might harm yourself or your baby, go to hospital now or call 1122 / Edhi 115.\nYour life matters."
+   },
+   "review": {
+    "status": "Approved",
+    "comment": "Vetted by Swift Hygiene's gynaecologist (confirmed by Swift Hygiene) on 2026-12-06 (recorded with record_vetting.py)",
+    "reviewed_hash": "cfd310a8ed85de34"
+   }
+  },
+  {
+   "id": "l_pehla_1",
+   "topic": "lesson:pehla",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Kya ho raha hai?",
+    "ur": "کیا ہو رہا ہے؟",
+    "sd": "ڇا ٿي رهيو آهي؟",
+    "en": "What is happening?"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "Sabaq 1: Period kya hai? 🌸\nHar mahine jism bachedani ke andar ek naram tah banata hai. Jab zaroorat nahi hoti, to yeh tah khoon ke saath bahar nikal jaati hai. Isi ko period ya mahwari kehte hain.\n• Yeh sehatmand jism ki nishani hai, gandagi ya bimari nahi.\n• Aksar 10 se 15 saal ki umar mein shuru hota hai.\n• Har larki ke saath hota hai: aap akeli nahi.",
+    "ur": "سبق 1: ماہواری کیا ہے؟ 🌸\nہر مہینے جسم بچہ دانی کے اندر ایک نرم تہہ بناتا ہے۔ جب ضرورت نہیں ہوتی تو یہ تہہ خون کے ساتھ باہر نکل جاتی ہے۔ اسی کو ماہواری کہتے ہیں۔\n• یہ صحت مند جسم کی نشانی ہے، گندگی یا بیماری نہیں۔\n• اکثر 10 سے 15 سال کی عمر میں شروع ہوتی ہے۔\n• ہر لڑکی کے ساتھ ہوتا ہے: آپ اکیلی نہیں۔",
+    "sd": "سبق 1: حيض ڇا آهي؟ 🌸\nهر مهيني جسم ٻچيداني اندر هڪ نرم تهه ٺاهي ٿو. جڏهن ضرورت نه هجي ته اها تهه رت سان گڏ ٻاهر نڪري ٿي. ان کي حيض چئبو آهي.\n• اها صحتمند جسم جي نشاني آهي، گندگي يا بيماري ناهي.\n• اڪثر 10 کان 15 سالن جي عمر ۾ شروع ٿئي ٿو.\n• هر ڇوڪريءَ سان ٿئي ٿو: توهان اڪيلي ناهيو.",
+    "en": "Lesson 1: What is a period? 🌸\nEvery month the body builds a soft lining inside the womb. When it is not needed, the lining leaves the body with some blood. This is a period.\n• It is a sign of a healthy body, not dirt or illness.\n• It usually starts between ages 10 and 15.\n• It happens to every girl: you are not alone."
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "l_pehla_2",
+   "topic": "lesson:pehla",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Kitne din, kab",
+    "ur": "کتنے دن، کب",
+    "sd": "ڪيترا ڏينهن، ڪڏهن",
+    "en": "How long, how often"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "Sabaq 2: Kitne din aur kab? 📅\n• Period aksar 2 se 7 din rehta hai.\n• Aam tor par har 21 se 35 din baad aata hai.\n• Pehle 1 se 2 saal be qaida hona aam hai.\n• Khoon ka rang laal se bhoora ho sakta hai.\nPERIOD likh kar tareekh save karein, NEXT likh kar agla period dekhein.",
+    "ur": "سبق 2: کتنے دن اور کب؟ 📅\n• ماہواری اکثر 2 سے 7 دن رہتی ہے۔\n• عام طور پر ہر 21 سے 35 دن بعد آتی ہے۔\n• پہلے 1 سے 2 سال بے قاعدہ ہونا عام ہے۔\n• خون کا رنگ لال سے بھورا ہو سکتا ہے۔\nPERIOD لکھ کر تاریخ محفوظ کریں، NEXT لکھ کر اگلی ماہواری دیکھیں۔",
+    "sd": "سبق 2: ڪيترا ڏينهن ۽ ڪڏهن؟ 📅\n• حيض اڪثر 2 کان 7 ڏينهن رهي ٿو.\n• عام طور هر 21 کان 35 ڏينهن کان پوءِ اچي ٿو.\n• پهريان 1 کان 2 سال بي قاعدو هجڻ عام آهي.\n• رت جو رنگ ڳاڙهي کان ناسي ٿي سگهي ٿو.\nPERIOD لکي تاريخ محفوظ ڪريو، NEXT لکي ايندڙ حيض ڏسو.",
+    "en": "Lesson 2: How long and how often? 📅\n• A period usually lasts 2 to 7 days.\n• It usually comes every 21 to 35 days.\n• In the first 1 to 2 years it is often irregular.\n• The blood can be red or brown.\nType PERIOD to save the date and NEXT to see your next one."
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "l_pehla_3",
+   "topic": "lesson:pehla",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Pad kaise lagayein",
+    "ur": "پیڈ کیسے لگائیں",
+    "sd": "پيڊ ڪيئن لڳايون",
+    "en": "Using a pad"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "Sabaq 3: Pad kaise lagayein aur badlein 🩹\n• Pehle haath dhoyein.\n• Pad ko underwear ke beech mein chipkayein.\n• Har 4 se 6 ghante baad badlein, zaroorat ho to pehle.\n• Kapra istemal karein to saaf, sabun se dhoya aur dhoop mein sukhaya hua ho.\n• School jaate waqt bag mein ek extra pad rakhein.",
+    "ur": "سبق 3: پیڈ کیسے لگائیں اور بدلیں 🩹\n• پہلے ہاتھ دھوئیں۔\n• پیڈ کو انڈرویئر کے بیچ میں چپکائیں۔\n• ہر 4 سے 6 گھنٹے بعد بدلیں، ضرورت ہو تو پہلے۔\n• کپڑا استعمال کریں تو صاف، صابن سے دھلا اور دھوپ میں سکھایا ہوا ہو۔\n• اسکول جاتے وقت بیگ میں ایک اضافی پیڈ رکھیں۔",
+    "sd": "سبق 3: پيڊ ڪيئن لڳايون ۽ بدلايون 🩹\n• پهريان هٿ ڌوئو.\n• پيڊ کي انڊرويئر جي وچ ۾ چنبڙايو.\n• هر 4 کان 6 ڪلاڪن کان پوءِ بدلايو، ضرورت هجي ته اڳ ۾.\n• ڪپڙو استعمال ڪريو ته صاف، صابڻ سان ڌوتل ۽ اُس ۾ سڪايل هجي.\n• اسڪول ويندي بيگ ۾ هڪ اضافي پيڊ رکو.",
+    "en": "Lesson 3: Using and changing a pad 🩹\n• Wash your hands first.\n• Stick the pad in the middle of your underwear.\n• Change it every 4 to 6 hours, sooner if needed.\n• If you use cloth, it should be clean, washed with soap and dried in the sun.\n• Keep a spare pad in your school bag."
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "l_pehla_4",
+   "topic": "lesson:pehla",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Pad kaise phenkein",
+    "ur": "پیڈ کیسے پھینکیں",
+    "sd": "پيڊ ڪيئن اڇلايون",
+    "en": "Throwing pads away"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "Sabaq 4: Istemal shuda pad kaise phenkein 🗑️\n• Pad ko lapet kar kaghaz ya theli mein band karein.\n• Koode daan mein daalein.\n• Toilet mein na bahayein, nali band ho jaati hai.\n• Phir haath sabun se dhoyein.",
+    "ur": "سبق 4: استعمال شدہ پیڈ کیسے پھینکیں 🗑️\n• پیڈ کو لپیٹ کر کاغذ یا تھیلی میں بند کریں۔\n• کوڑے دان میں ڈالیں۔\n• ٹوائلٹ میں نہ بہائیں، نالی بند ہو جاتی ہے۔\n• پھر ہاتھ صابن سے دھوئیں۔",
+    "sd": "سبق 4: استعمال ٿيل پيڊ ڪيئن اڇلايون 🗑️\n• پيڊ کي ويڙهي ڪاغذ يا ٿيلهي ۾ بند ڪريو.\n• ڪچري دان ۾ وجهو.\n• ٽوائليٽ ۾ نه وهايو، نالي بند ٿي ويندي آهي.\n• پوءِ هٿ صابڻ سان ڌوئو.",
+    "en": "Lesson 4: Throwing a used pad away 🗑️\n• Roll it up and wrap it in paper or a bag.\n• Put it in the bin.\n• Do not flush it: it blocks drains.\n• Then wash your hands with soap."
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "l_pehla_5",
+   "topic": "lesson:pehla",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Dard aur doctor",
+    "ur": "درد اور ڈاکٹر",
+    "sd": "سور ۽ ڊاڪٽر",
+    "en": "Pain and the doctor"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "Sabaq 5: Dard, nahana aur doctor 🌷\n• Halka pet dard aam hai: pet par garam paani ki bottle, halki chehal qadmi aur paani madad karte hain.\n• Period mein nahana bilkul theek hai aur safai ke liye achha hai.\n• Aap school ja sakti hain aur khel sakti hain.\nLady doctor ko dikhayein agar: dard school se rok de, 7 din se zyada khoon aaye, har ghante pad bhar jaye, ya 15 saal ki umar tak period shuru na ho.",
+    "ur": "سبق 5: درد، نہانا اور ڈاکٹر 🌷\n• ہلکا پیٹ درد عام ہے: پیٹ پر گرم پانی کی بوتل، ہلکی چہل قدمی اور پانی مدد کرتے ہیں۔\n• ماہواری میں نہانا بالکل ٹھیک ہے اور صفائی کے لیے اچھا ہے۔\n• آپ اسکول جا سکتی ہیں اور کھیل سکتی ہیں۔\nلیڈی ڈاکٹر کو دکھائیں اگر: درد اسکول سے روک دے، 7 دن سے زیادہ خون آئے، ہر گھنٹے پیڈ بھر جائے، یا 15 سال کی عمر تک ماہواری شروع نہ ہو۔",
+    "sd": "سبق 5: سور، وهنجڻ ۽ ڊاڪٽر 🌷\n• هلڪو پيٽ سور عام آهي: پيٽ تي گرم پاڻيءَ جي بوتل، هلڪو گھمڻ ۽ پاڻي مدد ڪن ٿا.\n• حيض ۾ وهنجڻ بلڪل ٺيڪ آهي ۽ صفائيءَ لاءِ سٺو آهي.\n• توهان اسڪول وڃي سگهو ٿا ۽ کيڏي سگهو ٿا.\nليڊي ڊاڪٽر کي ڏيکاريو جيڪڏهن: سور اسڪول کان روڪي، 7 ڏينهن کان وڌيڪ رت اچي، هر ڪلاڪ پيڊ ڀرجي وڃي، يا 15 سالن جي عمر تائين حيض شروع نه ٿئي.",
+    "en": "Lesson 5: Pain, bathing and the doctor 🌷\n• Mild tummy pain is common: a hot water bottle, a gentle walk and water help.\n• Bathing during your period is fine and good for hygiene.\n• You can go to school and play.\nSee a lady doctor if pain keeps you from school, bleeding lasts more than 7 days, you soak a pad every hour, or periods have not started by age 15."
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "l_maabeti_1",
+   "topic": "lesson:maabeti",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Pehle se baat karein",
+    "ur": "پہلے سے بات کریں",
+    "sd": "اڳ ۾ ڳالهايو",
+    "en": "Talk early"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "Maa aur beti 1: Pehle se baat karein 💞\nAadhi larkiyon ko pehle period se pehle kuch pata nahi hota, aur woh dar jaati hain.\n• Beti se 8 se 10 saal ki umar mein, period shuru hone se pehle baat karein.\n• Pyaar se aur seedhe alfaaz mein: \"Yeh har larki ke saath hota hai, is ka matlab hai tum bari ho rahi ho.\"\n• Use batayein ke woh kabhi bhi aap se pooch sakti hai.",
+    "ur": "ماں اور بیٹی 1: پہلے سے بات کریں 💞\nآدھی لڑکیوں کو پہلی ماہواری سے پہلے کچھ پتا نہیں ہوتا، اور وہ ڈر جاتی ہیں۔\n• بیٹی سے 8 سے 10 سال کی عمر میں، ماہواری شروع ہونے سے پہلے بات کریں۔\n• پیار سے اور سیدھے الفاظ میں: \"یہ ہر لڑکی کے ساتھ ہوتا ہے، اس کا مطلب ہے تم بڑی ہو رہی ہو۔\"\n• اسے بتائیں کہ وہ کبھی بھی آپ سے پوچھ سکتی ہے۔",
+    "sd": "ماءُ ۽ ڌيءَ 1: اڳ ۾ ڳالهايو 💞\nاڌ ڇوڪرين کي پهرين حيض کان اڳ ڪجهه به خبر ناهي هوندي، ۽ اهي ڊڄي وڃن ٿيون.\n• ڌيءَ سان 8 کان 10 سالن جي عمر ۾، حيض شروع ٿيڻ کان اڳ ڳالهايو.\n• پيار سان ۽ سڌن لفظن ۾: \"اهو هر ڇوڪريءَ سان ٿئي ٿو، ان جو مطلب آهي تون وڏي ٿي رهي آهين.\"\n• کيس ٻڌايو ته هوءَ ڪڏهن به توهان کان پڇي سگهي ٿي.",
+    "en": "Mother and daughter 1: Talk early 💞\nAbout half of girls know nothing before their first period, and many are frightened.\n• Talk to your daughter at 8 to 10, before her periods start.\n• Be loving and simple: \"This happens to every girl. It means you are growing up.\"\n• Tell her she can always ask you."
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "l_maabeti_2",
+   "topic": "lesson:maabeti",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Kya batayein",
+    "ur": "کیا بتائیں",
+    "sd": "ڇا ٻڌايون",
+    "en": "What to tell her"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "Maa aur beti 2: Kya batayein ✅\n• Period kya hai aur kitne din rehta hai.\n• Pad kaise lagana, badalna aur phenkna hai.\n• School bag mein extra pad rakhna.\n• Dard mein garam bottle aur aram.\n• Kab aap ko foran batana hai: bohat dard ya bohat khoon.\nRehnuma ka *Pehla period* course aap ki beti ke liye hai: woh apne phone se MENU > Mahwari mein dekh sakti hai.",
+    "ur": "ماں اور بیٹی 2: کیا بتائیں ✅\n• ماہواری کیا ہے اور کتنے دن رہتی ہے۔\n• پیڈ کیسے لگانا، بدلنا اور پھینکنا ہے۔\n• اسکول بیگ میں اضافی پیڈ رکھنا۔\n• درد میں گرم بوتل اور آرام۔\n• کب آپ کو فوراً بتانا ہے: بہت درد یا بہت خون۔\nرہنما کا *پہلی ماہواری* کورس آپ کی بیٹی کے لیے ہے: وہ اپنے فون سے MENU > ماہواری میں دیکھ سکتی ہے۔",
+    "sd": "ماءُ ۽ ڌيءَ 2: ڇا ٻڌايون ✅\n• حيض ڇا آهي ۽ ڪيترا ڏينهن رهي ٿو.\n• پيڊ ڪيئن لڳائڻ، بدلائڻ ۽ اڇلائڻ آهي.\n• اسڪول بيگ ۾ اضافي پيڊ رکڻ.\n• سور ۾ گرم بوتل ۽ آرام.\n• ڪڏهن توهان کي فوري ٻڌائڻ آهي: گهڻو سور يا گهڻو رت.\nرهنما جو *پهريون حيض* ڪورس توهان جي ڌيءَ لاءِ آهي: هوءَ پنهنجي فون تان MENU > حيض ۾ ڏسي سگهي ٿي.",
+    "en": "Mother and daughter 2: What to tell her ✅\n• What a period is and how long it lasts.\n• How to put on, change and throw away a pad.\n• To keep a spare pad in her school bag.\n• A hot water bottle and rest for pain.\n• When to tell you at once: very bad pain or very heavy bleeding.\nRehnuma's *First period* course is made for her: she can open it on her own phone under MENU > Periods."
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "l_maabeti_3",
+   "topic": "lesson:maabeti",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Ghalat fehmiyan",
+    "ur": "غلط فہمیاں",
+    "sd": "غلط فهميون",
+    "en": "Myths"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "Maa aur beti 3: Ghalat fehmiyan door karein 💡\n• \"Period mein nahana mana hai\": ghalat. Nahana safai ke liye achha hai.\n• \"Khatti cheez ya achaar nuqsan deta hai\": ghalat. Achhi aur poori ghiza khayein.\n• \"Period gandagi hai\": ghalat. Yeh sehat ki nishani hai.\n• \"Period mein school ya khel band\": ghalat. Sab jaari rakh sakti hai.\nApni beti ko bharosa dein ke us ka jism theek kaam kar raha hai.",
+    "ur": "ماں اور بیٹی 3: غلط فہمیاں دور کریں 💡\n• \"ماہواری میں نہانا منع ہے\": غلط۔ نہانا صفائی کے لیے اچھا ہے۔\n• \"کھٹی چیز یا اچار نقصان دیتا ہے\": غلط۔ اچھی اور پوری غذا کھائیں۔\n• \"ماہواری گندگی ہے\": غلط۔ یہ صحت کی نشانی ہے۔\n• \"ماہواری میں اسکول یا کھیل بند\": غلط۔ سب جاری رکھ سکتی ہے۔\nاپنی بیٹی کو بھروسہ دیں کہ اس کا جسم ٹھیک کام کر رہا ہے۔",
+    "sd": "ماءُ ۽ ڌيءَ 3: غلط فهميون دور ڪريو 💡\n• \"حيض ۾ وهنجڻ منع آهي\": غلط. وهنجڻ صفائيءَ لاءِ سٺو آهي.\n• \"کٽي شيءِ يا اچار نقصان ڏئي ٿو\": غلط. سٺي ۽ پوري غذا کائو.\n• \"حيض گندگي آهي\": غلط. اها صحت جي نشاني آهي.\n• \"حيض ۾ اسڪول يا راند بند\": غلط. سڀ جاري رکي سگهي ٿي.\nپنهنجي ڌيءَ کي ڀروسو ڏياريو ته سندس جسم ٺيڪ ڪم ڪري رهيو آهي.",
+    "en": "Mother and daughter 3: Clear up the myths 💡\n• \"No bathing during periods\": false. Bathing is good for hygiene.\n• \"Sour food or pickles cause harm\": false. Eat good, full meals.\n• \"Periods are dirty\": false. They are a sign of health.\n• \"No school or sport during periods\": false. She can carry on as normal.\nReassure your daughter that her body is working well."
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "l_sukoon_1",
+   "topic": "lesson:sukoon",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Aap akeli nahi",
+    "ur": "آپ اکیلی نہیں",
+    "sd": "توهان اڪيلي ناهيو",
+    "en": "You are not alone"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "Sukoon 1: Aap akeli nahi 💗\nBachay ke baad kai maayen udaas, thaki hui ya ghabrayi hui mehsoos karti hain. Pakistan mein taqreeban har 3 mein se 1 maa.\n• Yeh kamzori ya aap ki ghalti nahi.\n• Is ka ilaaj hai aur aap behtar mehsoos kar sakti hain.\nAgle sabaq mein chhote qadam hain jo roz madad karte hain.",
+    "ur": "سکون 1: آپ اکیلی نہیں 💗\nبچے کے بعد کئی مائیں اداس، تھکی ہوئی یا گھبرائی ہوئی محسوس کرتی ہیں۔ پاکستان میں تقریباً ہر 3 میں سے 1 ماں۔\n• یہ کمزوری یا آپ کی غلطی نہیں۔\n• اس کا علاج ہے اور آپ بہتر محسوس کر سکتی ہیں۔\nاگلے سبق میں چھوٹے قدم ہیں جو روز مدد کرتے ہیں۔",
+    "sd": "سڪون 1: توهان اڪيلي ناهيو 💗\nٻار کان پوءِ ڪيتريون مائرون اداس، ٿڪل يا پريشان محسوس ڪن ٿيون. پاڪستان ۾ لڳ ڀڳ هر 3 مان 1 ماءُ.\n• اها ڪمزوري يا توهان جي غلطي ناهي.\n• ان جو علاج آهي ۽ توهان بهتر محسوس ڪري سگهو ٿا.\nايندڙ سبق ۾ ننڍا قدم آهن جيڪي روز مدد ڪن ٿا.",
+    "en": "Sukoon 1: You are not alone 💗\nAfter a baby many mothers feel low, worn out or anxious: about 1 in 3 mothers in Pakistan.\n• It is not weakness and not your fault.\n• It can be treated, and you can feel better.\nThe next lessons give small steps that help every day."
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "Draft. Align with a licensed Thinking Healthy adaptation; psychiatrist or clinical psychologist to review.",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "l_sukoon_2",
+   "topic": "lesson:sukoon",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Soch ko pehchanein",
+    "ur": "سوچ کو پہچانیں",
+    "sd": "سوچ کي سڃاڻو",
+    "en": "Notice your thoughts"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "Sukoon 2: Soch ko pehchanein 💭\nJab dil bhaari ho, ruk kar dekhein ke zehan mein kya khayal hai, jaise \"main achhi maa nahi hoon\".\n• Khud se poochein: kya main apni saheli ko bhi yahi kahungi?\n• Narm khayal se badlein: \"Main koshish kar rahi hoon, aur yeh kaafi hai.\"\nAaj ek baar yeh karke dekhein.",
+    "ur": "سکون 2: سوچ کو پہچانیں 💭\nجب دل بھاری ہو تو رک کر دیکھیں کہ ذہن میں کیا خیال ہے، جیسے \"میں اچھی ماں نہیں ہوں\"۔\n• خود سے پوچھیں: کیا میں اپنی سہیلی کو بھی یہی کہوں گی؟\n• نرم خیال سے بدلیں: \"میں کوشش کر رہی ہوں، اور یہ کافی ہے۔\"\nآج ایک بار یہ کر کے دیکھیں۔",
+    "sd": "سڪون 2: سوچ کي سڃاڻو 💭\nجڏهن دل ڳري هجي ته رڪجي ڏسو ته ذهن ۾ ڪهڙو خيال آهي، جيئن \"مان سٺي ماءُ ناهيان\".\n• پاڻ کان پڇو: ڇا مان پنهنجي سهيليءَ کي به اهو ئي چوندس؟\n• نرم خيال سان بدلايو: \"مان ڪوشش ڪري رهي آهيان، ۽ اهو ڪافي آهي.\"\nاڄ هڪ ڀيرو ائين ڪري ڏسو.",
+    "en": "Sukoon 2: Notice your thoughts 💭\nWhen your heart feels heavy, pause and notice the thought, such as \"I am not a good mother\".\n• Ask yourself: would I say this to a friend?\n• Swap it for a kinder one: \"I am trying, and that is enough.\"\nTry it once today."
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "Draft. Align with a licensed Thinking Healthy adaptation; psychiatrist or clinical psychologist to review.",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "l_sukoon_3",
+   "topic": "lesson:sukoon",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Chhoti khushiyan",
+    "ur": "چھوٹی خوشیاں",
+    "sd": "ننڍيون خوشيون",
+    "en": "Small good moments"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "Sukoon 3: Chhoti khushiyan ☀️\nHar din ek chhota kaam karein jo achha lage:\n• 10 minute dhoop ya taaza hawa mein baithein.\n• Koi pasandeeda cheez khayein ya piyein.\n• Kisi apne se phone par baat karein.\n• Dua, zikr ya pasandeeda awaaz sunein.\nBaad mein yaad karein ke kaisa laga.",
+    "ur": "سکون 3: چھوٹی خوشیاں ☀️\nہر دن ایک چھوٹا کام کریں جو اچھا لگے:\n• 10 منٹ دھوپ یا تازہ ہوا میں بیٹھیں۔\n• کوئی پسندیدہ چیز کھائیں یا پئیں۔\n• کسی اپنے سے فون پر بات کریں۔\n• دعا، ذکر یا پسندیدہ آواز سنیں۔\nبعد میں یاد کریں کہ کیسا لگا۔",
+    "sd": "سڪون 3: ننڍيون خوشيون ☀️\nهر ڏينهن هڪ ننڍو ڪم ڪريو جيڪو سٺو لڳي:\n• 10 منٽ اُس يا تازي هوا ۾ ويهو.\n• ڪا پسنديده شيءِ کائو يا پيئو.\n• ڪنهن پنهنجي سان فون تي ڳالهايو.\n• دعا، ذڪر يا پسنديده آواز ٻڌو.\nپوءِ ياد ڪريو ته ڪيئن لڳو.",
+    "en": "Sukoon 3: Small good moments ☀️\nEach day do one small thing that feels good:\n• Sit in the sun or fresh air for 10 minutes.\n• Eat or drink something you enjoy.\n• Call someone you love.\n• Listen to a prayer, dhikr or a voice you like.\nLater, remember how it felt."
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "Draft. Align with a licensed Thinking Healthy adaptation; psychiatrist or clinical psychologist to review.",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "l_sukoon_4",
+   "topic": "lesson:sukoon",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Aram aur khana",
+    "ur": "آرام اور کھانا",
+    "sd": "آرام ۽ کاڌو",
+    "en": "Rest and food"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "Sukoon 4: Aram aur khana 🍲\n• Jab bacha soye, aap bhi thoda let jayein.\n• Ghar walon se kahein ke kuch der bachay ko sambhalein taake aap so sakein.\n• Din mein 3 baar khana aur kaafi paani piyein.\nThaka hua jism dil ko bhi bhaari kar deta hai: aram ilaaj ka hissa hai.",
+    "ur": "سکون 4: آرام اور کھانا 🍲\n• جب بچہ سوئے، آپ بھی تھوڑا لیٹ جائیں۔\n• گھر والوں سے کہیں کہ کچھ دیر بچے کو سنبھالیں تاکہ آپ سو سکیں۔\n• دن میں 3 بار کھانا اور کافی پانی پئیں۔\nتھکا ہوا جسم دل کو بھی بھاری کر دیتا ہے: آرام علاج کا حصہ ہے۔",
+    "sd": "سڪون 4: آرام ۽ کاڌو 🍲\n• جڏهن ٻار سمهي، توهان به ٿورو ليٽي پئو.\n• گهر وارن کي چئو ته ڪجهه دير ٻار کي سنڀالين ته جيئن توهان سمهي سگهو.\n• ڏينهن ۾ 3 ڀيرا کاڌو ۽ ڪافي پاڻي پيئو.\nٿڪل جسم دل کي به ڳرو ڪري ٿو: آرام علاج جو حصو آهي.",
+    "en": "Sukoon 4: Rest and food 🍲\n• When the baby sleeps, lie down too.\n• Ask family to hold the baby for a while so you can sleep.\n• Eat 3 meals a day and drink plenty of water.\nA tired body makes the heart heavier too: rest is part of getting better."
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "Draft. Align with a licensed Thinking Healthy adaptation; psychiatrist or clinical psychologist to review.",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "l_sukoon_5",
+   "topic": "lesson:sukoon",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Madad maangna",
+    "ur": "مدد مانگنا",
+    "sd": "مدد گهرڻ",
+    "en": "Asking for help"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "Sukoon 5: Madad maangna 🤝\n• Ek bharosemand insaan chunein: shohar, maa, behen ya saheli.\n• Unhein batayein ke aap kaisa mehsoos kar rahi hain.\n• Ghar ka ek kaam unhein dein.\nMadad maangna himmat hai, kamzori nahi. Ghar walon ke liye Rehnuma mein jawab hai: \"ghar wale naye maa ki madad kaise karein\" likhein.",
+    "ur": "سکون 5: مدد مانگنا 🤝\n• ایک بھروسہ مند انسان چنیں: شوہر، ماں، بہن یا سہیلی۔\n• انہیں بتائیں کہ آپ کیسا محسوس کر رہی ہیں۔\n• گھر کا ایک کام انہیں دیں۔\nمدد مانگنا ہمت ہے، کمزوری نہیں۔ گھر والوں کے لیے رہنما میں جواب ہے: \"گھر والے نئی ماں کی مدد کیسے کریں\" لکھیں۔",
+    "sd": "سڪون 5: مدد گهرڻ 🤝\n• هڪ ڀروسي وارو ماڻهو چونڊيو: مڙس، ماءُ، ڀيڻ يا سهيلي.\n• کين ٻڌايو ته توهان ڪيئن محسوس ڪري رهيا آهيو.\n• گهر جو هڪ ڪم کين ڏيو.\nمدد گهرڻ همت آهي، ڪمزوري ناهي. گهر وارن لاءِ رهنما ۾ جواب آهي: \"گهر وارا نئين ماءُ جي مدد ڪيئن ڪن\" لکو.",
+    "en": "Sukoon 5: Asking for help 🤝\n• Choose one person you trust: your husband, mother, sister or a friend.\n• Tell them how you are feeling.\n• Hand them one household task.\nAsking for help is courage, not weakness. For family there is an answer in Rehnuma: type \"how can family help a new mother\"."
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "Draft. Align with a licensed Thinking Healthy adaptation; psychiatrist or clinical psychologist to review.",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "l_sukoon_6",
+   "topic": "lesson:sukoon",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Kab madad lein",
+    "ur": "کب مدد لیں",
+    "sd": "ڪڏهن مدد وٺو",
+    "en": "When to get help"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "Sukoon 6: Kab doctor ya LHW se milein 🩺\nLady Health Worker ya doctor se milein agar 2 hafte se zyada:\n• dil udaas ya khaali rahe,\n• kisi cheez mein dil na lage,\n• neend ya bhook bohat badal jaye,\n• bachay se doori mehsoos ho.\nDoctor aap ke liye mehfooz ilaaj bata sakti hain, doodh pilate hue bhi.\nKhud ko ya bachay ko nuqsan ka khayal aaye to abhi kisi ko batayein aur hospital jaayein ya 1122 par call karein. SUKOON likh kar kabhi bhi check karein.",
+    "ur": "سکون 6: کب ڈاکٹر یا ایل ایچ ڈبلیو سے ملیں 🩺\nلیڈی ہیلتھ ورکر یا ڈاکٹر سے ملیں اگر 2 ہفتے سے زیادہ:\n• دل اداس یا خالی رہے،\n• کسی چیز میں دل نہ لگے،\n• نیند یا بھوک بہت بدل جائے،\n• بچے سے دوری محسوس ہو۔\nڈاکٹر آپ کے لیے محفوظ علاج بتا سکتی ہیں، دودھ پلاتے ہوئے بھی۔\nخود کو یا بچے کو نقصان کا خیال آئے تو ابھی کسی کو بتائیں اور ہسپتال جائیں یا 1122 پر کال کریں۔ SUKOON لکھ کر کبھی بھی چیک کریں۔",
+    "sd": "سڪون 6: ڪڏهن ڊاڪٽر يا ايل ايڇ ڊبليو سان ملو 🩺\nليڊي هيلٿ ورڪر يا ڊاڪٽر سان ملو جيڪڏهن 2 هفتن کان وڌيڪ:\n• دل اداس يا خالي رهي،\n• ڪنهن شيءِ ۾ دل نه لڳي،\n• ننڊ يا بک گهڻي بدلجي وڃي،\n• ٻار کان دوري محسوس ٿئي.\nڊاڪٽر توهان لاءِ محفوظ علاج ٻڌائي سگهي ٿي، کير پياريندي به.\nپاڻ کي يا ٻار کي نقصان جو خيال اچي ته هاڻي ئي ڪنهن کي ٻڌايو ۽ اسپتال وڃو يا 1122 تي ڪال ڪريو. SUKOON لکي ڪڏهن به چيڪ ڪريو.",
+    "en": "Sukoon 6: When to see a doctor or LHW 🩺\nSee a Lady Health Worker or doctor if for more than 2 weeks:\n• you feel low or empty,\n• nothing interests you,\n• your sleep or appetite has changed a lot,\n• you feel distant from your baby.\nA doctor can suggest safe treatment, also while breastfeeding.\nIf you have thoughts of harming yourself or your baby, tell someone now and go to hospital or call 1122. Type SUKOON any time to check in."
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "Draft. Align with a licensed Thinking Healthy adaptation; psychiatrist or clinical psychologist to review.",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "l_paisa_1",
+   "topic": "lesson:paisa",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Pehle bachat",
+    "ur": "پہلے بچت",
+    "sd": "پهريان بچت",
+    "en": "Save first"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "Paisa Sabaq 1: Pehle bachat, phir kharch 💰\nJab bhi paisa aaye, use 3 hisson mein sochein:\n• Zaroori: khana, kiraya, bill.\n• Bachat: chhota hissa, sab se pehle alag karein.\n• Baaki: baqi zarooratein.\nChhota shuru karein: har hafte PKR 100 bhi saal mein PKR 5,200 ban jaata hai.",
+    "ur": "پیسہ سبق 1: پہلے بچت، پھر خرچ 💰\nجب بھی پیسہ آئے، اسے 3 حصوں میں سوچیں:\n• ضروری: کھانا، کرایہ، بل۔\n• بچت: چھوٹا حصہ، سب سے پہلے الگ کریں۔\n• باقی: باقی ضرورتیں۔\nچھوٹا شروع کریں: ہر ہفتے PKR 100 بھی سال میں PKR 5,200 بن جاتا ہے۔",
+    "sd": "پئسا سبق 1: پهريان بچت، پوءِ خرچ 💰\nجڏهن به پئسا اچن، انهن کي 3 حصن ۾ سوچيو:\n• ضروري: کاڌو، ڪرايو، بل.\n• بچت: ننڍو حصو، سڀ کان پهريان الڳ ڪريو.\n• باقي: ٻيون ضرورتون.\nننڍو شروع ڪريو: هر هفتي PKR 100 به سال ۾ PKR 5,200 بڻجي ٿو.",
+    "en": "Money lesson 1: Save first, then spend 💰\nWhenever money comes in, think of 3 parts:\n• Needs: food, rent, bills.\n• Savings: a small part, put aside first.\n• The rest: other needs.\nStart small: PKR 100 a week becomes PKR 5,200 in a year."
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "l_paisa_2",
+   "topic": "lesson:paisa",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Maqsad ke liye",
+    "ur": "مقصد کے لیے",
+    "sd": "مقصد لاءِ",
+    "en": "Save for a goal"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "Paisa Sabaq 2: Maqsad ke liye bachat 🎯\nBachat tab aasaan hoti hai jab maqsad saaf ho: delivery, bachon ki fees, ya mushkil waqt.\n• Raqam aur tareekh tay karein.\n• Har hafte ek hi din bachat karein.\n• Ghar wale bhi madad kar sakte hain (TOPUP code).\nBACHAT likh kar apna maqsad chunein.",
+    "ur": "پیسہ سبق 2: مقصد کے لیے بچت 🎯\nبچت تب آسان ہوتی ہے جب مقصد صاف ہو: زچگی، بچوں کی فیس، یا مشکل وقت۔\n• رقم اور تاریخ طے کریں۔\n• ہر ہفتے ایک ہی دن بچت کریں۔\n• گھر والے بھی مدد کر سکتے ہیں (TOPUP کوڈ)۔\nBACHAT لکھ کر اپنا مقصد چنیں۔",
+    "sd": "پئسا سبق 2: مقصد لاءِ بچت 🎯\nبچت تڏهن آسان ٿئي ٿي جڏهن مقصد صاف هجي: ٻار ڄمڻ، ٻارن جي في، يا ڏکيو وقت.\n• رقم ۽ تاريخ طئي ڪريو.\n• هر هفتي هڪ ئي ڏينهن بچت ڪريو.\n• گهر وارا به مدد ڪري سگهن ٿا (TOPUP ڪوڊ).\nBACHAT لکي پنهنجو مقصد چونڊيو.",
+    "en": "Money lesson 2: Save for a goal 🎯\nSaving is easier with a clear goal: the birth, school fees, or hard times.\n• Set an amount and a date.\n• Save on the same day every week.\n• Family can help too (TOPUP code).\nType BACHAT to choose your goal."
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "l_paisa_3",
+   "topic": "lesson:paisa",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Dhoke se bachein",
+    "ur": "دھوکے سے بچیں",
+    "sd": "دوکي کان بچو",
+    "en": "Avoid scams"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "Paisa Sabaq 3: Dhoke se bachein 🚫\n• \"Aap ka inaam nikla hai\" ya \"apni raqam ke liye code batayein\" wali calls aksar dhoka hoti hain.\n• PIN ya OTP code kabhi kisi ko na batayein. Bank aur wallet kabhi PIN nahi maangte.\n• Shak ho to call kaat dein aur apne wallet ki helpline par khud call karein.",
+    "ur": "پیسہ سبق 3: دھوکے سے بچیں 🚫\n• \"آپ کا انعام نکلا ہے\" یا \"اپنی رقم کے لیے کوڈ بتائیں\" والی کالیں اکثر دھوکا ہوتی ہیں۔\n• PIN یا OTP کوڈ کبھی کسی کو نہ بتائیں۔ بینک اور والٹ کبھی PIN نہیں مانگتے۔\n• شک ہو تو کال کاٹ دیں اور اپنے والٹ کی ہیلپ لائن پر خود کال کریں۔",
+    "sd": "پئسا سبق 3: دوکي کان بچو 🚫\n• \"توهان جو انعام نڪتو آهي\" يا \"پنهنجي رقم لاءِ ڪوڊ ٻڌايو\" واريون ڪالون اڪثر دوکو هونديون آهن.\n• PIN يا OTP ڪوڊ ڪڏهن به ڪنهن کي نه ٻڌايو. بئنڪ ۽ والٽ ڪڏهن به PIN نٿا گهرن.\n• شڪ هجي ته ڪال ڪٽي ڇڏيو ۽ پنهنجي والٽ جي هيلپ لائن تي پاڻ ڪال ڪريو.",
+    "en": "Money lesson 3: Avoid scams 🚫\n• Calls saying \"you won a prize\" or \"tell us a code to get your money\" are usually scams.\n• Never share your PIN or OTP code. Banks and wallets never ask for your PIN.\n• If unsure, hang up and call your wallet's helpline yourself."
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "l_paisa_4",
+   "topic": "lesson:paisa",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Apna wallet",
+    "ur": "اپنا والٹ",
+    "sd": "پنهنجو والٽ",
+    "en": "Your own wallet"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "Paisa Sabaq 4: Apna wallet, apna haq 👛\n• Mobile wallet apne CNIC par aur SIM apne naam par ho to paisa aap ke control mein rehta hai.\n• Apna PIN sirf aap jaanein.\n• Aap ki bachat aap ki hai: Rehnuma kabhi paisa apne paas nahi rakhti.\nDIKHAO likh kar apna balance dekhein.",
+    "ur": "پیسہ سبق 4: اپنا والٹ، اپنا حق 👛\n• موبائل والٹ اپنے CNIC پر اور SIM اپنے نام پر ہو تو پیسہ آپ کے کنٹرول میں رہتا ہے۔\n• اپنا PIN صرف آپ جانیں۔\n• آپ کی بچت آپ کی ہے: رہنما کبھی پیسہ اپنے پاس نہیں رکھتی۔\nDIKHAO لکھ کر اپنا بیلنس دیکھیں۔",
+    "sd": "پئسا سبق 4: پنهنجو والٽ، پنهنجو حق 👛\n• موبائل والٽ پنهنجي CNIC تي ۽ SIM پنهنجي نالي تي هجي ته پئسا توهان جي ڪنٽرول ۾ رهن ٿا.\n• پنهنجو PIN رڳو توهان ڄاڻو.\n• توهان جي بچت توهان جي آهي: رهنما ڪڏهن به پئسا پاڻ وٽ نٿي رکي.\nDIKHAO لکي پنهنجو بيلنس ڏسو.",
+    "en": "Money lesson 4: Your wallet, your right 👛\n• A mobile wallet on your own CNIC, with a SIM in your own name, keeps the money in your control.\n• Only you should know your PIN.\n• Your savings are yours: Rehnuma never holds your money.\nType DIKHAO to see your balance."
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "l_paisa_5",
+   "topic": "lesson:paisa",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Kamaai ka rasta",
+    "ur": "کمائی کا راستہ",
+    "sd": "ڪمائيءَ جو رستو",
+    "en": "A way to earn"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "Paisa Sabaq 5: Kamaai ka rasta 🌱\nRehnuma community agents apne mohalle ki auraton tak sehat ki maloomat aur zaroori cheezein pohanchati hain, aur is se kamaati hain.\n• Ghar ke qareeb kaam.\n• Apna hisaab apne phone par.\nAgent banne ke liye apne ilaqe ki Rehnuma agent ya Lady Health Worker se poochein.",
+    "ur": "پیسہ سبق 5: کمائی کا راستہ 🌱\nرہنما کمیونٹی ایجنٹ اپنے محلے کی عورتوں تک صحت کی معلومات اور ضروری چیزیں پہنچاتی ہیں، اور اس سے کماتی ہیں۔\n• گھر کے قریب کام۔\n• اپنا حساب اپنے فون پر۔\nایجنٹ بننے کے لیے اپنے علاقے کی رہنما ایجنٹ یا لیڈی ہیلتھ ورکر سے پوچھیں۔",
+    "sd": "پئسا سبق 5: ڪمائيءَ جو رستو 🌱\nرهنما ڪميونٽي ايجنٽ پنهنجي پاڙي جي عورتن تائين صحت جي معلومات ۽ ضروري شيون پهچائين ٿيون، ۽ ان مان ڪمائين ٿيون.\n• گهر ويجهو ڪم.\n• پنهنجو حساب پنهنجي فون تي.\nايجنٽ ٿيڻ لاءِ پنهنجي علائقي جي رهنما ايجنٽ يا ليڊي هيلٿ ورڪر کان پڇو.",
+    "en": "Money lesson 5: A way to earn 🌱\nRehnuma community agents bring health information and everyday products to women in their neighbourhood, and earn from it.\n• Work close to home.\n• Your own records on your phone.\nTo become an agent, ask the Rehnuma agent or Lady Health Worker in your area."
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "mood_q1",
+   "topic": "mood",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Sawal 1",
+    "ur": "سوال 1",
+    "sd": "سوال 1",
+    "en": "Question 1"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "Sawal 1 of 3: Pichhle 2 hafton mein kitni baar aisa hua ke kisi kaam mein dilchaspi ya khushi kam mehsoos hui?",
+    "ur": "سوال 1 از 3: پچھلے 2 ہفتوں میں کتنی بار ایسا ہوا کہ کسی کام میں دلچسپی یا خوشی کم محسوس ہوئی؟",
+    "sd": "سوال 1 مان 3: پوئين 2 هفتن ۾ ڪيترا ڀيرا ائين ٿيو ته ڪنهن ڪم ۾ دلچسپي يا خوشي گهٽ محسوس ٿي؟",
+    "en": "Question 1 of 3: Over the last 2 weeks, how often have you had little interest or pleasure in doing things?"
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "Replace with the validated Urdu/Sindhi PHQ wording chosen by the clinical partner; psychiatrist to review.",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "mood_q2",
+   "topic": "mood",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Sawal 2",
+    "ur": "سوال 2",
+    "sd": "سوال 2",
+    "en": "Question 2"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "Sawal 2 of 3: Pichhle 2 hafton mein kitni baar aap ne khud ko udaas, mayoos ya na-umeed mehsoos kiya?",
+    "ur": "سوال 2 از 3: پچھلے 2 ہفتوں میں کتنی بار آپ نے خود کو اداس، مایوس یا نا امید محسوس کیا؟",
+    "sd": "سوال 2 مان 3: پوئين 2 هفتن ۾ ڪيترا ڀيرا توهان پاڻ کي اداس، مايوس يا نااميد محسوس ڪيو؟",
+    "en": "Question 2 of 3: Over the last 2 weeks, how often have you felt down, depressed or hopeless?"
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "Replace with the validated Urdu/Sindhi PHQ wording chosen by the clinical partner; psychiatrist to review.",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "mood_q3",
+   "topic": "mood",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Sawal 3",
+    "ur": "سوال 3",
+    "sd": "سوال 3",
+    "en": "Question 3"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "Sawal 3 of 3: Pichhle 2 hafton mein kya kabhi khud ko ya bachay ko nuqsan pohanchane ka khayal aaya?",
+    "ur": "سوال 3 از 3: پچھلے 2 ہفتوں میں کیا کبھی خود کو یا بچے کو نقصان پہنچانے کا خیال آیا؟",
+    "sd": "سوال 3 مان 3: پوئين 2 هفتن ۾ ڇا ڪڏهن پاڻ کي يا ٻار کي نقصان پهچائڻ جو خيال آيو؟",
+    "en": "Question 3 of 3: Over the last 2 weeks, have you had any thoughts of harming yourself or your baby?"
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "Replace with the validated Urdu/Sindhi PHQ wording chosen by the clinical partner; psychiatrist to review.",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "mood_low",
+   "topic": "mood",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Natija: theek",
+    "ur": "نتیجہ: ٹھیک",
+    "sd": "نتيجو: ٺيڪ",
+    "en": "Result: OK"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "Shukriya 🌸 Aap ke jawab batate hain ke abhi aap kaafi had tak theek chal rahi hain.\n• Aram, khana aur apno se baat jaari rakhein.\n• Dil bhaari ho to kabhi bhi SUKOON likh kar dobara check karein.\nYeh sirf ek check hai, doctor ki tashkhees nahi.",
+    "ur": "شکریہ 🌸 آپ کے جواب بتاتے ہیں کہ ابھی آپ کافی حد تک ٹھیک چل رہی ہیں۔\n• آرام، کھانا اور اپنوں سے بات جاری رکھیں۔\n• دل بھاری ہو تو کبھی بھی SUKOON لکھ کر دوبارہ چیک کریں۔\nیہ صرف ایک چیک ہے، ڈاکٹر کی تشخیص نہیں۔",
+    "sd": "مهرباني 🌸 توهان جا جواب ٻڌائين ٿا ته هن وقت توهان ڪافي حد تائين ٺيڪ آهيو.\n• آرام، کاڌو ۽ پنهنجن سان ڳالهه جاري رکو.\n• دل ڳري هجي ته ڪڏهن به SUKOON لکي ٻيهر چيڪ ڪريو.\nاهو رڳو هڪ چيڪ آهي، ڊاڪٽر جي تشخيص ناهي.",
+    "en": "Thank you 🌸 Your answers suggest you are mostly doing OK right now.\n• Keep resting, eating and talking to people close to you.\n• If your heart feels heavy, type SUKOON any time to check again.\nThis is only a check, not a doctor's diagnosis."
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "Replace with the validated Urdu/Sindhi PHQ wording chosen by the clinical partner; psychiatrist to review.",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "mood_mid",
+   "topic": "mood",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Natija: madad lein",
+    "ur": "نتیجہ: مدد لیں",
+    "sd": "نتيجو: مدد وٺو",
+    "en": "Result: get support"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "Shukriya ke aap ne bataya 💗 Aap ke jawab batate hain ke aap ka dil bhaari hai. Yeh aam hai aur is ka ilaaj hai.\n• Apni Lady Health Worker ya doctor ko batayein ke aap kaisa mehsoos kar rahi hain.\n• *Maa ka sukoon* sabaq roz ke chhote qadam sikhate hain.\nYeh sirf ek check hai, doctor ki tashkhees nahi. 2 hafte baad SUKOON likh kar dobara check karein.",
+    "ur": "شکریہ کہ آپ نے بتایا 💗 آپ کے جواب بتاتے ہیں کہ آپ کا دل بھاری ہے۔ یہ عام ہے اور اس کا علاج ہے۔\n• اپنی لیڈی ہیلتھ ورکر یا ڈاکٹر کو بتائیں کہ آپ کیسا محسوس کر رہی ہیں۔\n• *ماں کا سکون* سبق روز کے چھوٹے قدم سکھاتے ہیں۔\nیہ صرف ایک چیک ہے، ڈاکٹر کی تشخیص نہیں۔ 2 ہفتے بعد SUKOON لکھ کر دوبارہ چیک کریں۔",
+    "sd": "مهرباني جو توهان ٻڌايو 💗 توهان جا جواب ٻڌائين ٿا ته توهان جي دل ڳري آهي. اهو عام آهي ۽ ان جو علاج آهي.\n• پنهنجي ليڊي هيلٿ ورڪر يا ڊاڪٽر کي ٻڌايو ته توهان ڪيئن محسوس ڪري رهيا آهيو.\n• *ماءُ جو سڪون* سبق روز جا ننڍا قدم سيکارين ٿا.\nاهو رڳو هڪ چيڪ آهي، ڊاڪٽر جي تشخيص ناهي. 2 هفتن کان پوءِ SUKOON لکي ٻيهر چيڪ ڪريو.",
+    "en": "Thank you for telling me 💗 Your answers suggest your heart is heavy. This is common and it can be treated.\n• Tell your Lady Health Worker or doctor how you are feeling.\n• The *Mother's peace* lessons teach small daily steps.\nThis is only a check, not a doctor's diagnosis. Type SUKOON in 2 weeks to check again."
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "Replace with the validated Urdu/Sindhi PHQ wording chosen by the clinical partner; psychiatrist to review.",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "a_ppd",
+   "topic": "after",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Delivery ke baad depression",
+    "ur": "زچگی کے بعد ڈپریشن",
+    "sd": "ٻار ڄمڻ کان پوءِ ڊپريشن",
+    "en": "Postpartum depression"
+   },
+   "questions": {
+    "ro": [
+     "postpartum depression",
+     "delivery ke baad depression",
+     "delivery ke baad dil nahi lagta",
+     "bachay se pyaar mehsoos nahi hota",
+     "delivery ke baad har waqt ghabrahat",
+     "delivery ke baad kuch acha nahi lagta",
+     "zachgi ke baad depression"
+    ],
+    "ur": [
+     "زچگی کے بعد ڈپریشن",
+     "بچے سے پیار محسوس نہیں ہوتا",
+     "زچگی کے بعد دل نہیں لگتا"
+    ],
+    "sd": [
+     "ٻار ڄمڻ کان پوءِ ڊپريشن"
+    ],
+    "en": [
+     "postpartum depression",
+     "postnatal depression",
+     "depression after birth",
+     "i don't feel love for my baby"
+    ]
+   },
+   "keywords": [
+    "depression",
+    "ڈپریشن",
+    "ghabrahat",
+    "postpartum",
+    "postnatal",
+    "ڊپريشن"
+   ],
+   "answers": {
+    "ro": "Delivery ke baad kuch maaon ko hafton tak udaasi, ghabrahat, neend ya bhook mein tabdeeli, ya bachay se doori mehsoos hoti hai. Ise postpartum depression kehte hain. Yeh aam hai (taqreeban har 3 mein se 1 maa) aur is ka ilaaj hai 💗\n• SUKOON likh kar 1 minute ka raaz wala check karein.\n• Lady Health Worker ya doctor se baat karein.\nKhud ko ya bachay ko nuqsan ke khayal aayein to abhi kisi bharosemand ko batayein aur hospital jaayein ya 1122 par call karein.",
+    "ur": "زچگی کے بعد کچھ ماؤں کو ہفتوں تک اداسی، گھبراہٹ، نیند یا بھوک میں تبدیلی، یا بچے سے دوری محسوس ہوتی ہے۔ اسے پوسٹ پارٹم ڈپریشن کہتے ہیں۔ یہ عام ہے (تقریباً ہر 3 میں سے 1 ماں) اور اس کا علاج ہے 💗\n• SUKOON لکھ کر 1 منٹ کا راز والا چیک کریں۔\n• لیڈی ہیلتھ ورکر یا ڈاکٹر سے بات کریں۔\nخود کو یا بچے کو نقصان کے خیال آئیں تو ابھی کسی بھروسہ مند کو بتائیں اور ہسپتال جائیں یا 1122 پر کال کریں۔",
+    "sd": "ٻار ڄمڻ کان پوءِ ڪجهه مائرن کي هفتن تائين اداسي، پريشاني، ننڊ يا بک ۾ تبديلي، يا ٻار کان دوري محسوس ٿئي ٿي. ان کي پوسٽ پارٽم ڊپريشن چئبو آهي. اهو عام آهي (لڳ ڀڳ هر 3 مان 1 ماءُ) ۽ ان جو علاج آهي 💗\n• SUKOON لکي 1 منٽ جو راز وارو چيڪ ڪريو.\n• ليڊي هيلٿ ورڪر يا ڊاڪٽر سان ڳالهايو.\nپاڻ کي يا ٻار کي نقصان جا خيال اچن ته هاڻي ئي ڪنهن ڀروسي واري کي ٻڌايو ۽ اسپتال وڃو يا 1122 تي ڪال ڪريو.",
+    "en": "After birth some mothers feel low, anxious, sleep or eat very differently, or feel distant from their baby for weeks. This is postpartum depression. It is common (about 1 in 3 mothers) and it can be treated 💗\n• Type SUKOON for a private 1 minute check.\n• Talk to a Lady Health Worker or doctor.\nIf you have thoughts of harming yourself or your baby, tell someone you trust now and go to hospital or call 1122."
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "a_family",
+   "topic": "after",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Ghar wale kaise madad karein",
+    "ur": "گھر والے کیسے مدد کریں",
+    "sd": "گهر وارا ڪيئن مدد ڪن",
+    "en": "How family can help"
+   },
+   "questions": {
+    "ro": [
+     "ghar wale naye maa ki madad kaise karein",
+     "biwi delivery ke baad udaas hai",
+     "bahu ki madad kaise karein",
+     "shohar kaise madad kare",
+     "naye maa ki madad"
+    ],
+    "ur": [
+     "گھر والے نئی ماں کی مدد کیسے کریں",
+     "بیوی زچگی کے بعد اداس ہے"
+    ],
+    "sd": [
+     "گهر وارا نئين ماءُ جي مدد ڪيئن ڪن"
+    ],
+    "en": [
+     "how can family help a new mother",
+     "my wife is sad after delivery",
+     "how to support a new mother"
+    ]
+   },
+   "keywords": [
+    "biwi",
+    "bahu",
+    "shohar",
+    "husband",
+    "wife",
+    "family",
+    "بیوی",
+    "بہو",
+    "شوہر"
+   ],
+   "answers": {
+    "ro": "Naye maa ko ghar walon ka saath sab se zyada chahiye 🤝\n• Bina ilzaam ke us ki baat sunein.\n• Bachay ko kuch der sambhalein taake woh so sake.\n• Khana, paani aur ghar ke kaam mein haath batayein.\n• Check up par saath le jaayein.\n• Doosri maaon se muqabla na karein.\nAgar woh 2 hafte se zyada udaas rahe ya nuqsan ki baat kare, to foran doctor ke paas le jaayein.",
+    "ur": "نئی ماں کو گھر والوں کا ساتھ سب سے زیادہ چاہیے 🤝\n• بغیر الزام کے اس کی بات سنیں۔\n• بچے کو کچھ دیر سنبھالیں تاکہ وہ سو سکے۔\n• کھانا، پانی اور گھر کے کام میں ہاتھ بٹائیں۔\n• چیک اپ پر ساتھ لے جائیں۔\n• دوسری ماؤں سے مقابلہ نہ کریں۔\nاگر وہ 2 ہفتے سے زیادہ اداس رہے یا نقصان کی بات کرے تو فوراً ڈاکٹر کے پاس لے جائیں۔",
+    "sd": "نئين ماءُ کي گهر وارن جو ساٿ سڀ کان وڌيڪ گهرجي 🤝\n• الزام کان سواءِ سندس ڳالهه ٻڌو.\n• ٻار کي ڪجهه دير سنڀاليو ته جيئن هوءَ سمهي سگهي.\n• کاڌي، پاڻي ۽ گهر جي ڪمن ۾ هٿ ونڊايو.\n• چيڪ اپ تي ساڻ وٺي وڃو.\n• ٻين مائرن سان مقابلو نه ڪريو.\nجيڪڏهن هوءَ 2 هفتن کان وڌيڪ اداس رهي يا نقصان جي ڳالهه ڪري ته فوري ڊاڪٽر وٽ وٺي وڃو.",
+    "en": "A new mother needs her family's support most of all 🤝\n• Listen to her without blame.\n• Hold the baby for a while so she can sleep.\n• Help with food, water and housework.\n• Go with her to check ups.\n• Do not compare her with other mothers.\nIf she stays low for more than 2 weeks or talks about harm, take her to a doctor at once."
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "danger_newborn",
+   "topic": "danger",
+   "urgent": true,
+   "card": null,
+   "title": {
+    "ro": "newborn",
+    "ur": "newborn",
+    "sd": "newborn",
+    "en": "newborn"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "🚨 Naye bachay mein yeh khatre ki nishani hai: bukhar ya jism bohat thanda, doodh na peena, rang peela ya neela, saans tez ya mushkil, ya bohat sust rehna.\nBachay ko garam kapre mein lapet kar saath rakhein aur doodh pilane ki koshish karte rahein.",
+    "ur": "🚨 نومولود بچے میں یہ خطرے کی نشانی ہے: بخار یا جسم بہت ٹھنڈا، دودھ نہ پینا، رنگ پیلا یا نیلا، سانس تیز یا مشکل، یا بہت سست رہنا۔\nبچے کو گرم کپڑے میں لپیٹ کر ساتھ رکھیں اور دودھ پلانے کی کوشش کرتی رہیں۔",
+    "sd": "🚨 نئين ٻار ۾ هي خطري جي نشاني آهي: بخار يا جسم تمام ٿڌو، کير نه پيئڻ، رنگ پيلو يا نيرو، ساهه تيز يا ڏکيو، يا تمام سست رهڻ.\nٻار کي گرم ڪپڙي ۾ ويڙهي پاڻ سان رکو ۽ کير پيارڻ جي ڪوشش ڪندا رهو.",
+    "en": "🚨 These are danger signs in a newborn: fever or a very cold body, not feeding, yellow or blue skin, fast or hard breathing, or being very sleepy or floppy.\nKeep the baby wrapped warmly against you and keep trying to feed."
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "New in 2.4.0: needs doctor review",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "danger_ectopic",
+   "topic": "danger",
+   "urgent": true,
+   "card": null,
+   "title": {
+    "ro": "ectopic",
+    "ur": "ectopic",
+    "sd": "ectopic",
+    "en": "ectopic"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "🚨 Period miss hone ke baad pait ke ek taraf shadeed dard (khaas kar khoon, chakkar ya kandhe mein dard ke saath) bachadani se bahar hamal ki nishani ho sakti hai. Yeh jaan leva ho sakta hai.",
+    "ur": "🚨 ماہواری رکنے کے بعد پیٹ کے ایک طرف شدید درد (خاص کر خون، چکر یا کندھے میں درد کے ساتھ) بچہ دانی سے باہر حمل کی نشانی ہو سکتا ہے۔ یہ جان لیوا ہو سکتا ہے۔",
+    "sd": "🚨 حيض رڪجڻ کان پوءِ پيٽ جي هڪ پاسي سخت سور (خاص ڪري رت، چڪر يا ڪلهي ۾ سور سان) ٻچيداني کان ٻاهر حمل جي نشاني ٿي سگهي ٿو. اهو جان ليوا ٿي سگهي ٿو.",
+    "en": "🚨 Severe pain on one side of the tummy after a missed period (especially with bleeding, dizziness or shoulder pain) can mean a pregnancy outside the womb. This can be life threatening."
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "New in 2.4.0: needs doctor review",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "danger_violence",
+   "topic": "danger",
+   "urgent": true,
+   "card": null,
+   "title": {
+    "ro": "violence",
+    "ur": "violence",
+    "sd": "violence",
+    "en": "violence"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "Aap ke saath jo ho raha hai woh aap ki ghalti nahi 💗 Aap mehfooz rehne ki haqdar hain.\n• Abhi khatra ho to Police 15 ya 1122 par call karein.\n• Muft aur raazdari se madad aur mashwara: Insani Huqooq helpline 1099 (Pakistan bhar mein muft), Rozan 0304-111-1741.\n• Kisi bharosemand shakhs ko batayein. Shanakhti card, kuch paise aur phone ek jagah sambhal kar rakhein.\n• Chot lagi ho, khaas kar hamal mein, to hospital jaayein.\nYeh baat-cheet mitane ke liye MITAO likhein.",
+    "ur": "آپ کے ساتھ جو ہو رہا ہے وہ آپ کی غلطی نہیں 💗 آپ محفوظ رہنے کی حقدار ہیں۔\n• ابھی خطرہ ہو تو پولیس 15 یا 1122 پر کال کریں۔\n• مفت اور رازداری سے مدد اور مشورہ: انسانی حقوق ہیلپ لائن 1099 (پاکستان بھر میں مفت)، روزن 0304-111-1741۔\n• کسی بھروسہ مند شخص کو بتائیں۔ شناختی کارڈ، کچھ پیسے اور فون ایک جگہ سنبھال کر رکھیں۔\n• چوٹ لگی ہو، خاص کر حمل میں، تو ہسپتال جائیں۔\nیہ بات چیت مٹانے کے لیے MITAO لکھیں۔",
+    "sd": "توهان سان جيڪو ٿي رهيو آهي اهو توهان جي غلطي ناهي 💗 توهان محفوظ رهڻ جا حقدار آهيو.\n• هاڻي خطرو هجي ته پوليس 15 يا 1122 تي ڪال ڪريو.\n• مفت ۽ راز سان مدد ۽ صلاح: انساني حقن هيلپ لائين 1099 (سڄي پاڪستان ۾ مفت)، روزن 0304-111-1741.\n• ڪنهن ڀروسي واري ماڻهوءَ کي ٻڌايو. شناختي ڪارڊ، ڪجهه پئسا ۽ فون هڪ هنڌ سنڀالي رکو.\n• ڌڪ لڳو هجي، خاص ڪري حمل ۾، ته اسپتال وڃو.\nهي ڳالهه ٻولهه مٽائڻ لاءِ MITAO لکو.",
+    "en": "What is happening to you is not your fault 💗 You deserve to be safe.\n• If you are in danger now, call Police 15 or 1122.\n• Free, private help and advice: Ministry of Human Rights helpline 1099 (free across Pakistan), Rozan 0304-111-1741.\n• Tell someone you trust. Keep your ID card, some money and your phone together in a safe place.\n• If you are hurt, especially in pregnancy, go to hospital.\nType MITAO to delete this chat."
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "New in 2.4.0: needs doctor review",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "danger_bp",
+   "topic": "danger",
+   "urgent": true,
+   "card": null,
+   "title": {
+    "ro": "bp",
+    "ur": "bp",
+    "sd": "bp",
+    "en": "bp"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "⚠️ Hamal ya delivery ke baad BP high hona khatre ki nishani ho sakti hai.\n• Aaj hi doctor ya LHW se BP check karwayein. Dawai sirf doctor ke kehne par lein ya chhorein.\n🚨 Agar saath mein sar mein shadeed dard, nazar dhundli, chehre ya haathon par sojan, pait ke upar dard ya daura ho, to foran hospital jaayein: 1122 ya Edhi 115.",
+    "ur": "⚠️ حمل میں یا ڈلیوری کے بعد بی پی ہائی ہونا خطرے کی نشانی ہو سکتا ہے۔\n• آج ہی ڈاکٹر یا ایل ایچ ڈبلیو سے بی پی چیک کروائیں۔ دوا صرف ڈاکٹر کے کہنے پر لیں یا چھوڑیں۔\n🚨 اگر ساتھ میں سر میں شدید درد، نظر دھندلی، چہرے یا ہاتھوں پر سوجن، پیٹ کے اوپر درد یا دورہ ہو تو فوراً ہسپتال جائیں: 1122 یا ایدھی 115۔",
+    "sd": "⚠️ حمل ۾ يا ڊليوري کان پوءِ بي پي هاءِ هجڻ خطري جي نشاني ٿي سگهي ٿو.\n• اڄ ئي ڊاڪٽر يا ايل ايڇ ڊبليو کان بي پي چيڪ ڪرايو. دوا رڳو ڊاڪٽر جي چوڻ تي وٺو يا ڇڏيو.\n🚨 جيڪڏهن ان سان گڏ مٿي ۾ سخت سور، نظر ڌنڌلي، منهن يا هٿن تي سوڄ، پيٽ جي مٿئين حصي ۾ سور يا دورو هجي ته فوري اسپتال وڃو: 1122 يا ايڌي 115.",
+    "en": "⚠️ High blood pressure in pregnancy or after birth can be a danger sign.\n• Get your BP checked by a doctor or Lady Health Worker today. Only start or stop medicine on a doctor's advice.\n🚨 If you also have a bad headache, blurred vision, swelling of the face or hands, pain high in the tummy, or a fit, go to hospital now: 1122 or Edhi 115."
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "New in 2.4.0: needs doctor review",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "danger_vomit",
+   "topic": "danger",
+   "urgent": true,
+   "card": null,
+   "title": {
+    "ro": "vomit",
+    "ur": "vomit",
+    "sd": "vomit",
+    "en": "vomit"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "⚠️ Agar kuch bhi pait mein na tike, paani bhi nahi, to jism mein paani ki kami ho sakti hai. Aaj hi doctor ya hospital jaayein; drip ki zaroorat par sakti hai.\n• Tab tak har 10-15 minute baad thora thora ORS ya paani piyein.\n🚨 Agar peshab bohat kam ho, chakkar ya behoshi ho, ulti mein khoon ho ya pait mein shadeed dard ho, to foran hospital jaayein: 1122 ya Edhi 115.",
+    "ur": "⚠️ اگر کچھ بھی پیٹ میں نہ ٹکے، پانی بھی نہیں، تو جسم میں پانی کی کمی ہو سکتی ہے۔ آج ہی ڈاکٹر یا ہسپتال جائیں؛ ڈرپ کی ضرورت پڑ سکتی ہے۔\n• تب تک ہر 10-15 منٹ بعد تھوڑا تھوڑا او آر ایس یا پانی پئیں۔\n🚨 اگر پیشاب بہت کم ہو، چکر یا بے ہوشی ہو، الٹی میں خون ہو یا پیٹ میں شدید درد ہو تو فوراً ہسپتال جائیں: 1122 یا ایدھی 115۔",
+    "sd": "⚠️ جيڪڏهن ڪجهه به پيٽ ۾ نه ٽڪي، پاڻي به نه، ته جسم ۾ پاڻي جي کوٽ ٿي سگهي ٿي. اڄ ئي ڊاڪٽر يا اسپتال وڃو؛ ڊرپ جي ضرورت پئجي سگهي ٿي.\n• تيستائين هر 10-15 منٽن کان پوءِ ٿورو ٿورو او آر ايس يا پاڻي پيئو.\n🚨 جيڪڏهن پيشاب تمام گهٽ هجي، چڪر يا بيهوشي هجي، الٽي ۾ رت هجي يا پيٽ ۾ سخت سور هجي ته فوري اسپتال وڃو: 1122 يا ايڌي 115.",
+    "en": "⚠️ If nothing stays down, not even water, your body can run short of water. See a doctor or go to hospital today; you may need a drip.\n• Until then, sip a little ORS or water every 10 to 15 minutes.\n🚨 If you pass very little urine, feel faint, see blood in the vomit or have severe tummy pain, go to hospital now: 1122 or Edhi 115."
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "New in 2.4.0: needs doctor review",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "danger_wound",
+   "topic": "danger",
+   "urgent": true,
+   "card": null,
+   "title": {
+    "ro": "wound",
+    "ur": "wound",
+    "sd": "wound",
+    "en": "wound"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "⚠️ Taankon ya operation ki jagah peep, surkhi, sojan, badbu ya khulna infection ki nishani hai. Aaj hi doctor ya LHW ko dikhayein; khud se koi dawai ya cheez na lagayein.\n• Jagah saaf aur khushk rakhein, haath dho kar chhuyein.\n🚨 Agar bukhar, shadeed dard ya taanke khul jaayein, to foran hospital jaayein: 1122 ya Edhi 115.",
+    "ur": "⚠️ ٹانکوں یا آپریشن کی جگہ پیپ، سرخی، سوجن، بدبو یا کھلنا انفیکشن کی نشانی ہے۔ آج ہی ڈاکٹر یا ایل ایچ ڈبلیو کو دکھائیں؛ خود سے کوئی دوا یا چیز نہ لگائیں۔\n• جگہ صاف اور خشک رکھیں، ہاتھ دھو کر چھوئیں۔\n🚨 اگر بخار، شدید درد ہو یا ٹانکے کھل جائیں تو فوراً ہسپتال جائیں: 1122 یا ایدھی 115۔",
+    "sd": "⚠️ ٽانڪن يا آپريشن واري جاءِ تي پونءِ، ڳاڙهاڻ، سوڄ، بدبوءِ يا کلڻ انفيڪشن جي نشاني آهي. اڄ ئي ڊاڪٽر يا ايل ايڇ ڊبليو کي ڏيکاريو؛ پاڻ کان ڪا دوا يا شيءِ نه لڳايو.\n• جاءِ صاف ۽ سڪل رکو، هٿ ڌوئي ڇهو.\n🚨 جيڪڏهن بخار، سخت سور هجي يا ٽانڪا کلي وڃن ته فوري اسپتال وڃو: 1122 يا ايڌي 115.",
+    "en": "⚠️ Pus, redness, swelling, a bad smell or opening at the stitches or the operation cut are signs of infection. See a doctor or Lady Health Worker today; do not put any medicine or home remedy on it yourself.\n• Keep it clean and dry, and wash your hands before touching it.\n🚨 If you get a fever, severe pain or the stitches open, go to hospital now: 1122 or Edhi 115."
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "New in 2.4.0: needs doctor review",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "danger_dizzy",
+   "topic": "danger",
+   "urgent": true,
+   "card": null,
+   "title": {
+    "ro": "dizzy",
+    "ur": "dizzy",
+    "sd": "dizzy",
+    "en": "dizzy"
+   },
+   "questions": {
+    "ro": [],
+    "ur": [],
+    "sd": [],
+    "en": []
+   },
+   "keywords": [],
+   "answers": {
+    "ro": "⚠️ Hamal mein halka chakkar aam hai: baith jaayein ya baayein karwat let jaayein, paani piyein, kuch khayein aur aahista uthein.\n• Aaj ya kal doctor ya LHW se BP aur khoon (Hb) check karwayein; khoon ki kami se bhi chakkar aate hain.\n🚨 Agar behoshi ho, khoon aaye, sar mein shadeed dard, nazar dhundli ya saans mushkil ho, to foran hospital jaayein: 1122 ya Edhi 115.",
+    "ur": "⚠️ حمل میں ہلکا چکر عام ہے: بیٹھ جائیں یا بائیں کروٹ لیٹ جائیں، پانی پئیں، کچھ کھائیں اور آہستہ اٹھیں۔\n• آج یا کل ڈاکٹر یا ایل ایچ ڈبلیو سے بی پی اور خون (ایچ بی) چیک کروائیں؛ خون کی کمی سے بھی چکر آتے ہیں۔\n🚨 اگر بے ہوشی ہو، خون آئے، سر میں شدید درد، نظر دھندلی یا سانس مشکل ہو تو فوراً ہسپتال جائیں: 1122 یا ایدھی 115۔",
+    "sd": "⚠️ حمل ۾ هلڪو چڪر عام آهي: ويهي رهو يا کاٻي پاسي ليٽي پئو، پاڻي پيئو، ڪجهه کائو ۽ آهستي اٿو.\n• اڄ يا سڀاڻي ڊاڪٽر يا ايل ايڇ ڊبليو کان بي پي ۽ رت (ايڇ بي) چيڪ ڪرايو؛ رت جي کوٽ سبب به چڪر اچن ٿا.\n🚨 جيڪڏهن بيهوشي هجي، رت اچي، مٿي ۾ سخت سور، نظر ڌنڌلي يا ساهه ڏکيو هجي ته فوري اسپتال وڃو: 1122 يا ايڌي 115.",
+    "en": "⚠️ Mild dizziness is common in pregnancy: sit down or lie on your left side, drink water, eat something and get up slowly.\n• Get your BP and blood (Hb) checked by a doctor or Lady Health Worker today or tomorrow; low blood (anaemia) also causes dizziness.\n🚨 If you faint, bleed, have a bad headache, blurred vision or trouble breathing, go to hospital now: 1122 or Edhi 115."
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "New in 2.4.0: needs doctor review",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "g_sex",
+   "topic": "pregnancy",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Hamal mein miyan biwi ka talluq",
+    "ur": "حمل میں میاں بیوی کا تعلق",
+    "sd": "حمل ۾ مڙس زال جو تعلق",
+    "en": "Sex in pregnancy"
+   },
+   "questions": {
+    "ro": [
+     "hamal mein sex",
+     "pregnancy mein sex kar sakte hain",
+     "hamal mein shohar ke saath",
+     "hamal mein humbistari",
+     "pregnancy mein ghusl wala talluq"
+    ],
+    "ur": [
+     "حمل میں ہمبستری",
+     "حمل میں شوہر کے ساتھ تعلق",
+     "حمل میں جنسی تعلق"
+    ],
+    "sd": [
+     "حمل ۾ مڙس سان تعلق"
+    ],
+    "en": [
+     "can i have sex during pregnancy",
+     "is sex safe in pregnancy",
+     "sex while pregnant",
+     "intercourse in pregnancy"
+    ]
+   },
+   "keywords": [
+    "sex pregnancy",
+    "sex hamal",
+    "humbistari",
+    "ہمبستری",
+    "جنسی تعلق",
+    "intercourse",
+    "sex pregnant",
+    "talluq hamal",
+    "shohar hamal"
+   ],
+   "answers": {
+    "ro": "Aam, theek chalne wale hamal mein miyan biwi ka talluq aam taur par mehfooz hai. Bacha bachadani aur paani ki thaili mein mehfooz rehta hai 🌸\nDoctor se pooche baghair na karein agar:\n• khoon ya paani aa raha ho,\n• doctor ne bataya ho ke aanwal (placenta) neeche hai,\n• pehle waqt se pehle dard ya bacha zaya ho chuka ho.\nDard, khoon ya paani aaye to ruk jaayein aur doctor ko dikhayein.",
+    "ur": "عام، ٹھیک چلنے والے حمل میں میاں بیوی کا تعلق عام طور پر محفوظ ہے۔ بچہ بچہ دانی اور پانی کی تھیلی میں محفوظ رہتا ہے 🌸\nڈاکٹر سے پوچھے بغیر نہ کریں اگر:\n• خون یا پانی آ رہا ہو،\n• ڈاکٹر نے بتایا ہو کہ آنول (پلیسنٹا) نیچے ہے،\n• پہلے وقت سے پہلے درد یا بچہ ضائع ہو چکا ہو۔\nدرد، خون یا پانی آئے تو رک جائیں اور ڈاکٹر کو دکھائیں۔",
+    "sd": "عام، ٺيڪ هلندڙ حمل ۾ مڙس زال جو تعلق عام طور تي محفوظ آهي. ٻار ٻچيداني ۽ پاڻيءَ جي ٿيلهي ۾ محفوظ رهي ٿو 🌸\nڊاڪٽر کان پڇڻ کان سواءِ نه ڪريو جيڪڏهن:\n• رت يا پاڻي اچي رهيو هجي،\n• ڊاڪٽر ٻڌايو هجي ته آنور (پليسنٽا) هيٺ آهي،\n• اڳ ۾ وقت کان اڳ سور يا ٻار ضايع ٿيو هجي.\nسور، رت يا پاڻي اچي ته رڪجي وڃو ۽ ڊاڪٽر کي ڏيکاريو.",
+    "en": "In a normal, healthy pregnancy, sex is usually safe. The baby is protected inside the womb and the bag of waters 🌸\nAsk your doctor first if:\n• you have bleeding or leaking water,\n• your doctor said the placenta is low,\n• you had early labour or a miscarriage before.\nIf you get pain, bleeding or leaking water, stop and see a doctor."
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "New in 2.4.0: needs doctor review",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "p_discharge",
+   "topic": "periods",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Safed pani (discharge)",
+    "ur": "سفید پانی (لیکوریا)",
+    "sd": "اڇو پاڻي",
+    "en": "White discharge"
+   },
+   "questions": {
+    "ro": [
+     "safed pani aata hai",
+     "safed paani",
+     "likoria",
+     "leucorrhea",
+     "white discharge aata hai",
+     "neeche se pani aata hai"
+    ],
+    "ur": [
+     "سفید پانی آتا ہے",
+     "لیکوریا",
+     "سفید رطوبت"
+    ],
+    "sd": [
+     "اڇو پاڻي اچي ٿو"
+    ],
+    "en": [
+     "white discharge",
+     "vaginal discharge",
+     "is white discharge normal"
+    ]
+   },
+   "keywords": [
+    "safed pani",
+    "safed paani",
+    "likoria",
+    "leucorrhea",
+    "discharge",
+    "سفید پانی",
+    "لیکوریا",
+    "اڇو پاڻي",
+    "white discharge"
+   ],
+   "answers": {
+    "ro": "Thora saaf ya safed pani aana normal hai; yeh jism ki safai ka tareeqa hai aur mahine mein kam zyada hota hai 🌸\nDoctor ya LHW ko dikhayein agar:\n• khujli, jalan ya badbu ho,\n• pani gaarha (dahi jaisa), peela ya hara ho,\n• saath mein bukhar ya pait ke nichle hisse mein dard ho.\nSooti (cotton) kapre pehnein, jagah khushk rakhein, andar se dhone ya cheezein lagane se bachein.\nHamal mein achanak paani beh jaaye to foran hospital jaayein.",
+    "ur": "تھوڑا صاف یا سفید پانی آنا نارمل ہے؛ یہ جسم کی صفائی کا طریقہ ہے اور مہینے میں کم زیادہ ہوتا ہے 🌸\nڈاکٹر یا ایل ایچ ڈبلیو کو دکھائیں اگر:\n• خارش، جلن یا بدبو ہو،\n• پانی گاڑھا (دہی جیسا)، پیلا یا ہرا ہو،\n• ساتھ میں بخار یا پیٹ کے نچلے حصے میں درد ہو۔\nسوتی کپڑے پہنیں، جگہ خشک رکھیں، اندر سے دھونے یا چیزیں لگانے سے بچیں۔\nحمل میں اچانک پانی بہہ جائے تو فوراً ہسپتال جائیں۔",
+    "sd": "ٿورو صاف يا اڇو پاڻي اچڻ نارمل آهي؛ اهو جسم جي صفائي جو طريقو آهي ۽ مهيني ۾ گهٽ وڌ ٿيندو آهي 🌸\nڊاڪٽر يا ايل ايڇ ڊبليو کي ڏيکاريو جيڪڏهن:\n• خارش، جلن يا بدبوءِ هجي،\n• پاڻي ڳاڙهو (ڏهي جهڙو)، پيلو يا سائو هجي،\n• ان سان بخار يا پيٽ جي هيٺين حصي ۾ سور هجي.\nسوٽي ڪپڙا پايو، جاءِ سڪل رکو، اندران ڌوئڻ يا شيون لڳائڻ کان پاسو ڪريو.\nحمل ۾ اوچتو پاڻي وهي وڃي ته فوري اسپتال وڃو.",
+    "en": "A little clear or white discharge is normal; it is how the body keeps itself clean, and it changes through the month 🌸\nSee a doctor or Lady Health Worker if:\n• there is itching, burning or a bad smell,\n• it is thick (like curd), yellow or green,\n• you also have fever or pain low in the tummy.\nWear cotton underwear, keep the area dry, and avoid washing inside or putting things in.\nIn pregnancy, if water suddenly gushes or leaks, go to hospital now."
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "New in 2.4.0: needs doctor review",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "p_pcos",
+   "topic": "periods",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "PCOS",
+    "ur": "پی سی او ایس",
+    "sd": "پي سي او ايس",
+    "en": "PCOS"
+   },
+   "questions": {
+    "ro": [
+     "pcos kya hai",
+     "pcos",
+     "pcod",
+     "ovary mein rasoli",
+     "ovary mein cyst",
+     "period be qaida aur chehre par baal"
+    ],
+    "ur": [
+     "پی سی او ایس کیا ہے",
+     "اووری میں سسٹ",
+     "چہرے پر بال اور بے قاعدہ ماہواری"
+    ],
+    "sd": [
+     "پي سي او ايس ڇا آهي"
+    ],
+    "en": [
+     "what is pcos",
+     "polycystic ovary",
+     "pcos symptoms",
+     "cysts on ovaries"
+    ]
+   },
+   "keywords": [
+    "pcos",
+    "pcod",
+    "polycystic",
+    "cyst",
+    "ovary",
+    "پی سی او",
+    "سسٹ",
+    "اووری",
+    "chehre par baal"
+   ],
+   "answers": {
+    "ro": "PCOS ek aam hormone ka masla hai, khatarnak bimari nahi 🌸 Nishaniyan:\n• period be qaida, der se ya mahinon tak na aana,\n• chehre ya jism par zyada baal, daane (acne),\n• wazan barhna, hamal theharne mein mushkil.\nDoctor se mil kar ultrasound aur khoon ke test se pakka hota hai. Ilaaj mumkin hai.\nSehatmand khana, roz chalna aur thora sa wazan kam karna bhi period theek karne mein madad karta hai.",
+    "ur": "پی سی او ایس ایک عام ہارمون کا مسئلہ ہے، خطرناک بیماری نہیں 🌸 نشانیاں:\n• ماہواری بے قاعدہ، دیر سے یا مہینوں تک نہ آنا،\n• چہرے یا جسم پر زیادہ بال، دانے،\n• وزن بڑھنا، حمل ٹھہرنے میں مشکل۔\nڈاکٹر سے مل کر الٹراساؤنڈ اور خون کے ٹیسٹ سے پکا ہوتا ہے۔ علاج ممکن ہے۔\nصحت مند کھانا، روز چلنا اور تھوڑا سا وزن کم کرنا بھی ماہواری ٹھیک کرنے میں مدد کرتا ہے۔",
+    "sd": "پي سي او ايس هڪ عام هارمون جو مسئلو آهي، خطرناڪ بيماري ناهي 🌸 نشانيون:\n• حيض بي قاعده، دير سان يا مهينن تائين نه اچڻ،\n• منهن يا جسم تي وڌيڪ وار، داڻا،\n• وزن وڌڻ، حمل ٿيڻ ۾ ڏکيائي.\nڊاڪٽر سان ملي الٽراسائونڊ ۽ رت جي ٽيسٽ سان پڪ ٿيندي آهي. علاج ممڪن آهي.\nصحتمند کاڌو، روز گهمڻ ۽ ٿورو وزن گهٽائڻ به حيض ٺيڪ ڪرڻ ۾ مدد ڪري ٿو.",
+    "en": "PCOS is a common hormone condition, not a dangerous disease 🌸 Signs:\n• irregular or late periods, or none for months,\n• extra hair on the face or body, acne,\n• weight gain, trouble getting pregnant.\nA doctor confirms it with an ultrasound and blood tests. It can be treated.\nHealthy food, walking every day and losing even a little weight help bring periods back."
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "New in 2.4.0: needs doctor review",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "p_late",
+   "topic": "periods",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Period late, kya hamal hai?",
+    "ur": "ماہواری لیٹ، کیا حمل ہے؟",
+    "sd": "حيض دير سان، ڇا حمل آهي؟",
+    "en": "Late period, am I pregnant?"
+   },
+   "questions": {
+    "ro": [
+     "period late hai",
+     "period nahi aaya",
+     "kya main pregnant hoon",
+     "period miss ho gaya",
+     "pregnancy test kaise karein",
+     "mahwari ruk gayi"
+    ],
+    "ur": [
+     "ماہواری نہیں آئی",
+     "کیا میں حاملہ ہوں",
+     "حمل کا ٹیسٹ کیسے کریں"
+    ],
+    "sd": [
+     "حيض نه آيو",
+     "ڇا مان حمل سان آهيان"
+    ],
+    "en": [
+     "period is late",
+     "missed period",
+     "am i pregnant",
+     "how to do a pregnancy test"
+    ]
+   },
+   "keywords": [
+    "period late",
+    "late period",
+    "missed period",
+    "period miss",
+    "pregnancy test",
+    "test",
+    "ماہواری نہیں",
+    "حمل ٹیسٹ",
+    "pregnant hoon"
+   ],
+   "answers": {
+    "ro": "Agar period ek hafte se zyada late ho aur shadi shuda zindagi hai, to peshab se pregnancy test karein 🌸\n• Test medical store par sasta milta hai. Subah ka pehla peshab behtar hai.\n• Test manfi aaye aur period phir bhi na aaye, to ek hafte baad dobara karein.\n• Pareshani, wazan ka badalna, bimari, doodh pilana ya PCOS se bhi period der se aata hai.\n3 mahine tak na aaye to doctor ko dikhayein.\n🚨 Period late ho aur pait ke ek taraf shadeed dard, khoon ya chakkar ho, to foran hospital jaayein.",
+    "ur": "اگر ماہواری ایک ہفتے سے زیادہ لیٹ ہو اور شادی شدہ زندگی ہے تو پیشاب سے حمل کا ٹیسٹ کریں 🌸\n• ٹیسٹ میڈیکل اسٹور پر سستا ملتا ہے۔ صبح کا پہلا پیشاب بہتر ہے۔\n• ٹیسٹ منفی آئے اور ماہواری پھر بھی نہ آئے تو ایک ہفتے بعد دوبارہ کریں۔\n• پریشانی، وزن کا بدلنا، بیماری، دودھ پلانا یا پی سی او ایس سے بھی ماہواری دیر سے آتی ہے۔\n3 مہینے تک نہ آئے تو ڈاکٹر کو دکھائیں۔\n🚨 ماہواری لیٹ ہو اور پیٹ کے ایک طرف شدید درد، خون یا چکر ہو تو فوراً ہسپتال جائیں۔",
+    "sd": "جيڪڏهن حيض هڪ هفتي کان وڌيڪ دير سان هجي ۽ شادي شده زندگي آهي ته پيشاب سان حمل جي ٽيسٽ ڪريو 🌸\n• ٽيسٽ ميڊيڪل اسٽور تي سستي ملي ٿي. صبح جو پهريون پيشاب بهتر آهي.\n• ٽيسٽ منفي اچي ۽ حيض پوءِ به نه اچي ته هڪ هفتي کان پوءِ ٻيهر ڪريو.\n• پريشاني، وزن جي تبديلي، بيماري، کير پيارڻ يا پي سي او ايس سبب به حيض دير سان ايندو آهي.\n3 مهينن تائين نه اچي ته ڊاڪٽر کي ڏيکاريو.\n🚨 حيض دير سان هجي ۽ پيٽ جي هڪ پاسي سخت سور، رت يا چڪر هجي ته فوري اسپتال وڃو.",
+    "en": "If your period is more than a week late and you are sexually active, do a urine pregnancy test 🌸\n• Tests are cheap at a medical store. First morning urine works best.\n• If it is negative and your period still does not come, test again a week later.\n• Stress, weight change, illness, breastfeeding or PCOS can also delay periods.\nIf you have no period for 3 months, see a doctor.\n🚨 If your period is late and you have severe pain on one side of the tummy, bleeding or dizziness, go to hospital now."
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "New in 2.4.0: needs doctor review",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "p_uti",
+   "topic": "periods",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Peshab mein jalan",
+    "ur": "پیشاب میں جلن",
+    "sd": "پيشاب ۾ جلن",
+    "en": "Burning when passing urine"
+   },
+   "questions": {
+    "ro": [
+     "peshab mein jalan",
+     "peshab bar bar aata hai",
+     "urine infection",
+     "peshab karte waqt dard",
+     "uti"
+    ],
+    "ur": [
+     "پیشاب میں جلن",
+     "پیشاب بار بار آتا ہے",
+     "پیشاب کرتے وقت درد"
+    ],
+    "sd": [
+     "پيشاب ۾ جلن"
+    ],
+    "en": [
+     "burning urine",
+     "urine infection",
+     "pain when peeing",
+     "uti",
+     "peeing a lot"
+    ]
+   },
+   "keywords": [
+    "peshab",
+    "pishab",
+    "urine",
+    "jalan",
+    "uti",
+    "پیشاب",
+    "جلن",
+    "پيشاب",
+    "peeing"
+   ],
+   "answers": {
+    "ro": "Peshab mein jalan, bar bar peshab aana ya pait ke nichle hisse mein dard peshab ki infection ho sakti hai 🌸\n• Khoob paani piyein, peshab na rokein, aage se peeche ki taraf saaf karein.\n• Aaj ya kal doctor ya LHW ko dikhayein. Sahi dawai doctor hi dega; khud se antibiotic na lein.\n• Hamal mein peshab ki infection ka jaldi ilaaj zaroori hai.\n🚨 Bukhar, kamar ya pehlu mein dard ya ulti ho to aaj hi hospital jaayein.",
+    "ur": "پیشاب میں جلن، بار بار پیشاب آنا یا پیٹ کے نچلے حصے میں درد پیشاب کی انفیکشن ہو سکتی ہے 🌸\n• خوب پانی پئیں، پیشاب نہ روکیں، آگے سے پیچھے کی طرف صاف کریں۔\n• آج یا کل ڈاکٹر یا ایل ایچ ڈبلیو کو دکھائیں۔ صحیح دوا ڈاکٹر ہی دے گا؛ خود سے اینٹی بائیوٹک نہ لیں۔\n• حمل میں پیشاب کی انفیکشن کا جلدی علاج ضروری ہے۔\n🚨 بخار، کمر یا پہلو میں درد یا الٹی ہو تو آج ہی ہسپتال جائیں۔",
+    "sd": "پيشاب ۾ جلن، بار بار پيشاب اچڻ يا پيٽ جي هيٺين حصي ۾ سور پيشاب جي انفيڪشن ٿي سگهي ٿي 🌸\n• خوب پاڻي پيئو، پيشاب نه روڪيو، اڳيان کان پوئتي صاف ڪريو.\n• اڄ يا سڀاڻي ڊاڪٽر يا ايل ايڇ ڊبليو کي ڏيکاريو. صحيح دوا ڊاڪٽر ئي ڏيندو؛ پاڻ کان اينٽي بائيوٽڪ نه وٺو.\n• حمل ۾ پيشاب جي انفيڪشن جو جلدي علاج ضروري آهي.\n🚨 بخار، ڪمر يا پاسي ۾ سور يا الٽي هجي ته اڄ ئي اسپتال وڃو.",
+    "en": "Burning when you pee, peeing often or pain low in the tummy can be a urine infection 🌸\n• Drink plenty of water, do not hold your urine, and wipe from front to back.\n• See a doctor or Lady Health Worker today or tomorrow. Only a doctor can give the right medicine; do not take antibiotics on your own.\n• In pregnancy, a urine infection needs quick treatment.\n🚨 If you have fever, back or side pain, or vomiting, go to hospital today."
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "New in 2.4.0: needs doctor review",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "p_menopause",
+   "topic": "periods",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Mahwari band hona (menopause)",
+    "ur": "ماہواری کا بند ہونا (مینوپاز)",
+    "sd": "حيض بند ٿيڻ",
+    "en": "Menopause"
+   },
+   "questions": {
+    "ro": [
+     "menopause",
+     "mahwari band ho gayi umar",
+     "garmi ke jhatke",
+     "45 saal ke baad period band",
+     "period hamesha ke liye band"
+    ],
+    "ur": [
+     "ماہواری کا بند ہونا",
+     "مینوپاز",
+     "گرمی کے جھٹکے"
+    ],
+    "sd": [
+     "حيض بند ٿيڻ"
+    ],
+    "en": [
+     "menopause",
+     "hot flushes",
+     "periods stopping with age"
+    ]
+   },
+   "keywords": [
+    "menopause",
+    "garmi ke jhatke",
+    "hot flush",
+    "hot flashes",
+    "مینوپاز",
+    "گرمی کے جھٹکے",
+    "band umar"
+   ],
+   "answers": {
+    "ro": "Aam taur par 45 se 55 saal ki umar mein mahwari hamesha ke liye band ho jaati hai. 12 mahine period na aaye to menopause kehte hain 🌸\n• Garmi ke jhatke, raat ko paseena, neend ki kami, mizaj badalna aam hai.\n• Halke kapre, roz chalna, doodh, dahi aur sabziyan haddiyon ke liye achhi hain.\n• Bohat takleef ho to doctor se baat karein; ilaaj mojood hai.\n⚠️ Menopause ke baad dobara khoon aana normal nahi. Jald doctor ko dikhayein.",
+    "ur": "عام طور پر 45 سے 55 سال کی عمر میں ماہواری ہمیشہ کے لیے بند ہو جاتی ہے۔ 12 مہینے ماہواری نہ آئے تو مینوپاز کہتے ہیں 🌸\n• گرمی کے جھٹکے، رات کو پسینہ، نیند کی کمی، مزاج بدلنا عام ہے۔\n• ہلکے کپڑے، روز چلنا، دودھ، دہی اور سبزیاں ہڈیوں کے لیے اچھی ہیں۔\n• بہت تکلیف ہو تو ڈاکٹر سے بات کریں؛ علاج موجود ہے۔\n⚠️ مینوپاز کے بعد دوبارہ خون آنا نارمل نہیں۔ جلد ڈاکٹر کو دکھائیں۔",
+    "sd": "عام طور تي 45 کان 55 سالن جي عمر ۾ حيض هميشه لاءِ بند ٿي ويندو آهي. 12 مهينا حيض نه اچي ته مينوپاز چئبو آهي 🌸\n• گرميءَ جا جهٽڪا، رات جو پگهر، ننڊ جي کوٽ، مزاج بدلجڻ عام آهي.\n• هلڪا ڪپڙا، روز گهمڻ، کير، ڏهي ۽ ڀاڄيون هڏين لاءِ سٺيون آهن.\n• تمام تڪليف هجي ته ڊاڪٽر سان ڳالهايو؛ علاج موجود آهي.\n⚠️ مينوپاز کان پوءِ ٻيهر رت اچڻ نارمل ناهي. جلد ڊاڪٽر کي ڏيکاريو.",
+    "en": "Periods usually stop for good between 45 and 55. After 12 months with no period, it is called menopause 🌸\n• Hot flushes, night sweats, poor sleep and mood changes are common.\n• Light clothes, walking daily, and milk, yogurt and vegetables are good for your bones.\n• If it troubles you a lot, talk to a doctor; treatment exists.\n⚠️ Bleeding again after menopause is not normal. See a doctor soon."
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "New in 2.4.0: needs doctor review",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "g_iron",
+   "topic": "pregnancy",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Khoon ki kami aur iron ki goliyan",
+    "ur": "خون کی کمی اور آئرن کی گولیاں",
+    "sd": "رت جي کوٽ ۽ لوهه جون گوريون",
+    "en": "Anaemia and iron tablets"
+   },
+   "questions": {
+    "ro": [
+     "khoon ki kami",
+     "iron ki goliyan",
+     "iron ki goli kab lein",
+     "hb kam hai",
+     "anemia",
+     "folic acid kab lein"
+    ],
+    "ur": [
+     "خون کی کمی",
+     "آئرن کی گولیاں",
+     "ایچ بی کم ہے"
+    ],
+    "sd": [
+     "رت جي کوٽ",
+     "لوهه جون گوريون"
+    ],
+    "en": [
+     "anaemia",
+     "anemia",
+     "iron tablets",
+     "low hemoglobin",
+     "low hb"
+    ]
+   },
+   "keywords": [
+    "khoon ki kami",
+    "iron",
+    "anemia",
+    "anaemia",
+    "hb",
+    "folic",
+    "خون کی کمی",
+    "آئرن",
+    "رت جي کوٽ",
+    "hemoglobin"
+   ],
+   "answers": {
+    "ro": "Pakistan mein hamal ke dauraan khoon ki kami (anaemia) bohat aam hai. Thakan, rang peela parna, saans phoolna ya chakkar iski nishaniyan hain 🌸\n• Doctor ya LHW ki di hui iron aur folic acid ki goli roz lein, poore hamal aur delivery ke baad bhi jab tak kaha jaaye.\n• Goli paani ya leemu/malte ke ras ke saath lein; chai ya doodh ke saath nahi (ek ghante ka faasla).\n• Kaala pakhana normal hai. Qabz ho to paani aur sabziyan zyada.\n• Khana: daal, chane, palak, gosht, kaleji, anday, gur.\nHb ka test karwayein.",
+    "ur": "پاکستان میں حمل کے دوران خون کی کمی بہت عام ہے۔ تھکن، رنگ پیلا پڑنا، سانس پھولنا یا چکر اس کی نشانیاں ہیں 🌸\n• ڈاکٹر یا ایل ایچ ڈبلیو کی دی ہوئی آئرن اور فولک ایسڈ کی گولی روز لیں، پورے حمل اور ڈلیوری کے بعد بھی جب تک کہا جائے۔\n• گولی پانی یا لیموں/مالٹے کے رس کے ساتھ لیں؛ چائے یا دودھ کے ساتھ نہیں (ایک گھنٹے کا فاصلہ)۔\n• کالا پاخانہ نارمل ہے۔ قبض ہو تو پانی اور سبزیاں زیادہ۔\n• کھانا: دال، چنے، پالک، گوشت، کلیجی، انڈے، گڑ۔\nایچ بی کا ٹیسٹ کروائیں۔",
+    "sd": "پاڪستان ۾ حمل دوران رت جي کوٽ تمام عام آهي. ٿڪ، رنگ پيلو ٿيڻ، ساهه ڦٽڻ يا چڪر ان جون نشانيون آهن 🌸\n• ڊاڪٽر يا ايل ايڇ ڊبليو جي ڏنل لوهه ۽ فولڪ ايسڊ جي گوري روز وٺو، سڄي حمل ۽ ڊليوري کان پوءِ به جيستائين چيو وڃي.\n• گوري پاڻي يا ليمي/مالٽي جي رس سان وٺو؛ چانهه يا کير سان نه (هڪ ڪلاڪ جو وقفو).\n• ڪارو پاخانو نارمل آهي. قبض هجي ته پاڻي ۽ ڀاڄيون وڌيڪ.\n• کاڌو: دال، چڻا، پالڪ، گوشت، جيرو، آنا، ڳڙ.\nايڇ بي جي ٽيسٽ ڪرايو.",
+    "en": "Anaemia (low blood) is very common in pregnancy in Pakistan. Tiredness, pale skin, breathlessness or dizziness are signs 🌸\n• Take the iron and folic acid tablet from your doctor or Lady Health Worker every day, through pregnancy and after birth for as long as advised.\n• Take it with water or lemon or orange juice, not with tea or milk (leave an hour between).\n• Black stools are normal. For constipation, more water and vegetables.\n• Foods: lentils, chickpeas, spinach, meat, liver, eggs, jaggery.\nAsk for an Hb blood test."
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "New in 2.4.0: needs doctor review",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "g_ultrasound",
+   "topic": "pregnancy",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Ultrasound kab karwayein",
+    "ur": "الٹراساؤنڈ کب کروائیں",
+    "sd": "الٽراسائونڊ ڪڏهن ڪرائجي",
+    "en": "When to get an ultrasound"
+   },
+   "questions": {
+    "ro": [
+     "ultrasound kab karwana chahiye",
+     "ultrasound kitni baar",
+     "kya ultrasound mehfooz hai",
+     "scan kab karwayein"
+    ],
+    "ur": [
+     "الٹراساؤنڈ کب کروائیں",
+     "الٹراساؤنڈ کتنی بار"
+    ],
+    "sd": [
+     "الٽراسائونڊ ڪڏهن ڪرائجي"
+    ],
+    "en": [
+     "when should i get an ultrasound",
+     "is ultrasound safe",
+     "pregnancy scan"
+    ]
+   },
+   "keywords": [
+    "ultrasound",
+    "scan",
+    "الٹراساؤنڈ",
+    "الٽراسائونڊ",
+    "sonography"
+   ],
+   "answers": {
+    "ro": "Ultrasound mehfooz hai; is mein koi shuaayein (radiation) nahi 🌸\n• Kam az kam ek ultrasound 24 hafte (6 mahine) se pehle zaroor karwayein: is se hamal ki umar, bachon ki tadaad aur aanwal ki jagah pata chalti hai.\n• Aksar doctor shuru mein ek aur 18-22 hafte par ek aur ultrasound karwate hain. Baad mein zaroorat ho to doctor batayega.\n• Ultrasound ke saath poore hamal mein kam az kam 8 checkup bhi zaroori hain.",
+    "ur": "الٹراساؤنڈ محفوظ ہے؛ اس میں کوئی شعاعیں نہیں 🌸\n• کم از کم ایک الٹراساؤنڈ 24 ہفتے (6 مہینے) سے پہلے ضرور کروائیں: اس سے حمل کی عمر، بچوں کی تعداد اور آنول کی جگہ پتہ چلتی ہے۔\n• اکثر ڈاکٹر شروع میں ایک اور 18-22 ہفتے پر ایک اور الٹراساؤنڈ کرواتے ہیں۔ بعد میں ضرورت ہو تو ڈاکٹر بتائے گا۔\n• الٹراساؤنڈ کے ساتھ پورے حمل میں کم از کم 8 چیک اپ بھی ضروری ہیں۔",
+    "sd": "الٽراسائونڊ محفوظ آهي؛ ان ۾ ڪي شعاعون ناهن 🌸\n• گهٽ ۾ گهٽ هڪ الٽراسائونڊ 24 هفتن (6 مهينن) کان اڳ ضرور ڪرايو: ان سان حمل جي عمر، ٻارن جو تعداد ۽ آنور جي جاءِ پتو پوي ٿي.\n• اڪثر ڊاڪٽر شروع ۾ هڪ ۽ 18-22 هفتن تي ٻيو الٽراسائونڊ ڪرائيندا آهن. پوءِ ضرورت هجي ته ڊاڪٽر ٻڌائيندو.\n• الٽراسائونڊ سان گڏ سڄي حمل ۾ گهٽ ۾ گهٽ 8 چيڪ اپ به ضروري آهن.",
+    "en": "Ultrasound is safe; it uses no radiation 🌸\n• Have at least one ultrasound before 24 weeks (6 months): it shows how far along you are, how many babies, and where the placenta is.\n• Many doctors do one early and another at 18 to 22 weeks. Your doctor will say if you need more later.\n• As well as ultrasound, have at least 8 check-ups during pregnancy."
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "New in 2.4.0: needs doctor review",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "g_miscarriage",
+   "topic": "pregnancy",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Bacha zaya hona (miscarriage)",
+    "ur": "حمل ضائع ہونا",
+    "sd": "حمل ضايع ٿيڻ",
+    "en": "Miscarriage"
+   },
+   "questions": {
+    "ro": [
+     "miscarriage ho gaya",
+     "bacha zaya ho gaya",
+     "hamal gir gaya",
+     "miscarriage ke baad kya karein",
+     "hamal zaya"
+    ],
+    "ur": [
+     "حمل ضائع ہو گیا",
+     "بچہ ضائع ہو گیا",
+     "اسقاط حمل"
+    ],
+    "sd": [
+     "حمل ضايع ٿي ويو"
+    ],
+    "en": [
+     "i had a miscarriage",
+     "after miscarriage",
+     "lost my pregnancy"
+    ]
+   },
+   "keywords": [
+    "miscarriage",
+    "zaya",
+    "hamal gir",
+    "isqat",
+    "ضائع",
+    "اسقاط",
+    "ضايع",
+    "lost pregnancy"
+   ],
+   "answers": {
+    "ro": "Aap ke dukh mein hum saath hain 💗 Hamal ka zaya hona aam hai, aur aksar is mein maa ka koi qasoor nahi hota: kaam, khane ya safar se nahi hota.\n• Iske baad 1-2 hafte tak period jaisa khoon aana aam hai.\n• Doctor ko zaroor dikhayein taake pata chale sab saaf ho gaya hai.\n🚨 Bohat khoon (ek ghante mein pad bhar jaaye), bukhar, badbudar pani ya shadeed dard ho to foran hospital jaayein.\nUdaas hona fitri hai. Kisi apne se baat karein. Agla hamal kab, yeh doctor se pooch kar tay karein.",
+    "ur": "آپ کے دکھ میں ہم ساتھ ہیں 💗 حمل کا ضائع ہونا عام ہے، اور اکثر اس میں ماں کا کوئی قصور نہیں ہوتا: کام، کھانے یا سفر سے نہیں ہوتا۔\n• اس کے بعد 1-2 ہفتے تک ماہواری جیسا خون آنا عام ہے۔\n• ڈاکٹر کو ضرور دکھائیں تاکہ پتہ چلے سب صاف ہو گیا ہے۔\n🚨 بہت خون (ایک گھنٹے میں پیڈ بھر جائے)، بخار، بدبودار پانی یا شدید درد ہو تو فوراً ہسپتال جائیں۔\nاداس ہونا فطری ہے۔ کسی اپنے سے بات کریں۔ اگلا حمل کب، یہ ڈاکٹر سے پوچھ کر طے کریں۔",
+    "sd": "توهان جي ڏک ۾ اسين گڏ آهيون 💗 حمل جو ضايع ٿيڻ عام آهي، ۽ اڪثر ان ۾ ماءُ جو ڪو قصور ناهي هوندو: ڪم، کاڌي يا سفر سان نه ٿيندو آهي.\n• ان کان پوءِ 1-2 هفتن تائين حيض جهڙو رت اچڻ عام آهي.\n• ڊاڪٽر کي ضرور ڏيکاريو ته جيئن پتو پوي سڀ صاف ٿي ويو آهي.\n🚨 تمام گهڻو رت (هڪ ڪلاڪ ۾ پيڊ ڀرجي وڃي)، بخار، بدبوءِ وارو پاڻي يا سخت سور هجي ته فوري اسپتال وڃو.\nاداس ٿيڻ فطري آهي. ڪنهن پنهنجي سان ڳالهايو. ايندڙ حمل ڪڏهن، اهو ڊاڪٽر کان پڇي طئي ڪريو.",
+    "en": "We are so sorry for your loss 💗 Miscarriage is common, and it is usually not the mother's fault: it is not caused by work, food or travel.\n• Bleeding like a period for 1 to 2 weeks afterwards is common.\n• See a doctor to make sure everything has come out.\n🚨 If you have heavy bleeding (a pad soaked in an hour), fever, bad smelling discharge or severe pain, go to hospital now.\nFeeling sad is natural. Talk to someone close to you. Ask your doctor when it is right to try again."
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "New in 2.4.0: needs doctor review",
+    "reviewed_hash": ""
+   }
+  },
+  {
+   "id": "a_fp",
+   "topic": "after",
+   "urgent": false,
+   "card": null,
+   "title": {
+    "ro": "Bachon mein waqfa (family planning)",
+    "ur": "بچوں میں وقفہ (خاندانی منصوبہ بندی)",
+    "sd": "ٻارن ۾ وقفو (خانداني رٿابندي)",
+    "en": "Spacing births (family planning)"
+   },
+   "questions": {
+    "ro": [
+     "family planning ka tareeqa",
+     "bachon mein waqfa",
+     "agla bacha kab",
+     "hamal se kaise bachein",
+     "copper t",
+     "mana hamal goliyan"
+    ],
+    "ur": [
+     "خاندانی منصوبہ بندی",
+     "بچوں میں وقفہ",
+     "حمل سے کیسے بچیں"
+    ],
+    "sd": [
+     "خانداني رٿابندي",
+     "ٻارن ۾ وقفو"
+    ],
+    "en": [
+     "family planning",
+     "birth spacing",
+     "contraception",
+     "how to avoid pregnancy"
+    ]
+   },
+   "keywords": [
+    "family planning",
+    "waqfa",
+    "contraception",
+    "copper t",
+    "condom",
+    "injection",
+    "منصوبہ بندی",
+    "وقفہ",
+    "رٿابندي",
+    "spacing"
+   ],
+   "answers": {
+    "ro": "Ek bachay ke baad agle hamal se pehle kam az kam 2 saal ka waqfa maa aur bachay dono ki sehat ke liye behtar hai 🌸\nTareeqe: condom, goliyan, har 3 mahine ka injection, Copper T (delivery ke foran baad bhi lag sakti hai), implant.\n• Sirf doodh pilana pehle 6 mahine tak hi kuch hifazat deta hai, aur tab tak jab period wapas na aaye.\n• Yeh tareeqe sarkari markaz, Family Welfare Centre aur LHW se aksar muft milte hain.\nApne liye sahi tareeqa LHW ya doctor se mil kar chunein.",
+    "ur": "ایک بچے کے بعد اگلے حمل سے پہلے کم از کم 2 سال کا وقفہ ماں اور بچے دونوں کی صحت کے لیے بہتر ہے 🌸\nطریقے: کنڈوم، گولیاں، ہر 3 مہینے کا انجکشن، کاپر ٹی (ڈلیوری کے فوراً بعد بھی لگ سکتی ہے)، امپلانٹ۔\n• صرف دودھ پلانا پہلے 6 مہینے تک ہی کچھ حفاظت دیتا ہے، اور تب تک جب ماہواری واپس نہ آئے۔\n• یہ طریقے سرکاری مرکز، فیملی ویلفیئر سینٹر اور ایل ایچ ڈبلیو سے اکثر مفت ملتے ہیں۔\nاپنے لیے صحیح طریقہ ایل ایچ ڈبلیو یا ڈاکٹر سے مل کر چنیں۔",
+    "sd": "هڪ ٻار کان پوءِ ايندڙ حمل کان اڳ گهٽ ۾ گهٽ 2 سالن جو وقفو ماءُ ۽ ٻار ٻنهي جي صحت لاءِ بهتر آهي 🌸\nطريقا: ڪنڊوم، گوريون، هر 3 مهينن جو انجيڪشن، ڪاپر ٽي (ڊليوري کان فوري پوءِ به لڳي سگهي ٿي)، امپلانٽ.\n• رڳو کير پيارڻ پهرين 6 مهينن تائين ئي ڪجهه حفاظت ڏئي ٿو، ۽ تيستائين جيستائين حيض واپس نه اچي.\n• اهي طريقا سرڪاري مرڪز، فيملي ويلفيئر سينٽر ۽ ايل ايڇ ڊبليو کان اڪثر مفت ملن ٿا.\nپنهنجي لاءِ صحيح طريقو ايل ايڇ ڊبليو يا ڊاڪٽر سان ملي چونڊيو.",
+    "en": "Waiting at least 2 years after a birth before the next pregnancy is healthier for mother and baby 🌸\nMethods: condoms, pills, a 3-monthly injection, Copper T (it can be fitted right after delivery), implant.\n• Breastfeeding alone only protects in the first 6 months, and only until your period returns.\n• These are often free at government health centres, Family Welfare Centres and from Lady Health Workers.\nChoose the right method for you with a Lady Health Worker or doctor."
+   },
+   "review": {
+    "status": "Pending",
+    "comment": "New in 2.4.0: needs doctor review",
+    "reviewed_hash": ""
+   }
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+{
+ "_note": "Suggested Bachat goals in PKR. default_goal is a placeholder estimate. Add district figures from the baseline survey, for example \"Hyderabad\": {\"goal\": 9000, \"choices\": [7000, 9000, 12000]}. District names must match how Rehnuma stores them (English, title case).",
+ "default_goal": 8000,
+ "goal_choices": [6000, 8000, 12000],
+ "districts": {}
+}

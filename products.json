@@ -1,0 +1,29 @@
+{
+ "_note": "DEMO PRICES. Replace with real prices before the pilot. 'short' must stay under 12 characters (it goes in a WhatsApp list row).",
+ "products": {
+  "kamfit": {
+   "name": "Kamfit Super Plus",
+   "short": "Kamfit",
+   "price": 100,
+   "image": "products/kamfit.jpg",
+   "desc": {
+    "ro": "Sanitary pads, plastic free aur SAP free.",
+    "ur": "سینیٹری پیڈز، پلاسٹک فری اور SAP فری۔",
+    "sd": "سينيٽري پيڊ، پلاسٽڪ فري ۽ SAP فري.",
+    "en": "Sanitary pads, plastic free and SAP free."
+   }
+  },
+  "neatex": {
+   "name": "Neatex Maternity Pads",
+   "short": "Neatex",
+   "price": 400,
+   "image": "products/neatex.jpg",
+   "desc": {
+    "ro": "Delivery ke baad ke liye maternity pads, 12 pads. SAP free absorbent core.",
+    "ur": "زچگی کے بعد کے لیے میٹرنٹی پیڈز، 12 پیڈز۔ SAP فری جاذب کور۔",
+    "sd": "ٻار ڄمڻ کان پوءِ لاءِ ميٽرنٽي پيڊ، 12 پيڊ. SAP فري جاذب ڪور.",
+    "en": "Maternity pads for after delivery, 12 pads. SAP free absorbent core."
+   }
+  }
+ }
+}
