@@ -1,4 +1,11 @@
-__pycache__/
-*.db
 .env
+*.db
+*.db-journal
+data/
+reports/
+__pycache__/
 .pytest_cache/
+*.pyc
+.venv/
+venv/
+Rehnuma_KB_Medical_Review_*.xlsx
