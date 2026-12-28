@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rehnuma usage dashboard</title>
+
+<style>
+/* VOICE: calm, clinical, trustworthy: a health company's own register, not a startup toy.
+   IDEA: the district register a Lady Health Worker keeps, turned into a live page.
+   PICTURE: the Pakistan map with district dots, large, beside the headline numbers.
+   COLOUR and TYPE: deep plum band, white ground, one rose data hue; Instrument Sans, tabular figures.
+   LAYOUT: headline + KPIs, activity chart, map with district list, breakdowns, the register (user table). */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#141114);--panel:light-dark(#faf6f8,#1d181c);--line:light-dark(#ece3e8,#322a30);
+--ink:light-dark(#1d1520,#f1ebef);--mute:light-dark(#6d6070,#a99ba6);--band:light-dark(#3b1530,#2a0f22);--bandink:#fbeef5;
+--d:light-dark(#c2185b,#ec5a95);--d2:light-dark(#f3b8cf,#7a2c4f);--d0:light-dark(#fbe9f0,#3a1d2b);--land:light-dark(#f1ecef,#26202a);
+--alert:#dc3c3d}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip;font-variant-numeric:tabular-nums}
+.band{padding:clamp(22px,3.4vw,48px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header.band{background:var(--band);color:var(--bandink);padding-bottom:0}
+h1{font-size:clamp(28px,4vw,44px);line-height:1.05;margin:6px 0 10px;text-wrap:balance;font-weight:600}
+h2{font-size:21px;margin:0 0 4px;font-weight:600}
+.sub{color:var(--mute);margin:0 0 14px;font-size:15px}
+header .sub{color:#d9bccb}
+.sample{display:inline-block;font-size:13px;background:#ffffff1f;border-radius:6px;padding:3px 9px;color:#fbeef5}
+.top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.seg{display:flex;background:#ffffff14;border-radius:10px;padding:4px;gap:4px}
+.seg button{all:unset;cursor:pointer;padding:9px 14px;border-radius:7px;font-size:15px;color:#e9d3df;min-height:26px}
+.seg button[aria-pressed=true]{background:#fbeef5;color:#3b1530;font-weight:600}
+.seg button:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--d);outline-offset:2px}
+.kpis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1px;margin-top:22px;background:#ffffff22;border-radius:12px 12px 0 0;overflow:hidden}
+.kpi{background:var(--band);padding:14px 16px 18px}
+.kpi b{display:block;font-size:clamp(24px,2.6vw,34px);font-weight:600;line-height:1.1;white-space:nowrap}
+.kpi span{font-size:13px;color:#d9bccb}.kpi small{display:block;font-size:13px;color:#f4a9c8;margin-top:2px}
+@media(max-width:900px){.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:480px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.grid2{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+@media(max-width:860px){.grid2,.grid3{grid-template-columns:minmax(0,1fr)}}
+.fig{position:relative;min-height:300px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.map{min-height:440px}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--mute);margin-bottom:6px}
+.legend i{display:inline-block;width:14px;height:3px;border-radius:2px;vertical-align:middle;margin-right:6px}
+.legend i.bar{height:10px;width:10px;border-radius:2px}
+.rows{display:grid;gap:7px}
+.row{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) 4.2em;gap:10px;align-items:center;font-size:14px}
+.row .t{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.row .m{height:12px;background:var(--d0);border-radius:0 4px 4px 0;overflow:hidden}
+.row .m i{display:block;height:100%;background:var(--d);border-radius:0 4px 4px 0}
+.row .v{text-align:right;white-space:nowrap}
+.row.al .m i{background:var(--alert)}
+.card{border-top:1px solid var(--line);padding-top:16px}
+.tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;padding:7px 10px;border-radius:7px;opacity:0;transition:opacity .12s;z-index:9;max-width:240px}
+.tabs{display:flex;gap:6px;margin:8px 0}
+.tabs button,.tool button,.pager button{font:inherit;font-size:15px;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:10px 14px;min-height:44px;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--d);color:#fff;border-color:var(--d)}
+.tool{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
+.tool input,.tool select{font:inherit;font-size:16px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);min-height:44px}
+.tool input{flex:1 1 220px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+th{font-weight:600;color:var(--mute);cursor:pointer;user-select:none}
+td.n,th.n{text-align:right}
+code{font-size:13px}
+.flag{color:var(--alert);font-weight:600}
+.pager{display:flex;gap:10px;align-items:center;margin-top:12px;color:var(--mute);font-size:14px}
+details{background:var(--panel);border-radius:10px;padding:14px 18px;margin-top:10px}
+summary{cursor:pointer;font-weight:600}
+.note{font-size:14px;color:var(--mute)}
+@media (prefers-reduced-motion:no-preference){.row .m i{transition:width .4s ease}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <div class="top">
+    <span class="sample" id="badge">Loading…</span>
+    <div class="seg" role="group" aria-label="Date range" id="range">
+      <button data-d="7">7 days</button><button data-d="30" aria-pressed="true">30 days</button><button data-d="90">90 days</button>
+    </div>
+  </div>
+  <h1 id="headline">Rehnuma usage</h1>
+  <p class="sub" id="subline"></p>
+  <div class="kpis" id="kpis"></div>
+</div></header>
+
+<section class="band"><div class="wrap">
+  <h2>Women using Rehnuma each day</h2>
+  <p class="sub">A woman counts as active on any day she sends the bot a message. WhatsApp has no login, so this is our "logins".</p>
+  <div class="legend"><span><i style="background:var(--d)"></i>Active that day</span><span><i class="bar" style="background:var(--d2)"></i>New women joined</span></div>
+  <div class="fig" id="daily"><svg></svg></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap grid2">
+  <div>
+    <h2 id="maptitle">Where women write from in Pakistan</h2>
+    <p class="sub" id="mapsub">Each dot is a district she named when she joined; bigger means more women. Provinces are shaded by total.</p>
+    <div class="tabs" role="group" aria-label="Map"><button data-m="pk" aria-pressed="true">Pakistan</button><button data-m="world">World</button></div>
+    <div class="fig map" id="map"><svg role="img" aria-label="Map of users"></svg></div>
+  </div>
+  <div>
+    <h2 id="listtitle">Top districts</h2>
+    <p class="sub" id="listsub">Women joined, all time. Active in range shown on hover.</p>
+    <div class="rows" id="toplist"></div>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap grid3">
+  <div class="card"><h2>By province</h2><p class="sub">Women joined</p><div class="rows" id="prov"></div></div>
+  <div class="card"><h2>By country</h2><p class="sub">From the phone's dialling code</p><div class="rows" id="ctry"></div></div>
+  <div class="card"><h2>Stage of life</h2><p class="sub">What she has told the bot</p><div class="rows" id="stage"></div></div>
+  <div class="card"><h2>Language</h2><p class="sub">Language she chats in</p><div class="rows" id="lang"></div></div>
+  <div class="card"><h2>Most asked questions</h2><p class="sub">Answers sent in range</p><div class="rows" id="topics"></div></div>
+  <div class="card"><h2>Danger alerts by district</h2><p class="sub">Urgent "go to hospital" messages sent in range</p><div class="rows" id="danger"></div></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Every woman, by code</h2>
+  <p class="sub">No names, phone numbers or messages are kept or shown. Savings are hidden for women who turned on privacy.</p>
+  <div class="tool">
+    <input id="q" type="search" placeholder="Search code or district" aria-label="Search">
+    <select id="fp" aria-label="Province"><option value="">All provinces</option></select>
+    <select id="fc" aria-label="Country"><option value="">All countries</option></select>
+    <select id="fs" aria-label="Stage"><option value="">All stages</option></select>
+    <button id="copy">Copy as CSV</button>
+  </div>
+  <div class="scroll"><table id="tbl"><thead></thead><tbody></tbody></table></div>
+  <div class="pager"><button id="prev">Previous</button><span id="pinfo"></span><button id="next">Next</button></div>
+  <details><summary>About this data</summary>
+    <p class="note">Read from the bot's encrypted database when the page opens; reload for fresh numbers. Activity covers the
+    last 90 days. A woman counts as active on a day she sends at least one message (Pakistan time). District is the city she
+    typed when she joined; country comes from her phone's dialling code. Phone numbers, names and messages are never kept.
+    <a href="/admin/api/users.csv">Download every woman as CSV</a>.</p>
+  </details>
+</div></section>
+<div class="tip" id="tip"></div>
+
+<script>
+{
+const PLACES = {"Karachi": [24.86, 67.01, "Sindh"], "Hyderabad": [25.4, 68.37, "Sindh"], "Thatta": [24.75, 67.92, "Sindh"], "Sujawal": [24.61, 68.07, "Sindh"], "Badin": [24.66, 68.84, "Sindh"], "Larkana": [27.56, 68.21, "Sindh"], "Sukkur": [27.7, 68.86, "Sindh"], "Mirpurkhas": [25.53, 69.01, "Sindh"], "Tharparkar": [24.74, 69.8, "Sindh"], "Jamshoro": [25.43, 68.28, "Sindh"], "Matiari": [25.6, 68.45, "Sindh"], "Tando Allahyar": [25.46, 68.72, "Sindh"], "Tando Muhammad Khan": [25.12, 68.54, "Sindh"], "Sanghar": [26.05, 68.95, "Sindh"], "Shaheed Benazirabad": [26.25, 68.41, "Sindh"], "Dadu": [26.73, 67.78, "Sindh"], "Khairpur": [27.53, 68.76, "Sindh"], "Ghotki": [28.01, 69.32, "Sindh"], "Shikarpur": [27.96, 68.64, "Sindh"], "Jacobabad": [28.28, 68.44, "Sindh"], "Kashmore": [28.43, 69.58, "Sindh"], "Qambar Shahdadkot": [27.59, 68.0, "Sindh"], "Umerkot": [25.36, 69.74, "Sindh"], "Naushahro Feroze": [26.84, 68.12, "Sindh"], "Lahore": [31.55, 74.34, "Punjab"], "Rawalpindi": [33.6, 73.04, "Punjab"], "Multan": [30.2, 71.47, "Punjab"], "Faisalabad": [31.42, 73.08, "Punjab"], "Gujranwala": [32.16, 74.19, "Punjab"], "Sialkot": [32.49, 74.53, "Punjab"], "Bahawalpur": [29.4, 71.68, "Punjab"], "Sargodha": [32.08, 72.67, "Punjab"], "Rahim Yar Khan": [28.42, 70.3, "Punjab"], "Dera Ghazi Khan": [30.05, 70.63, "Punjab"], "Sahiwal": [30.66, 73.11, "Punjab"], "Jhelum": [32.94, 73.73, "Punjab"], "Islamabad": [33.69, 73.05, "Islamabad"], "Quetta": [30.18, 66.98, "Balochistan"], "Gwadar": [25.13, 62.32, "Balochistan"], "Turbat": [26.0, 63.04, "Balochistan"], "Hub": [25.05, 66.89, "Balochistan"], "Peshawar": [34.01, 71.58, "Khyber Pakhtunkhwa"], "Mardan": [34.2, 72.04, "Khyber Pakhtunkhwa"], "Abbottabad": [34.15, 73.21, "Khyber Pakhtunkhwa"], "Swat": [34.77, 72.36, "Khyber Pakhtunkhwa"], "Muzaffarabad": [34.37, 73.47, "Azad Kashmir"], "Gilgit": [35.92, 74.31, "Gilgit-Baltistan"]};
+const CN = {PK:"Pakistan",AE:"UAE",SA:"Saudi Arabia",GB:"United Kingdom",QA:"Qatar",OM:"Oman",US:"United States",CA:"Canada",KW:"Kuwait"};
+const $ = s => document.querySelector(s);
+const esc = v => String(v).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt = n => Number(n).toLocaleString("en-US");
+const DAY = 864e5;
+const today = new Date(); today.setHours(0,0,0,0);
+const iso = d => d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+const dayN = n => iso(new Date(today.getTime() - n*DAY));
+
+
+function start(MAP, users, visits, events) {
+const STAGES = [["Tracking periods"],["Pregnant"],["New mother (first 40 days)"],["Mother"],["General"],["Community agent"]];
+// ---- views ----
+let D = 30, mapMode = "pk";
+const tip = $("#tip");
+function tipOn(e, html) { tip.innerHTML = html; tip.style.opacity = 1; const x = Math.min(e.clientX + 14, innerWidth - 250); tip.style.left = x + "px"; tip.style.top = (e.clientY + 14) + "px"; }
+function tipOff() { tip.style.opacity = 0; }
+document.addEventListener("pointermove", e => { const t = e.target.closest("[data-tip]"); t ? tipOn(e, t.dataset.tip) : tipOff(); });
+
+function rows(el, data, cls="") {
+  const max = Math.max(1, ...data.map(d => d[1]));
+  $(el).innerHTML = data.length ? data.map(([k, v, t]) => `<div class="row ${cls}" data-tip="${esc(t || (k + ": " + fmt(v)))}"><span class="t">${esc(k)}</span><span class="m"><i style="width:${(v/max*100).toFixed(1)}%"></i></span><span class="v">${fmt(v)}</span></div>`).join("") : `<p class="note">None in this range.</p>`;
+}
+const count = (arr, f) => { const m = new Map(); arr.forEach(x => { const k = f(x); m.set(k, (m.get(k)||0) + 1); }); return [...m].sort((a,b) => b[1]-a[1]); };
+
+function compute() {
+  const inR = a => a < D;
+  const act = new Map(), daily = Array.from({length:D}, (_, i) => ({a: D-1-i, active:0, fresh:0, msgs:0}));
+  for (const [i, a, m] of visits) if (inR(a)) { act.set(i, (act.get(i)||0) + 1); const d = daily[D-1-a]; d.active++; d.msgs += m; }
+  users.forEach(u => { const a = Math.round((today - new Date(u.joined + "T00:00")) / DAY); if (inR(a)) daily[D-1-a].fresh++; });
+  const since = n => new Set(visits.filter(v => v[1] < n).map(v => v[0])).size;
+  return {act, daily, since};
+}
+
+function render() {
+  const {act, daily, since} = compute();
+  const fresh = daily.reduce((s, d) => s + d.fresh, 0), msgs = daily.reduce((s, d) => s + d.msgs, 0);
+  const ret = [...act.values()].filter(n => n >= 2).length;
+  const half = Math.floor(D/2), a1 = daily.slice(half).reduce((s,d)=>s+d.active,0)/(D-half), a0 = daily.slice(0,half).reduce((s,d)=>s+d.active,0)/Math.max(1,half);
+  const ch = a0 ? Math.round((a1/a0 - 1)*100) : 0;
+  const topD = count(users.filter(u => u.district !== "Not given"), u => u.district)[0] || ["No district yet", 0];
+  $("#headline").textContent = `${fmt(act.size)} women used Rehnuma in the last ${D} days`;
+  $("#subline").textContent = `${fmt(users.length)} have joined in all. ${topD[0]} has the most women (${fmt(topD[1])}). Daily use is ${ch >= 0 ? "up" : "down"} ${Math.abs(ch)}% in the second half of the range.`;
+  const k = [["Women joined", fmt(users.length), `+${fmt(fresh)} in ${D} days`], ["Active today", fmt(since(1)), ""], ["Active this week", fmt(since(7)), ""],
+    ["Active in range", fmt(act.size), `${Math.round(act.size/Math.max(1, users.length)*100)}% of all women`], ["Came back", act.size ? Math.round(ret/act.size*100) + "%" : "0%", "active on 2+ days"], ["Messages", fmt(msgs), `${act.size ? (msgs/act.size).toFixed(1) : 0} per active woman`]];
+  $("#kpis").innerHTML = k.map(([l, v, s]) => `<div class="kpi"><span>${l}</span><b>${v}</b><small>${s || "&nbsp;"}</small></div>`).join("");
+  drawDaily(daily); drawMap(act); side(act);
+  rows("#prov", count(users.filter(u => u.province), u => u.province));
+  rows("#ctry", count(users, u => CN[u.country] || u.country));
+  rows("#stage", count(users, u => u.stage));
+  rows("#lang", count(users, u => u.lang));
+  const evR = events.filter(e => e[1] < D);
+  rows("#topics", count(evR.filter(e => e[2] === "answer"), e => e[3]).slice(0, 8));
+  rows("#danger", count(evR.filter(e => e[2] === "danger"), e => users[e[0]].district).slice(0, 8), "al");
+  table();
+}
+
+function drawDaily(daily) {
+  const s = $("#daily svg"), draw = () => {
+    const W = s.clientWidth, H = s.clientHeight, L = 40, R = 10, T = 12, B = 28, n = daily.length;
+    const max = Math.max(4, ...daily.map(d => d.active)), y = v => T + (H - T - B) * (1 - v / max), bw = (W - L - R) / n;
+    const x = i => L + bw * (i + 0.5), ticks = [0, Math.round(max/2), max];
+    const step = Math.ceil(n / Math.max(2, Math.floor((W - L) / 70)));
+    let g = ticks.map(t => `<line x1="${L}" x2="${W-R}" y1="${y(t)}" y2="${y(t)}" stroke="var(--line)"/><text x="${L-6}" y="${y(t)+4}" text-anchor="end" font-size="12" fill="var(--mute)">${t}</text>`).join("");
+    g += daily.map((d, i) => `<rect x="${x(i) - Math.max(1, bw*0.32)}" width="${Math.max(2, bw*0.64)}" y="${y(d.fresh)}" height="${Math.max(0, y(0)-y(d.fresh))}" rx="2" fill="var(--d2)"/>`).join("");
+    g += `<path d="${daily.map((d, i) => (i ? "L" : "M") + x(i).toFixed(1) + " " + y(d.active).toFixed(1)).join("")}" fill="none" stroke="var(--d)" stroke-width="2" stroke-linejoin="round"/>`;
+    g += daily.map((d, i) => i % step ? "" : `<text x="${x(i)}" y="${H-8}" text-anchor="middle" font-size="12" fill="var(--mute)">${new Date(today - d.a*DAY).toLocaleDateString("en-GB", {day:"numeric", month:"short"})}</text>`).join("");
+    g += daily.map((d, i) => `<rect x="${x(i)-bw/2}" width="${bw}" y="${T}" height="${H-T-B}" fill="transparent" data-tip="${new Date(today - d.a*DAY).toLocaleDateString("en-GB", {weekday:"short", day:"numeric", month:"short"})}<br>Active: ${d.active}<br>New: ${d.fresh}<br>Messages: ${fmt(d.msgs)}"/>`).join("");
+    s.innerHTML = g;
+  };
+  draw(); (window.roDaily ||= new ResizeObserver(() => draw())).observe(s); window.redrawDaily = draw;
+}
+
+function proj(kind, W, H) {
+  const box = kind === "pk" ? [60.6, 23.4, 77.9, 37.2] : [-170, -56, 180, 82];
+  const cos = kind === "pk" ? Math.cos(30 * Math.PI / 180) : 0.82;
+  const bw = (box[2] - box[0]) * cos, bh = box[3] - box[1], k = Math.min(W / bw, H / bh);
+  const ox = (W - bw * k) / 2, oy = (H - bh * k) / 2;
+  return ([lon, lat]) => [ox + (lon - box[0]) * cos * k, oy + (box[3] - lat) * k];
+}
+const pathOf = (rings, p) => rings.map(r => "M" + r.map(c => p(c).map(v => v.toFixed(1)).join(" ")).join("L") + "Z").join("");
+
+function drawMap(act) {
+  const s = $("#map svg");
+  const activeBy = f => { const m = new Map(); act.forEach((n, i) => { const k = f(users[i]); m.set(k, (m.get(k)||0) + 1); }); return m; };
+  const draw = () => {
+    const W = s.clientWidth, H = s.clientHeight;
+    if (mapMode === "pk") {
+      const p = proj("pk", W, H), byP = new Map(count(users.filter(u => u.province), u => u.province)), maxP = Math.max(1, ...byP.values());
+      const byD = count(users.filter(u => PLACES[u.district]), u => u.district), aD = activeBy(u => u.district), maxD = byD[0] ? byD[0][1] : 1;
+      let g = MAP.provinces.map(pr => { const v = byP.get(pr.name) || 0, t = v / maxP;
+        return `<path d="${pathOf(pr.rings, p)}" fill="color-mix(in oklab, var(--d) ${Math.round(6 + t*34)}%, var(--land))" stroke="var(--bg)" stroke-width="1.5" data-tip="${esc(pr.name)}: ${fmt(v)} women"/>`; }).join("");
+      g += byD.map(([d, v]) => { const [la, lo] = PLACES[d], [x, y] = p([lo, la]), r = 3 + 17 * Math.sqrt(v / maxD);
+        return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r.toFixed(1)}" fill="var(--d)" fill-opacity=".78" stroke="var(--bg)" stroke-width="2" data-tip="<b>${esc(d)}</b><br>${fmt(v)} women joined<br>${fmt(aD.get(d)||0)} active in ${D} days"/>`; }).join("");
+      const placed = [];
+      const lab = byD.slice(0, 8).filter(([d]) => { const [la, lo] = PLACES[d], [x, y] = p([lo, la]); if (placed.length >= (W < 520 ? 3 : 5) || placed.some(([a, b]) => Math.abs(a - x) < 90 && Math.abs(b - y) < 22)) return false; placed.push([x, y]); return true; }).map(([d]) => { const [la, lo] = PLACES[d], [x, y] = p([lo, la]); return `<text x="${(x+12).toFixed(1)}" y="${(y-8).toFixed(1)}" font-size="12" font-weight="600" fill="var(--ink)" paint-order="stroke" stroke="var(--bg)" stroke-width="3" style="pointer-events:none">${esc(d)}</text>`; });
+      s.innerHTML = g + lab.join("");
+    } else {
+      const p = proj("world", W, H), byC = count(users, u => u.country), aC = activeBy(u => u.country), m = new Map(byC), maxC = byC[0] ? byC[0][1] : 1;
+      let g = MAP.countries.map(c => { const v = m.get(c.iso) || 0;
+        return `<path d="${pathOf(c.rings, p)}" fill="${v ? `color-mix(in oklab, var(--d) ${Math.round(18 + 70*Math.sqrt(v/maxC))}%, var(--land))` : "var(--land)"}" stroke="var(--bg)" stroke-width=".6" ${v ? `data-tip="<b>${esc(c.name)}</b><br>${fmt(v)} women joined<br>${fmt(aC.get(c.iso)||0)} active in ${D} days"` : `data-tip="${esc(c.name)}: none yet"`}/>`; }).join("");
+      g += MAP.countries.filter(c => m.get(c.iso)).map(c => { const big = c.rings.reduce((a, r) => r.length > a.length ? r : a, []);
+        const [x, y] = p([big.reduce((s, q) => s + q[0], 0) / big.length, big.reduce((s, q) => s + q[1], 0) / big.length]), v = m.get(c.iso), r = 3 + 14 * Math.sqrt(v / maxC);
+        return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r.toFixed(1)}" fill="var(--d)" fill-opacity=".8" stroke="var(--bg)" stroke-width="1.5" data-tip="<b>${esc(c.name)}</b><br>${fmt(v)} women joined<br>${fmt(aC.get(c.iso)||0)} active in ${D} days"/>`; }).join("");
+      s.innerHTML = g;
+    }
+  };
+  draw(); (window.roMap ||= new ResizeObserver(() => window.redrawMap())).observe(s); window.redrawMap = draw;
+}
+
+function side(act) {
+  const aBy = f => { const m = new Map(); act.forEach((n, i) => { const k = f(users[i]); m.set(k, (m.get(k)||0) + 1); }); return m; };
+  if (mapMode === "pk") {
+    $("#listtitle").textContent = "Top districts"; $("#maptitle").textContent = "Where women write from in Pakistan";
+    $("#mapsub").textContent = "Each dot is a district she named when she joined; bigger means more women. Provinces are shaded by total.";
+    const a = aBy(u => u.district);
+    rows("#toplist", count(users, u => u.district).slice(0, 14).map(([d, v]) => [d, v, `${d}: ${fmt(v)} joined, ${fmt(a.get(d)||0)} active in ${D} days`]));
+  } else {
+    $("#listtitle").textContent = "Women outside Pakistan"; $("#maptitle").textContent = "Where women write from worldwide";
+    $("#mapsub").textContent = "Countries are shaded and dotted by how many women joined, read from the phone's dialling code.";
+    const a = aBy(u => u.country);
+    rows("#toplist", count(users.filter(u => u.country !== "PK"), u => u.country).map(([c, v]) => [CN[c] || c, v, `${CN[c] || c}: ${fmt(v)} joined, ${fmt(a.get(c)||0)} active in ${D} days`]));
+  }
+}
+
+// ---- the register ----
+const COLS = [["code","Code"],["district","District"],["province","Province"],["country","Country"],["lang","Language"],["stage","Stage"],["joined","Joined"],["lastSeen","Last seen"],["days","Active days","n"],["msgs","Messages","n"],["answers","Answers","n"],["danger","Danger alerts","n"],["orders","Orders","n"],["bachat","Bachat"],["savedTxt","Saved (PKR)","n"]];
+users.forEach(u => { u.lastSeen = dayN(u.last); u.savedTxt = !u.bachat ? "" : u.private ? "hidden" : fmt(u.saved); });
+let sortK = "lastSeen", sortDir = -1, page = 0; const PER = 25;
+const fill = (el, vals) => $(el).insertAdjacentHTML("beforeend", vals.map(v => `<option value="${esc(v[0])}">${esc(v[1])}</option>`).join(""));
+fill("#fp", [...new Set(users.map(u => u.province).filter(Boolean))].sort().map(v => [v, v]));
+fill("#fc", [...new Set(users.map(u => u.country))].sort().map(v => [v, CN[v] || v]));
+fill("#fs", STAGES.map(s => [s[0], s[0]]));
+function filtered() {
+  const q = $("#q").value.trim().toLowerCase(), fp = $("#fp").value, fc = $("#fc").value, fs = $("#fs").value;
+  return users.filter(u => (!q || u.code.toLowerCase().includes(q) || u.district.toLowerCase().includes(q)) && (!fp || u.province === fp) && (!fc || u.country === fc) && (!fs || u.stage === fs))
+    .sort((a, b) => { const x = sortK === "savedTxt" ? a.saved : a[sortK], y = sortK === "savedTxt" ? b.saved : b[sortK]; return (x > y ? 1 : x < y ? -1 : 0) * sortDir; });
+}
+function table() {
+  const list = filtered(), pages = Math.max(1, Math.ceil(list.length / PER)); page = Math.min(page, pages - 1);
+  $("#tbl thead").innerHTML = "<tr>" + COLS.map(([k, l, n]) => `<th class="${n||""}" data-k="${k}" aria-sort="${sortK===k ? (sortDir>0?"ascending":"descending") : "none"}">${l}${sortK===k ? (sortDir>0?" ↑":" ↓") : ""}</th>`).join("") + "</tr>";
+  $("#tbl tbody").innerHTML = list.slice(page*PER, page*PER + PER).map(u => "<tr>" + COLS.map(([k, , n]) => {
+    const v = k === "country" ? (CN[u.country] || u.country) : u[k];
+    return `<td class="${n||""}${k==="danger" && v ? " flag" : ""}">${k==="code" ? `<code>${esc(v)}</code>` : esc(v === 0 && k === "orders" ? "0" : v)}</td>`; }).join("") + "</tr>").join("");
+  $("#pinfo").textContent = `${fmt(list.length)} women · page ${page + 1} of ${pages}`;
+  $("#prev").disabled = page === 0; $("#next").disabled = page >= pages - 1;
+}
+$("#tbl thead").addEventListener("click", e => { const th = e.target.closest("th"); if (!th) return; const k = th.dataset.k; sortDir = sortK === k ? -sortDir : -1; sortK = k; table(); });
+["#q", "#fp", "#fc", "#fs"].forEach(id => $(id).addEventListener("input", () => { page = 0; table(); }));
+$("#prev").addEventListener("click", () => { page--; table(); });
+$("#next").addEventListener("click", () => { page++; table(); });
+$("#copy").addEventListener("click", async () => {
+  const csv = [COLS.map(c => c[1]).join(",")].concat(filtered().map(u => COLS.map(([k]) => `"${String(k==="savedTxt" ? (u.private && u.bachat ? "hidden" : u.bachat ? u.saved : "") : u[k]).replace(/"/g, '""')}"`).join(","))).join("\n");
+  try { await navigator.clipboard.writeText(csv); $("#copy").textContent = "Copied"; } catch { $("#copy").textContent = "Copy blocked here"; }
+  setTimeout(() => $("#copy").textContent = "Copy as CSV", 1800);
+});
+$("#range").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; D = +b.dataset.d; $("#range").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); render(); });
+document.querySelector(".tabs").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; mapMode = b.dataset.m; document.querySelectorAll(".tabs button").forEach(x => x.setAttribute("aria-pressed", x === b)); render(); });
+render();
+}
+(async () => {
+  const badge = document.getElementById("badge");
+  try {
+    const get = async url => { const r = await fetch(url, {cache: "no-store", credentials: "same-origin"}); if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); };
+    const [m, d] = await Promise.all([get("/admin/map.json"), get("/admin/api/data")]);
+    badge.textContent = "Live data, updated " + d.generated;
+    start(m, d.users, d.visits, d.events);
+  } catch (e) { badge.textContent = "Could not load the data (" + e.message + "). Reload the page."; }
+})();
+}
+</script>
+</body>
+</html>
